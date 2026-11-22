@@ -119,7 +119,7 @@
     },
     {
       "week": 6,
-      "checklist": "Feedback Loop Design: External grounding; Proxy watch; Stop rules; Change log",
+      "checklist": "Self-Checking Loop: Check against an outside source; Watch the score; Stop rules; Change log",
       "domainsUsed": [
         "Translating Montaigne's Essais (French literature, translation studies)",
         "Annotated bibliography on rural broadband and civic participation (sociology)",
@@ -127,17 +127,14 @@
       ],
       "keyTerms": [
         "planning",
-        "tool call",
-        "execution environment",
-        "generator-critic-refiner loop",
-        "internal (intrinsic) feedback",
-        "external (grounded) feedback",
-        "compounding error",
-        "proxy optimization / Goodhart's law",
-        "reward hacking / specification gaming",
+        "using tools",
+        "draft–critique–revise loop",
+        "checking inside the model",
+        "checking against an outside source",
+        "improving the score instead of the work",
+        "errors that build on each other",
         "circling",
-        "RLAIF",
-        "editing vs. revision"
+        "stop rules"
       ],
       "closingBridge": "Was the computation proportional to what it gained?",
       "reconciles": [
