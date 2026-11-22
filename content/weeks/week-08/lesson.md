@@ -114,6 +114,8 @@ Debrief each case for about a minute and a half (5 min), then build the **Model 
 2. **Scoring:** What counts as correct for each, and who will score with you?
 3. **Pass mark and limits:** What score is good enough, and what else (cost, privacy, host, license, origin) limits the choice?
 
+**Before Week 9.** Run your 20 items through two models, one smaller and one larger, using the same instructions for both. Copy the answers into the evaluation worksheet, label the models "A" and "B" in a random order, and keep a private note of which is which. Don't score them yet: a classmate will score them blind. **[PLACEHOLDER: which two models students can use, such as a campus AI service and a free hosted open model, and an alternative for students without access.]**
+
 **Bridge to Week 9 (3 min).** Return to Case 1. With 40 items, she could tell that all three models were close, but not which was best, and her items missed the older notebooks. Ask: how many items, from where, would make you confident enough to choose? Next week is a working session. Each of you runs your evaluation on your own material, compares results with classmates, and writes down what your test can and can't tell you.
 
 **Closing bridge question:** How many test items, from where, would make you confident enough to choose a model?

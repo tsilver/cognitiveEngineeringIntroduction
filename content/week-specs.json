@@ -65,6 +65,18 @@
       "boundary": "Do not require multi-agent pipelines or trace auditing (Week 9), identity or liability (Week 10), or full workflow design (Week 11). Reuse Week 4 deployment options and Week 7 cost measures without re-teaching them.",
       "draft2Week": 8
     },
+    "9": {
+      "title": "Week 9: Run Your Evaluation",
+      "focus": "A working session. Students bring the evaluation they planned in Week 8 (20 items from their own coursework, run before class through two models and labeled A and B), score a partner's results blind, check agreement, and read their results honestly: what a small test can and cannot show, reading failures rather than only scores, and reporting limits.",
+      "goals": [
+        "Run and score a small evaluation on your own material, with a partner scoring blind and a check of how often you agree.",
+        "Decide whether a smaller model is good enough, say how confident you are, and treat small differences on few items as ties.",
+        "Report what your test can't tell you: coverage gaps, material outside the test, and changes when models are updated."
+      ],
+      "boundary": "Do not teach multi-agent chains or reading traces (Week 10), rules and identity (Week 11) or full workflow design (Week 12). Use Week 8's method and Week 7's cost reasoning without re-teaching them. No statistics beyond counting and a stated rule of thumb.",
+      "adjusted": "New in 2026-draft-3 (instructor decision, 2026-11-22: 'Run your evaluation' as the new teaching week in the 15-week schedule).",
+      "draft2Week": null
+    },
     "10": {
       "title": "Week 9: Agentic Failure Modes, Drift & Compounding Vulnerabilities",
       "focus": "Hallucinations, stochastic drift, and cascading failure states in multi-step and multi-agent autonomous workflows.",

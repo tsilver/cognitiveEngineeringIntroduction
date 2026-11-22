@@ -1,0 +1,65 @@
+{
+  "week": 9,
+  "module": 3,
+  "slug": "week-09",
+  "currentVersion": "v1",
+  "versions": [
+    {
+      "version": "v1",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v1-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "New week for the 15-week Honors edition: a working session where students run and read their own evaluation.",
+      "changes": [
+        "Written from the filled generation prompt (prompts/01-generation-prompt.md) and audited with the instructor's audit prompt plus the plain-language check (prompts/02-audit-prompt.md).",
+        "Audit fixes: garbled worked-example sentence rewritten; in-class blind scoring cut to items 1–10 to fit 8 minutes; content analysis and historical corroboration added for depth; pre-class step added to Week 8."
+      ],
+      "draft": "versions/v1-draft.md",
+      "audit": "audit.md",
+      "prompts": []
+    }
+  ],
+  "checklist": {
+    "name": "Reading Your Results Checklist",
+    "items": [
+      {
+        "name": "A tie is a tie",
+        "question": "Two or fewer of 20 isn't a ranking."
+      },
+      {
+        "name": "Read the failures",
+        "question": "Name the kind; a cluster outweighs a good total."
+      },
+      {
+        "name": "Check the scoring",
+        "question": "Disagree on more than 1–2 of 10? Fix the rubric first."
+      },
+      {
+        "name": "Say what it can't tell you",
+        "question": "Material unlike your test; model updates."
+      }
+    ]
+  },
+  "keyTerms": [
+    "evaluation",
+    "blind scoring",
+    "agreement between scorers",
+    "a tie is an answer",
+    "reading the failures",
+    "kind of failure"
+  ],
+  "domainsUsed": [
+    "Students' own material from their other courses",
+    "1890s opera house concert programs (music history, worked example)"
+  ],
+  "closingBridge": "Each step passed its own evaluation. How do errors still travel between agents, and where should you look to find where one began?",
+  "reconciles": [
+    "Week 8's method is run on students' own material",
+    "Week 4 and Week 8 error clusters used as examples of reading failures",
+    "Week 3's lesson about forms applied to rubrics"
+  ],
+  "title": "Run Your Evaluation",
+  "status": "draft-3-review"
+}

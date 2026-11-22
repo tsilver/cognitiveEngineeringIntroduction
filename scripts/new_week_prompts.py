@@ -35,26 +35,35 @@ header = f"""---
 week: {week}
 turn: 1
 template: content/prompts/generation-template.md
-model: Claude Opus 5.5 (claude.ai agent session, 2026-11-16)
+model: Claude Opus 5.5 (claude.ai agent session, {{DATE}})
 attachments:
-  - content/syllabus.md (2026-draft-1)
-  - content/weeks/week-01/lesson.md (v2, exemplar)
+  - content/syllabus.md ({{EDITION}})
+  - content/weeks/week-01/lesson.md (exemplar)
+  - content/lexicon/lexicon.json (approved word list; 2026-draft-3 onward)
   - content/methodology.md
 research: content/weeks/week-{week:02d}/research-notes.md
 ---
 
 """
-(d / "prompts" / "01-generation-prompt.md").write_text(header + filled + "\n")
+_course = json.loads((C / "course.json").read_text())
+header = header.replace("{DATE}", _course["asOf"]).replace("{EDITION}", _course["edition"])
+existing = sorted(p.name for p in (d / "prompts").glob("[0-9][0-9]-*.md"))
+_n = int(existing[-1][:2]) + 1 if existing else 1
+if _course["edition"] >= "2026-draft-3":
+    filled += ("\n\n[ADDED 2026-draft-3] The course now runs 15 weeks (read \"12-week\" above as 15-week; see the attached syllabus). "
+               "Use the plain block names: 1. Recap and Today's Question; 2. New Ideas; 3. Lab: Try It, Then Build a Checklist; 4. Exit Ticket and Next Week. "
+               "Write all student-facing text in plain language following the approved word list (content/lexicon/lexicon.json) and its writing rules.")
+(d / "prompts" / f"{_n:02d}-generation-prompt.md").write_text(header + filled + "\n")
 
 audit = (C / "prompts" / "audit-template.md").read_text().split("---\n", 2)[2].strip()
-(d / "prompts" / "02-audit-prompt.md").write_text(f"""---
+(d / "prompts" / f"{_n + 1:02d}-audit-prompt.md").write_text(f"""---
 title: Week {week} audit prompt (Turn 2), used verbatim
 week: {week}
 turn: 2
-model: Claude Opus 5.5 (claude.ai agent session, 2026-11-16)
+model: Claude Opus 5.5 (claude.ai agent session, {_course['asOf']})
 input: versions/v1-draft.md
 ---
 
 {audit}
-""")
+""" + ("\n[ADDED 2026-draft-3] Also check the draft against the approved course word list (content/lexicon/lexicon.json, checked by scripts/lint_lexicon.py): no replaced terms in student-facing text, kept terms defined at first use, and every week reference correct for the 15-week schedule.\n" if _course["edition"] >= "2026-draft-3" else ""))
 print(f"wrote prompts for week {week}")

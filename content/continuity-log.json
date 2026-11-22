@@ -196,6 +196,28 @@
       ]
     },
     {
+      "week": 9,
+      "checklist": "Reading Your Results: A tie is a tie; Read the failures; Check the scoring; Say what it can't tell you",
+      "domainsUsed": [
+        "Students' own material from their other courses",
+        "1890s opera house concert programs (music history, worked example)"
+      ],
+      "keyTerms": [
+        "evaluation",
+        "blind scoring",
+        "agreement between scorers",
+        "a tie is an answer",
+        "reading the failures",
+        "kind of failure"
+      ],
+      "closingBridge": "Each step passed its own evaluation. How do errors still travel between agents, and where should you look to find where one began?",
+      "reconciles": [
+        "Week 8's method is run on students' own material",
+        "Week 4 and Week 8 error clusters used as examples of reading failures",
+        "Week 3's lesson about forms applied to rubrics"
+      ]
+    },
+    {
       "week": 10,
       "checklist": "Trace Audit & Containment: Find the first divergence; Provenance travels with claims; Content is data, not instructions; Check across the whole run",
       "domainsUsed": [
