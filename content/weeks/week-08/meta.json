@@ -1,20 +1,126 @@
 {
-  "week": 8, "module": 3, "slug": "week-08",
-  "title": "Right-Sizing the Model: Evaluations for Proportional Choice",
-  "status": "pilot-review", "currentVersion": "v4",
-  "checklist": { "name": "Model Selection Evaluation Checklist", "items": [
-    { "name": "Your task, your data", "question": "Is there a test set of 20-50 examples from the full range of your own material, including the hardest cases?" },
-    { "name": "Leaderboards shortlist; they don't decide", "question": "Are public rankings used only to choose candidates?" },
-    { "name": "Judge the judge", "question": "If a model scores, are order randomized, length controlled, a different family used, and results checked against blind human scoring with checked agreement?" },
-    { "name": "Decide on the whole table", "question": "Is the quality threshold set first, then the smallest, cheapest and most private passing option chosen, with cost, energy, host, license and origin recorded?" } ] },
-  "domainsUsed": ["Summaries of 1850s county court estate records (legal history)", "Summaries of suffrage pamphlets judged by a model (women's history)", "Classifying pottery descriptions from excavation notebooks (archaeology)"],
-  "keyTerms": ["task evaluation", "test set", "rubric", "inter-rater agreement", "validity", "benchmark contamination", "selective reporting", "model-as-judge", "position bias", "verbosity bias", "self-preference", "decision table", "model origin", "data jurisdiction"],
-  "reconciles": ["Week 7 'smallest adequate tool' gets a method for 'adequate'", "Week 4 deployment options and 'host, not license' become decision-table columns", "Week 6 proxy problem applied to leaderboards", "Week 3 harness keeps comparisons fair"],
-  "closingBridge": "Each step passed its own evaluation. How do errors still travel between agents, and where should you look to find where one began?",
-  "sources": ["zheng-2023-llm-judge", "panickssery-2024-self-preference", "benchmarking-broken-2025", "baack-2026-benchmark-cultures", "us-2025-ai-action-plan", "china-2025-ai-plus", "ertas-2026-open-landscape"],
+  "week": 8,
+  "module": 3,
+  "slug": "week-08",
+  "title": "Right-Sizing the Model: Test Before You Choose",
+  "status": "draft-3-review",
+  "currentVersion": "v5",
+  "checklist": {
+    "name": "Model Choice Checklist",
+    "items": [
+      {
+        "name": "Your task, your material",
+        "question": "20–50 examples from the full range, hardest included."
+      },
+      {
+        "name": "Leaderboards make a shortlist",
+        "question": "Public rankings choose candidates, not winners."
+      },
+      {
+        "name": "Check the grader",
+        "question": "Shuffle, control length, other family, blind human check."
+      },
+      {
+        "name": "Decide on the whole table",
+        "question": "Pass mark first; then smallest, cheapest, most private; record origin."
+      }
+    ]
+  },
+  "domainsUsed": [
+    "Summaries of 1850s county court estate records (legal history)",
+    "Summaries of suffrage pamphlets judged by a model (women's history)",
+    "Classifying pottery descriptions from excavation notebooks (archaeology)"
+  ],
+  "keyTerms": [
+    "evaluation",
+    "benchmark",
+    "leaderboard",
+    "test items",
+    "rubric",
+    "agreement between scorers",
+    "AI grading AI",
+    "pass mark",
+    "license",
+    "where a model comes from"
+  ],
+  "reconciles": [
+    "Week 7 'smallest adequate tool' gets a method for 'adequate'",
+    "Week 4 deployment options and 'host, not license' become decision-table columns",
+    "Week 6 proxy problem applied to leaderboards",
+    "Week 3 harness keeps comparisons fair"
+  ],
+  "closingBridge": "How many test items, from where, would make you confident enough to choose a model?",
+  "sources": [
+    "zheng-2023-llm-judge",
+    "panickssery-2024-self-preference",
+    "benchmarking-broken-2025",
+    "baack-2026-benchmark-cultures",
+    "us-2025-ai-action-plan",
+    "china-2025-ai-plus",
+    "ertas-2026-open-landscape"
+  ],
   "versions": [
-    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "retired/v1-01-generation-prompt.md", "summary": "First draft of the geopolitics-centered Week 8 (Contested Paradigms).", "retired": true },
-    { "version": "v2", "file": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "retired/v1-02-audit-prompt.md", "audit": "retired/v1-audit.md", "summary": "Audited geopolitics-centered Week 8. Taught in edition 2026-draft-1.", "retired": true, "retiredReason": "Instructor decision, 2026-11-22: refocus Week 8 on proportionality, model selection and evaluations; keep about five minutes of geopolitics." },
-    { "version": "v3", "file": "versions/v3-draft.md", "date": "2026-11-22", "author": "Claude Opus 5.5 at instructor's direction", "prompt": "prompts/03-generation-prompt.md", "summary": "First draft of the redesigned Week 8: evaluations for proportional model choice." },
-    { "version": "v4", "file": "lesson.md", "snapshot": "versions/v4-final.md", "date": "2026-11-22", "author": "Claude Opus 5.5", "prompt": "prompts/04-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 11 findings, including sources, a fuller and balanced five-minute geopolitics segment, symmetric data-jurisdiction framing, judge-bias mitigations, humanities framing of evaluation, a small-sample statistics point, subtler cases and a bridge into Week 9." } ]
+    {
+      "version": "v1",
+      "file": "versions/v1-draft.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "retired/v1-01-generation-prompt.md",
+      "summary": "First draft of the geopolitics-centered Week 8 (Contested Paradigms).",
+      "retired": true
+    },
+    {
+      "version": "v2",
+      "file": "versions/v2-final.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "retired/v1-02-audit-prompt.md",
+      "audit": "retired/v1-audit.md",
+      "summary": "Audited geopolitics-centered Week 8. Taught in edition 2026-draft-1.",
+      "retired": true,
+      "retiredReason": "Instructor decision, 2026-11-22: refocus Week 8 on proportionality, model selection and evaluations; keep about five minutes of geopolitics."
+    },
+    {
+      "version": "v3",
+      "file": "versions/v3-draft.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "prompt": "prompts/03-generation-prompt.md",
+      "summary": "First draft of the redesigned Week 8: evaluations for proportional model choice."
+    },
+    {
+      "version": "v4",
+      "file": "lesson.md",
+      "snapshot": "versions/v4-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/04-audit-prompt.md",
+      "audit": "audit.md",
+      "summary": "Revised after the stress-test audit: 11 findings, including sources, a fuller and balanced five-minute geopolitics segment, symmetric data-jurisdiction framing, judge-bias mitigations, humanities framing of evaluation, a small-sample statistics point, subtler cases and a bridge into Week 9."
+    },
+    {
+      "version": "v5",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v5-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3 plain-language rewrite for the 15-week Honors edition; now leads into the new Week 9 (Run Your Evaluation).",
+      "changes": [
+        "All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 8.0).",
+        "Title: 'Right-Sizing the Model: Test Before You Choose'. Defines evaluation, benchmark, leaderboard and license; 'judge models' become 'AI grading AI'.",
+        "Exit ticket is now the evaluation plan students bring to Week 9, limited to material they may give an AI tool (audit fix).",
+        "Bridge now leads to Week 9; the Draft 2 bridge about errors travelling between agents moves to the end of Week 9.",
+        "Lab cases reordered: the strongest design (Excavation Evaluation) is now Case 1.",
+        "Five-minute segment on model origin kept, in plain words (instructor decision of 2026-11-22).",
+        "Checklist renamed 'Model Choice Checklist'."
+      ],
+      "draft": "versions/v5-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/05-d3-rewrite-prompt.md",
+        "prompts/06-d3-audit-prompt.md"
+      ]
+    }
+  ]
 }

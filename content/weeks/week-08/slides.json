@@ -1,72 +1,293 @@
 {
-  "week": 8, "version": "v4", "sourceLesson": "lesson.md",
+  "week": 8,
+  "version": "v5",
+  "sourceLesson": "lesson.md",
   "slides": [
-    { "type": "title", "kicker": "Week 8 · Module 3: Proportionality & Model Selection", "title": "Right-Sizing the Model", "subtitle": "Evaluations for Proportional Choice", "notes": "Closes Module 3." },
-    { "type": "bridge", "block": 1, "label": "Last week we asked", "text": "How would you show that a smaller model is good enough for your task?", "notes": "0:00–0:04. The committee's two questions: how does she know, and should she use a Chinese-lab model?" },
-    { "type": "table", "block": 1, "heading": "Three options, one decision", "columns": ["", "Small open weights, your machine", "Open weights, cloud host", "Large commercial model"], "rows": [
-      ["Week 4: where text goes", "Nowhere", "The host, under its terms", "The provider, under its terms"],
-      ["Week 7: cost", "Hardware and time", "Low per use", "Highest per use"],
-      ["Today: good enough?", "Show it", "Show it", "Show it"] ],
-      "notes": "0:04–0:07. The choice is made by evidence, not assumed." },
-    { "type": "arc", "block": 1, "heading": "Closing Module 3", "notes": "0:07–0:10. Proportionality: the smallest option shown to be good enough." },
-    { "type": "statement", "block": 2, "heading": "Leaderboards vs. task evaluations", "text": "A leaderboard is someone else's exam.", "caption": "Useful for a shortlist. Known problems: test sets leak into training data, results are reported selectively, and a measure that becomes a target stops measuring well (Week 6).", "notes": "0:10–0:14 (Part A)." },
-    { "type": "prompts", "block": 2, "heading": "Building a small evaluation", "items": [
-      "Collect 20–50 real examples across the full range of your material, including the hardest cases. Define the correct answer or a short rubric for each.",
-      "Run every candidate with the same harness (Week 3), so differences come from the model.",
-      "Score, ideally with two people independently; check agreement. Compare against cost (Week 7) and constraints (Week 4)." ],
-      "notes": "0:14–0:17 (Part B). Rubrics, grader agreement and validity are the problems of grading essays." },
-    { "type": "terms", "block": 2, "heading": "Judging the judge", "items": [
-      { "term": "Position bias", "def": "Favors the answer shown first." },
-      { "term": "Verbosity bias", "def": "Favors longer answers." },
-      { "term": "Self-preference", "def": "Favors answers resembling its own." },
-      { "term": "Mitigations", "def": "Randomize order, control length, use a different model family, check against a blind human sample." } ],
-      "notes": "0:17–0:20. Zheng et al. 2023; Panickssery et al. 2024." },
-    { "type": "terms", "block": 2, "heading": "Origin as a selection constraint", "items": [
-      { "term": "Similar", "def": "Both the US and China treat AI as strategic and support compute and energy buildout; in both, open weights serve wide adoption." },
-      { "term": "Different", "def": "US 2025 Action Plan: private investment, infrastructure, deregulation; frontier models mostly via providers' clouds. China 2025 AI+: dated adoption targets, state-guided planning; many leading open-weights models." },
-      { "term": "For your choice", "def": "Any open-weights model run locally sends nothing to its developer. Any hosted service, US or Chinese, sends text to that host and its laws. Check institutional rules; record origin, license and host." } ],
-      "notes": "0:20–0:25 (Part C, five minutes). Characterizations to test, not verdicts on either government." },
-    { "type": "lab-setup", "block": 3, "heading": "Lab: is the choice supported?", "quote": "Each student chose a model. Decide whether the evidence supports the choice.", "steps": ["Work in pairs", "Read the three cases", "Answer the three questions", "13 minutes"], "notes": "0:25–0:27. Constructed for teaching." },
-    { "type": "case", "block": 3, "label": "Case 1", "title": "The Leaderboard Pick", "context": "Legal history. Summarizing 300 transcribed 1850s county court estate records.", "turns": [
-      { "who": "Choice", "text": "The model ranked first in a leaderboard's \"legal reasoning\" category, with extended reasoning." },
-      { "who": "Check", "text": "Fluent summaries; checking ten, \"dower\" and \"administrator de bonis non\" are paraphrased into modern language that changes their legal meaning." },
-      { "who": "Later", "text": "The legal category consists of modern bar-exam questions." } ],
-      "notes": "Key: a matched-looking benchmark is still someone else's exam. Ten of her own records, scored first, would have shown it." },
-    { "type": "case", "block": 3, "label": "Case 2", "title": "The Agreeable Judge", "context": "Women's history. A small local model vs. a large commercial model summarizing 60 suffrage pamphlets.", "turns": [
-      { "who": "Judge", "text": "The large model scores every pair 1–10, its own summary always shown first. It prefers the large model 52 of 60 times." },
-      { "who": "Check", "text": "She and a classmate score 15 pairs blind: equally accurate. The large model's summaries are about twice as long." } ],
-      "notes": "Key: position, verbosity and self-preference. The blind human sample was the real evaluation." },
-    { "type": "case", "block": 3, "label": "Case 3", "title": "The Excavation Evaluation", "context": "Archaeology. 2,000 pottery descriptions from excavation notebooks; contents may not leave project computers.", "turns": [
-      { "who": "Test", "text": "40 items; she and the site director agree on 37. Local 90%, hosted open 92%, large commercial 94%. Chooses local; records cost, energy and the data restriction." },
-      { "who": "Spot check", "text": "1970s notebooks use older type names: local model 7 of 10. Her test set came entirely from the 2019 season." } ],
-      "notes": "Key: strong method, narrow coverage. With 40 items, 90% vs. 94% is under two answers: small evals catch unacceptable options and gaps, not close rankings. Hold her three-step chain for the bridge." },
-    { "type": "prompts", "block": 3, "heading": "Pair questions", "items": [
-      "Case 1: She tried to match the benchmark to her task. Why wasn't that enough, and what should she have done first?",
-      "Case 2: Name every reason the judge might favor the large model. What would a fair comparison look like?",
-      "Case 3: What did the evaluation get right? What can 40 items not tell you, and what did her test set miss?" ],
-      "notes": "0:27–0:40." },
-    { "type": "checklist", "block": 3, "blank": true, "heading": "Model Selection Checklist", "items": [
-      { "name": "Your task, your data", "question": "20–50 examples from the full range, hardest included." },
-      { "name": "Leaderboards shortlist", "question": "Public rankings choose candidates, not winners." },
-      { "name": "Judge the judge", "question": "Randomize, control length, other family, blind human check." },
-      { "name": "Decide on the whole table", "question": "Threshold first; then smallest, cheapest, most private; record origin." } ],
-      "notes": "0:40–0:45 debrief; 0:45–0:50 build." },
-    { "type": "checklist", "block": 3, "heading": "Model Selection Checklist", "items": [
-      { "name": "Your task, your data", "question": "20–50 examples from the full range, hardest included." },
-      { "name": "Leaderboards shortlist", "question": "Public rankings choose candidates, not winners." },
-      { "name": "Judge the judge", "question": "Randomize, control length, other family, blind human check." },
-      { "name": "Decide on the whole table", "question": "Threshold first; then smallest, cheapest, most private; record origin." } ],
-      "notes": "Reveal after the class version." },
-    { "type": "exit", "block": 4, "heading": "Exit ticket", "intro": "Evaluation Plan. For a task in any course where you might use AI.", "items": [
-      { "label": "Test items", "prompt": "Which 20–50 examples, and which are the hardest?" },
-      { "label": "Scorer", "prompt": "Who scores, against what rubric, and how will you check agreement?" },
-      { "label": "Threshold and constraints", "prompt": "What is good enough, and what else limits the choice?" } ],
-      "notes": "0:50–0:57." },
-    { "type": "bridge", "block": 4, "label": "Next week", "text": "Each step passed its own evaluation. How do errors still travel between agents, and where should you look to find where one began?", "next": "Week 9: Agentic Failure Modes, Drift & Compounding Vulnerabilities", "notes": "0:57–1:00. Case 3's planned chain: classify, write catalog entries, cross-reference. Each step passed separately." },
-    { "type": "sources", "heading": "Sources", "items": [
-      "Zheng et al. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023. Panickssery et al. 2024.",
-      "\"Benchmarking is Broken\" (position paper), 2025. Baack, Buschek and Bohacek, FAccT 2026.",
-      "The White House, AI Action Plan (2025); State Council, AI+ Opinions (2025), CSET translation.",
-      "Ertas. \"The 2026 Open Source AI Model Landscape.\"" ], "notes": "Reference slide." }
+    {
+      "type": "title",
+      "kicker": "Week 8 · Module 3: Right-Sizing and Choosing a Model",
+      "title": "Right-Sizing the Model",
+      "subtitle": "Test Before You Choose",
+      "notes": "Method this week; students run it in Week 9."
+    },
+    {
+      "type": "bridge",
+      "block": 1,
+      "label": "Last week we asked",
+      "text": "How would you show that a smaller model is good enough for your task?",
+      "notes": "0:00–0:04. The committee's two questions: how does she know, and should she use a Chinese-lab model?"
+    },
+    {
+      "type": "table",
+      "block": 1,
+      "heading": "Three options, one decision",
+      "columns": [
+        "",
+        "Small open model, your computer",
+        "Open model, hosting company",
+        "Large commercial model"
+      ],
+      "rows": [
+        [
+          "Week 4: where text goes",
+          "Nowhere",
+          "The host, under its terms",
+          "The company, under its terms"
+        ],
+        [
+          "Week 7: cost",
+          "Hardware and time",
+          "Low per use",
+          "Highest per use"
+        ],
+        [
+          "Today: good enough?",
+          "Show it",
+          "Show it",
+          "Show it"
+        ]
+      ],
+      "notes": "0:04–0:07. The choice is made by evidence, not assumed."
+    },
+    {
+      "type": "arc",
+      "block": 1,
+      "heading": "Where we are",
+      "notes": "0:07–0:10. Right-sizing: the smallest option shown to be good enough. Method today; you run it in Week 9."
+    },
+    {
+      "type": "statement",
+      "block": 2,
+      "heading": "Leaderboards vs. your own evaluation",
+      "text": "A leaderboard is someone else's exam.",
+      "caption": "A benchmark is a public test; a leaderboard ranks models on it. Useful for a shortlist. Known problems: test questions leak into training data, results are reported selectively, and a measure that becomes a target stops measuring well (Week 6).",
+      "notes": "0:10–0:14 (Part A)."
+    },
+    {
+      "type": "prompts",
+      "block": 2,
+      "heading": "Building a small evaluation",
+      "items": [
+        "Collect 20–50 real examples from across your material, including the hardest. Define the correct answer or a short rubric for each.",
+        "Run every candidate with the same instructions (Week 3), so differences come from the model.",
+        "Score, ideally with two people separately; check how often you agree. Compare against cost (Week 7) and limits on where it can run (Week 4)."
+      ],
+      "notes": "0:14–0:17 (Part B). An evaluation: a small test you build from your own material to see whether a model does your task well enough. Rubrics, grader agreement and validity are the problems of grading essays."
+    },
+    {
+      "type": "terms",
+      "block": 2,
+      "heading": "AI grading AI",
+      "items": [
+        {
+          "term": "Shown first",
+          "def": "Graders favor the answer shown first."
+        },
+        {
+          "term": "Longer",
+          "def": "Graders favor longer answers."
+        },
+        {
+          "term": "Like its own",
+          "def": "Graders favor answers that resemble their own writing."
+        },
+        {
+          "term": "Fixes",
+          "def": "Shuffle the order, control length, use a different family of models, check against a sample people score blind."
+        }
+      ],
+      "notes": "0:17–0:20. Zheng et al. 2023; Panickssery et al. 2024. Research terms: position, verbosity and self-preference bias."
+    },
+    {
+      "type": "terms",
+      "block": 2,
+      "heading": "Where a model comes from",
+      "items": [
+        {
+          "term": "Similar",
+          "def": "The US and China both treat AI as a national priority and support building computing power and energy; in both, open models serve wide adoption."
+        },
+        {
+          "term": "Different",
+          "def": "US 2025 Action Plan: private investment, data centers, less regulation; leading models mostly through their makers' clouds. China 2025 AI+: dated targets, state-guided planning; many leading open models."
+        },
+        {
+          "term": "For your choice",
+          "def": "An open model on your own computer sends nothing to its maker. Any hosted service, US or Chinese, sends text to that host and its country's laws. Check your institution's rules; record origin, license and host."
+        }
+      ],
+      "notes": "0:20–0:25 (Part C, five minutes). Characterizations to test, not verdicts on either government."
+    },
+    {
+      "type": "lab-setup",
+      "block": 3,
+      "heading": "Lab: is the choice supported?",
+      "quote": "Each student chose a model. Decide whether the evidence supports the choice.",
+      "steps": [
+        "Work in pairs",
+        "Read the three cases",
+        "Answer the three questions",
+        "13 minutes"
+      ],
+      "notes": "0:25–0:27. Constructed for teaching."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 1",
+      "title": "The Excavation Evaluation",
+      "context": "Archaeology. 2,000 pottery descriptions from excavation notebooks; contents may not leave the project's computers.",
+      "turns": [
+        {
+          "who": "Test",
+          "text": "40 items; she and the site director agree on 37. Small model 90%, hosted open 92%, large commercial 94%. Chooses the small model; records cost, energy and the data restriction."
+        },
+        {
+          "who": "Spot check",
+          "text": "1970s notebooks use older type names: small model 7 of 10. Her test items came entirely from the 2019 season."
+        }
+      ],
+      "notes": "Key: strong method, narrow coverage. With 40 items, 90% vs. 94% is under two answers: small tests catch options that aren't good enough, not close rankings. Strongest design; first this week. Bridge builds on it."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 2",
+      "title": "The Leaderboard Pick",
+      "context": "Legal history. Summarizing 300 transcribed 1850s county court estate records.",
+      "turns": [
+        {
+          "who": "Choice",
+          "text": "The model ranked first in a leaderboard's \"legal reasoning\" category, with long thinking time."
+        },
+        {
+          "who": "Check",
+          "text": "Fluent summaries; checking ten, \"dower\" and \"administrator de bonis non\" are paraphrased into modern language that changes their legal meaning."
+        },
+        {
+          "who": "Later",
+          "text": "The legal category consists of modern bar-exam questions."
+        }
+      ],
+      "notes": "Key: a matched-looking benchmark is still someone else's exam. Ten of her own records, scored first, would have shown it."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 3",
+      "title": "The Agreeable Grader",
+      "context": "Women's history. A small model on her own computer vs. a large commercial model, summarizing 60 suffrage pamphlets.",
+      "turns": [
+        {
+          "who": "Judge",
+          "text": "The large model grades every pair 1–10, its own summary always shown first. It prefers the large model 52 of 60 times."
+        },
+        {
+          "who": "Check",
+          "text": "She and a classmate score 15 pairs blind: equally accurate. The large model's summaries are about twice as long."
+        }
+      ],
+      "notes": "Key: shown first, longer, its own family [position, verbosity, self-preference]. The blind human sample was the real evaluation."
+    },
+    {
+      "type": "prompts",
+      "block": 3,
+      "heading": "Pair questions",
+      "items": [
+        "Case 1: What did the evaluation get right? What can 40 items not tell you, and what did her test items miss?",
+        "Case 2: She tried to match the benchmark to her task. Why wasn't that enough, and what should she have done first?",
+        "Case 3: Name every reason the grader might favor the large model. What would a fair comparison look like?"
+      ],
+      "notes": "0:27–0:40."
+    },
+    {
+      "type": "checklist",
+      "block": 3,
+      "blank": true,
+      "heading": "Model Choice Checklist",
+      "items": [
+        {
+          "name": "Your task, your material",
+          "question": "20–50 examples from the full range, hardest included."
+        },
+        {
+          "name": "Leaderboards make a shortlist",
+          "question": "Public rankings choose candidates, not winners."
+        },
+        {
+          "name": "Check the grader",
+          "question": "Shuffle, control length, other family, blind human check."
+        },
+        {
+          "name": "Decide on the whole table",
+          "question": "Pass mark first; then smallest, cheapest, most private; record origin."
+        }
+      ],
+      "notes": "0:40–0:45 debrief; 0:45–0:50 build."
+    },
+    {
+      "type": "checklist",
+      "block": 3,
+      "heading": "Model Choice Checklist",
+      "items": [
+        {
+          "name": "Your task, your material",
+          "question": "20–50 examples from the full range, hardest included."
+        },
+        {
+          "name": "Leaderboards make a shortlist",
+          "question": "Public rankings choose candidates, not winners."
+        },
+        {
+          "name": "Check the grader",
+          "question": "Shuffle, control length, other family, blind human check."
+        },
+        {
+          "name": "Decide on the whole table",
+          "question": "Pass mark first; then smallest, cheapest, most private; record origin."
+        }
+      ],
+      "notes": "Reveal after the class version."
+    },
+    {
+      "type": "exit",
+      "block": 4,
+      "heading": "Exit ticket",
+      "intro": "Evaluation plan for Week 9. Choose a task from another course, using material you're allowed to give an AI tool. Bring it next week.",
+      "items": [
+        {
+          "label": "Test items",
+          "prompt": "Which 20 examples will you bring, and which are the hardest?"
+        },
+        {
+          "label": "Scoring",
+          "prompt": "What counts as correct for each, and who will score with you?"
+        },
+        {
+          "label": "Pass mark and limits",
+          "prompt": "What score is good enough, and what else limits the choice?"
+        }
+      ],
+      "notes": "0:50–0:57."
+    },
+    {
+      "type": "bridge",
+      "block": 4,
+      "label": "Next week",
+      "text": "How many test items, from where, would make you confident enough to choose a model?",
+      "next": "Week 9: Run Your Evaluation",
+      "notes": "0:57–1:00. Case 1: 40 items showed the models were close, not which was best, and missed the older notebooks. Next week is a working session on students' own material."
+    },
+    {
+      "type": "sources",
+      "heading": "Sources",
+      "items": [
+        "Zheng et al. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023. Panickssery et al. 2024.",
+        "\"Benchmarking is Broken\" (position paper), 2025. Baack, Buschek and Bohacek, FAccT 2026.",
+        "The White House, AI Action Plan (2025); State Council, AI+ Opinions (2025), CSET translation.",
+        "Ertas. \"The 2026 Open Source AI Model Landscape.\""
+      ],
+      "notes": "Reference slide."
+    }
   ]
 }

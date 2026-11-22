@@ -169,29 +169,25 @@
     },
     {
       "week": 8,
-      "checklist": "Model Selection Evaluation: Your task, your data; Leaderboards shortlist; they don't decide; Judge the judge; Decide on the whole table",
+      "checklist": "Model Choice: Your task, your material; Leaderboards make a shortlist; Check the grader; Decide on the whole table",
       "domainsUsed": [
         "Summaries of 1850s county court estate records (legal history)",
         "Summaries of suffrage pamphlets judged by a model (women's history)",
         "Classifying pottery descriptions from excavation notebooks (archaeology)"
       ],
       "keyTerms": [
-        "task evaluation",
-        "test set",
+        "evaluation",
+        "benchmark",
+        "leaderboard",
+        "test items",
         "rubric",
-        "inter-rater agreement",
-        "validity",
-        "benchmark contamination",
-        "selective reporting",
-        "model-as-judge",
-        "position bias",
-        "verbosity bias",
-        "self-preference",
-        "decision table",
-        "model origin",
-        "data jurisdiction"
+        "agreement between scorers",
+        "AI grading AI",
+        "pass mark",
+        "license",
+        "where a model comes from"
       ],
-      "closingBridge": "Each step passed its own evaluation. How do errors still travel between agents, and where should you look to find where one began?",
+      "closingBridge": "How many test items, from where, would make you confident enough to choose a model?",
       "reconciles": [
         "Week 7 'smallest adequate tool' gets a method for 'adequate'",
         "Week 4 deployment options and 'host, not license' become decision-table columns",
