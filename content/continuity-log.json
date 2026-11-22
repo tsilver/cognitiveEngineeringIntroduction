@@ -268,21 +268,20 @@
     },
     {
       "week": 12,
-      "checklist": "Deliberate Workflow Rubric: Allocation with reasons; Boundaries; Evidence; Audit and disclosure",
+      "checklist": "Deliberate Workflow Rubric: Who does what, and why; Limits; Evidence; Audit and disclosure",
       "domainsUsed": [
         "Reconstruction-era Ohio newspapers for a thesis (history)",
         "Handwritten letters from the 1918 influenza epidemic (public health history)",
         "Pennsylvania Dutch heritage-language documentation (linguistics)"
       ],
       "keyTerms": [
-        "allocation map",
-        "workflow phase",
+        "Deliberate AI Toolkit",
+        "who-does-what map",
         "audit rubric",
-        "over-delegation and under-delegation",
-        "learning goal",
-        "methods section as disclosure"
+        "failing in both directions",
+        "methods note"
       ],
-      "closingBridge": "Why is your workflow proportional, and what would change your answer in five years?",
+      "closingBridge": "Why is your workflow right-sized, and what would change your answer in five years?",
       "reconciles": [
         "Maps all ten prior checklists to workflow phases",
         "Corrects 'writing is human-only' to human-led with bounded compute, per the course AI policy"

@@ -1,14 +1,14 @@
 {
-  "week": 11,
-  "version": "v3",
+  "week": 12,
+  "version": "v4",
   "sourceLesson": "lesson.md",
   "slides": [
     {
       "type": "title",
-      "kicker": "Week 11 · Module 5: Synthesis",
-      "title": "The Allocation Map",
-      "subtitle": "Designing a Deliberate Cognitive Engineering Workflow",
-      "notes": "Opens Module 5. Capstone toolkits due this week."
+      "kicker": "Week 12 · Module 5: Your Workflow and Its Defense",
+      "title": "Your Own AI Workflow",
+      "subtitle": "The who-does-what map and an audit rubric",
+      "notes": "Opens Module 5. Toolkit drafts due this week; final in Week 13."
     },
     {
       "type": "bridge",
@@ -21,47 +21,52 @@
       "type": "arc",
       "block": 1,
       "heading": "Opening Module 5",
-      "notes": "0:04–0:10. Ten checklists, one design task. Next week: the defense."
+      "notes": "0:04–0:10. Eleven checklists, one design task. Deliberate AI Toolkit: a documented workflow showing which tools you use, their limits and how you check them. Draft due now; final Week 13; oral defenses Weeks 14–15."
     },
     {
       "type": "table",
       "block": 2,
-      "heading": "The allocation map",
+      "heading": "The who-does-what map",
       "columns": [
-        "Phase",
-        "Allocation",
+        "Step",
+        "Who does it",
         "Checklists"
       ],
       "rows": [
         [
           "Frame the question",
-          "Human",
+          "You",
           "W1"
         ],
         [
           "Gather and weigh sources",
-          "Human, compute, agent",
-          "W2, W5, W10"
+          "You, a machine or an agent",
+          "W2, W5, W11"
         ],
         [
-          "Choose and process with models",
-          "Smallest model shown adequate",
-          "W3, W4, W7, W8"
+          "Choose and run models",
+          "Smallest model shown good enough",
+          "W3, W4, W7, W8, W9"
         ],
         [
           "Analyze and interpret",
-          "Human, with compute support",
+          "You, with machine help",
           "W1, W6"
         ],
         [
           "Write",
-          "Human-led; bounded compute for mechanics",
+          "You lead; machines for mechanics",
           "W1, AI policy"
         ],
         [
-          "Verify and disclose",
-          "Human plus external checks",
-          "W6, W9, W7, AI policy"
+          "Check",
+          "You, plus outside checks",
+          "W6, W10"
+        ],
+        [
+          "Disclose",
+          "You",
+          "AI policy, W7"
         ]
       ],
       "notes": "0:10–0:16 (Part A). Every assignment has a reason."
@@ -71,22 +76,22 @@
       "block": 2,
       "heading": "From map to audit rubric",
       "text": "For each phase: what evidence would show it worked?",
-      "caption": "Samples and error rates, correction logs, energy with its boundary, a record of consent. The methods section exists so others can evaluate the work. This course publishes its own prompts, drafts and audits: audit it too.",
+      "caption": "Samples and error rates, correction logs, energy with what was counted, a record of consent. The methods section exists so others can judge the work. This course publishes its own prompts, drafts and audits (\"How I Built This\"): audit it too.",
       "notes": "0:16–0:21 (Part B)."
     },
     {
       "type": "statement",
       "block": 2,
-      "heading": "Two failure directions",
-      "text": "Delegate too much, and judgment is dispossessed. Delegate too little, and judgment is spent on mechanics.",
-      "caption": "Which is the failure depends on the learning goal.",
+      "heading": "Failing in both directions",
+      "text": "Hand off too much, and your judgment is taken away. Hand off too little, and it is spent on mechanics.",
+      "caption": "Which is the failure depends on what you're trying to learn.",
       "notes": "0:21–0:25 (Part C)."
     },
     {
       "type": "lab-setup",
       "block": 3,
-      "heading": "Lab: proportional either way?",
-      "quote": "Three capstone drafts. Each student worked hard. Decide whether the allocation is proportional, in either direction.",
+      "heading": "Lab: right-sized either way?",
+      "quote": "Three capstone drafts. Each student worked hard. Decide whether each is right-sized, and if not, in which direction it fails.",
       "steps": [
         "Work in pairs",
         "Read the three drafts",
@@ -99,42 +104,6 @@
       "type": "case",
       "block": 3,
       "label": "Case 1",
-      "title": "The Complete Pipeline",
-      "context": "History thesis on Reconstruction-era Ohio newspapers.",
-      "turns": [
-        {
-          "who": "Design",
-          "text": "Read-only nightly search agent; local extraction model; a reasoning model offers three candidate arguments and she chooses one; writer agent drafts from her outline; critic agent checks every citation; she revises."
-        },
-        {
-          "who": "Safeguards",
-          "text": "Provenance on every claim; sampling across the run; energy per chapter."
-        }
-      ],
-      "notes": "Key: excellent engineering, dispossessed judgment. Week 1 Case 1 at thesis scale. What work did choosing replace?"
-    },
-    {
-      "type": "case",
-      "block": 3,
-      "label": "Case 2",
-      "title": "The Clean Hands",
-      "context": "Public health history. How families described illness and care in 300 handwritten pages from the 1918 influenza epidemic.",
-      "turns": [
-        {
-          "who": "Design",
-          "text": "No AI except spellcheck; every page transcribed by hand."
-        },
-        {
-          "who": "Result",
-          "text": "Week 10: transcription done; two weeks left for analysis and writing."
-        }
-      ],
-      "notes": "Key: disproportion in the other direction. In paleography, transcription is the point; here it isn't. Sample by hand, local handwriting model, verify against images."
-    },
-    {
-      "type": "case",
-      "block": 3,
-      "label": "Case 3",
       "title": "The Heritage Language Toolkit",
       "context": "Linguistics. Pennsylvania Dutch with speakers in an Ohio community; recordings may not leave her encrypted laptop.",
       "turns": [
@@ -147,16 +116,52 @@
           "text": "Sampled error rates, correction log, energy estimate. No step where community members review entries."
         }
       ],
-      "notes": "Key: strong design, missing people. Week 10 belongs in the audit, not only the agreement."
+      "notes": "Key: strong design, missing people. Week 11 belongs in the audit, not only the agreement. Strongest; first this week."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 2",
+      "title": "The Complete Setup",
+      "context": "History thesis on Reconstruction-era Ohio newspapers.",
+      "turns": [
+        {
+          "who": "Design",
+          "text": "Read-only nightly search agent; local extraction model; a model with long thinking time offers three candidate arguments and she chooses one; writer agent drafts from her outline; critic agent checks every citation; she revises."
+        },
+        {
+          "who": "Safeguards",
+          "text": "Provenance on every claim; sampling across the run; energy per chapter."
+        }
+      ],
+      "notes": "Key: excellent design, judgment taken away. Week 1 Case 1 at thesis scale. What work did choosing replace?"
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 3",
+      "title": "The Clean Hands",
+      "context": "Public health history. How families described illness and care in 300 handwritten pages from the 1918 influenza epidemic.",
+      "turns": [
+        {
+          "who": "Design",
+          "text": "No AI except spellcheck; every page transcribed by hand."
+        },
+        {
+          "who": "Result",
+          "text": "Week 10: transcription done; two weeks left for analysis and writing."
+        }
+      ],
+      "notes": "Key: failing in the other direction. In paleography, transcription is the point; here it isn't. Sample by hand, handwriting model on her own computer, check against images."
     },
     {
       "type": "prompts",
       "block": 3,
       "heading": "Pair questions",
       "items": [
-        "Case 1: Every safeguard is present. What work did choosing among three arguments replace?",
-        "Case 2: What did avoiding AI cost? Would your answer change in a paleography course?",
-        "Case 3: Who is missing from the audit rubric, and what would including them look like?"
+        "Case 1: Who is missing from the audit rubric, and what would including them look like?",
+        "Case 2: Every safeguard is present. What work did choosing among three arguments replace?",
+        "Case 3: What did avoiding AI cost? Would your answer change in a paleography course?"
       ],
       "notes": "0:27–0:40."
     },
@@ -167,23 +172,23 @@
       "heading": "Deliberate Workflow Rubric",
       "items": [
         {
-          "name": "Allocation with reasons",
-          "question": "Fits the learning goal; guards both directions."
+          "name": "Who does what, and why",
+          "question": "Fits what you're learning; guards both directions."
         },
         {
-          "name": "Boundaries",
-          "question": "Data obligations, host terms, permissions, consent."
+          "name": "Limits",
+          "question": "Duties with the data, host terms, permissions, consent."
         },
         {
           "name": "Evidence",
-          "question": "Harness, provenance, external checks; a task evaluation, error rate and log."
+          "question": "Instructions, sources kept, outside checks; an evaluation, error rate and log."
         },
         {
           "name": "Audit and disclosure",
-          "question": "Methods note: AI use, failures, costs with boundary."
+          "question": "Methods note: AI use, failures found, energy and what was counted."
         }
       ],
-      "notes": "0:40–0:45 debrief; 0:45–0:50 build. Used for the Week 12 defense."
+      "notes": "0:40–0:45 debrief; 0:45–0:50 build. Used to judge the written toolkit; peer examiners use it to prepare questions."
     },
     {
       "type": "checklist",
@@ -191,20 +196,20 @@
       "heading": "Deliberate Workflow Rubric",
       "items": [
         {
-          "name": "Allocation with reasons",
-          "question": "Fits the learning goal; guards both directions."
+          "name": "Who does what, and why",
+          "question": "Fits what you're learning; guards both directions."
         },
         {
-          "name": "Boundaries",
-          "question": "Data obligations, host terms, permissions, consent."
+          "name": "Limits",
+          "question": "Duties with the data, host terms, permissions, consent."
         },
         {
           "name": "Evidence",
-          "question": "Harness, provenance, external checks; a task evaluation, error rate and log."
+          "question": "Instructions, sources kept, outside checks; an evaluation, error rate and log."
         },
         {
           "name": "Audit and disclosure",
-          "question": "Methods note: AI use, failures, costs with boundary."
+          "question": "Methods note: AI use, failures found, energy and what was counted."
         }
       ],
       "notes": "Reveal after the class version."
@@ -213,19 +218,19 @@
       "type": "exit",
       "block": 4,
       "heading": "Exit ticket",
-      "intro": "One Revision. For your own capstone toolkit.",
+      "intro": "One revision. For your own toolkit.",
       "items": [
         {
-          "label": "Weakest phase",
-          "prompt": "Where is your allocation hardest to defend, and in which direction?"
+          "label": "Weakest step",
+          "prompt": "Where is your who-does-what choice hardest to defend, and in which direction?"
         },
         {
           "label": "Revision",
-          "prompt": "One change before you submit."
+          "prompt": "One change before the final is due in Week 13."
         },
         {
           "label": "Evidence",
-          "prompt": "What will you show next week to demonstrate proportionality?"
+          "prompt": "What will you show to demonstrate it is right-sized?"
         }
       ],
       "notes": "0:50–0:57."
@@ -234,9 +239,9 @@
       "type": "bridge",
       "block": 4,
       "label": "Next week",
-      "text": "Why is your workflow proportional, and what would change your answer in five years?",
-      "next": "Week 12: Capstone Portfolio Defense & Future Horizons",
-      "notes": "0:57–1:00. Assign: opening of 'AI as Normal Technology', summary of 'AI 2027', and their joint 'Common Ground' article."
+      "text": "Why is your workflow right-sized, and what would change your answer in five years?",
+      "next": "Week 13: Workshop",
+      "notes": "0:57–1:00. Next week: peer review and practice questions. Assign: opening of 'AI as Normal Technology', summary of 'AI 2027', and their joint 'Common Ground' article."
     }
   ]
 }

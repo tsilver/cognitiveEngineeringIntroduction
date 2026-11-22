@@ -2,27 +2,27 @@
   "week": 12,
   "module": 5,
   "slug": "week-12",
-  "title": "Designing a Deliberate Cognitive Engineering Workflow",
-  "status": "pilot-review",
-  "currentVersion": "v3",
+  "title": "Designing Your Own AI Workflow",
+  "status": "draft-3-review",
+  "currentVersion": "v4",
   "checklist": {
     "name": "Deliberate Workflow Rubric",
     "items": [
       {
-        "name": "Allocation with reasons",
-        "question": "Is every phase assigned, with a reason that fits the learning goal and guards against over- and under-delegation?"
+        "name": "Who does what, and why",
+        "question": "Fits what you're learning; guards both directions."
       },
       {
-        "name": "Boundaries",
-        "question": "Are data obligations, host terms, permissions and consent stated for each tool?"
+        "name": "Limits",
+        "question": "Duties with the data, host terms, permissions, consent."
       },
       {
         "name": "Evidence",
-        "question": "Do harnesses, provenance and external checks make the work inspectable, with a sampled error rate and correction log?"
+        "question": "Instructions, sources kept, outside checks; an evaluation, error rate and log."
       },
       {
         "name": "Audit and disclosure",
-        "question": "Does a methods note report AI use, failures found, and costs with their boundary?"
+        "question": "Methods note: AI use, failures found, energy and what was counted."
       }
     ]
   },
@@ -32,18 +32,17 @@
     "Pennsylvania Dutch heritage-language documentation (linguistics)"
   ],
   "keyTerms": [
-    "allocation map",
-    "workflow phase",
+    "Deliberate AI Toolkit",
+    "who-does-what map",
     "audit rubric",
-    "over-delegation and under-delegation",
-    "learning goal",
-    "methods section as disclosure"
+    "failing in both directions",
+    "methods note"
   ],
   "reconciles": [
     "Maps all ten prior checklists to workflow phases",
     "Corrects 'writing is human-only' to human-led with bounded compute, per the course AI policy"
   ],
-  "closingBridge": "Why is your workflow proportional, and what would change your answer in five years?",
+  "closingBridge": "Why is your workflow right-sized, and what would change your answer in five years?",
   "sources": [],
   "versions": [
     {
@@ -76,6 +75,29 @@
         "Rubric 'Evidence' criterion now names a task evaluation as strong evidence."
       ],
       "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
+    },
+    {
+      "version": "v4",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v4-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3: renumbered from Draft 2 Week 11 and rewritten in plain language; capstone timeline moved to a Week 13 final and oral defenses in Weeks 14-15.",
+      "changes": [
+        "Renumbered to Week 12; opens Module 5 ('Your Workflow and Its Defense'). Toolkit draft due now, final in Week 13.",
+        "All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 8.9).",
+        "'Allocation map' becomes the 'who-does-what map', listing all eleven Draft 3 checklists.",
+        "The Deliberate Workflow Rubric judges the written toolkit; peer examiners use it to prepare questions. The oral-defense rubric is separate (Weeks 14-15).",
+        "Lab cases reordered: the strongest draft (Heritage Language Toolkit) is now Case 1.",
+        "Look-ahead readings now assigned for Week 13."
+      ],
+      "draft": "versions/v4-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/03-d3-rewrite-prompt.md",
+        "prompts/04-d3-audit-prompt.md"
+      ]
     }
   ],
   "draft2Week": 11
