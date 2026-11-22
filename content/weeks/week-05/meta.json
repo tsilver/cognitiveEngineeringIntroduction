@@ -1,18 +1,95 @@
 {
-  "week": 5, "module": 2, "slug": "week-05",
-  "title": "Always-On Agents: Muse, Dots, and Grok Bot",
-  "status": "pilot-review", "currentVersion": "v2",
-  "checklist": { "name": "Delegation Boundaries Checklist", "items": [
-    { "name": "Read, write, send, spend", "question": "Is each kind of action granted separately and only where needed?" },
-    { "name": "Voice", "question": "May the agent speak or make commitments on your behalf, and to whom?" },
-    { "name": "Totals, not just actions", "question": "Are there limits on cumulative spending and actions, not only per action?" },
-    { "name": "Coverage", "question": "What does the agent's schedule or scope miss, and when will you look yourself?" } ] },
-  "domainsUsed": ["Campus literary magazine submissions (creative writing, editing)", "Thesis research trip to a state archive with grant budget (history)", "City council agenda monitoring for the campus newspaper (journalism, civic life)"],
-  "keyTerms": ["standing delegation", "always-on agent", "agent's own computer", "connectors and plugins", "memory", "triggers", "permission model", "read / write / send / spend", "mandatory approval", "independent gate (Sentinel)", "principal and agent", "apparent authority", "prompt injection (named only)"],
-  "reconciles": ["Week 3 harness becomes standing instructions", "Week 4 host-terms question applies to the agent's cloud computer", "Distinguishes permission gates from Week 6 critics"],
+  "week": 5,
+  "module": 2,
+  "slug": "week-05",
+  "title": "Agents That Keep Working: Muse, Dots and Grok Bot",
+  "status": "draft-3-review",
+  "currentVersion": "v3",
+  "checklist": {
+    "name": "Agent Permissions Checklist",
+    "items": [
+      {
+        "name": "Read, write, send, spend",
+        "question": "Grant each one separately, only where needed."
+      },
+      {
+        "name": "Voice",
+        "question": "May it speak or make promises for you, and to whom?"
+      },
+      {
+        "name": "Totals, not just actions",
+        "question": "Limit total spending and total actions."
+      },
+      {
+        "name": "Coverage",
+        "question": "What does its schedule miss, and when will you look yourself?"
+      }
+    ]
+  },
+  "domainsUsed": [
+    "Campus literary magazine submissions (creative writing, editing)",
+    "Thesis research trip to a state archive with grant budget (history)",
+    "City council agenda monitoring for the campus newspaper (journalism, civic life)"
+  ],
+  "keyTerms": [
+    "agent",
+    "standing permission",
+    "read, write, send, spend",
+    "approval step",
+    "apparent authority",
+    "prompt injection (named)"
+  ],
+  "reconciles": [
+    "Week 3 harness becomes standing instructions",
+    "Week 4 host-terms question applies to the agent's cloud computer",
+    "Distinguishes permission gates from Week 6 critics"
+  ],
   "closingBridge": "When should an agent fix its own work, and who checks the fix?",
-  "sources": ["meta-2026-muse", "openai-2026-dots", "xai-2026-grok-bot"],
+  "sources": [
+    "meta-2026-muse",
+    "openai-2026-dots",
+    "xai-2026-grok-bot"
+  ],
   "versions": [
-    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
-    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 11 findings, including primary sources for all three products, corrected Grok Bot description, permission details, a Week 6 boundary clarification, agency-law framing and a developed bridge." } ]
+    {
+      "version": "v1",
+      "file": "versions/v1-draft.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/01-generation-prompt.md",
+      "summary": "First draft from the generation template."
+    },
+    {
+      "version": "v2",
+      "file": "lesson.md",
+      "snapshot": "versions/v2-final.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/02-audit-prompt.md",
+      "audit": "audit.md",
+      "summary": "Revised after the stress-test audit: 11 findings, including primary sources for all three products, corrected Grok Bot description, permission details, a Week 6 boundary clarification, agency-law framing and a developed bridge."
+    },
+    {
+      "version": "v3",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v3-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3 plain-language rewrite for the 15-week Honors edition.",
+      "changes": [
+        "All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 7.9).",
+        "Title: 'Agents That Keep Working: Muse, Dots and Grok Bot'. Defines agent, standing permission and apparent authority.",
+        "'Permission model', 'mandatory approval', 'independent gate' and 'standing delegation' replaced.",
+        "Lab cases reordered: the strongest design (Council Watcher) is now Case 1; Magazine Assistant is Case 3.",
+        "Checklist renamed 'Agent Permissions Checklist'. Forward reference to prompt injection now Week 10."
+      ],
+      "draft": "versions/v3-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/03-d3-rewrite-prompt.md",
+        "prompts/04-d3-audit-prompt.md"
+      ]
+    }
+  ]
 }

@@ -96,26 +96,19 @@
     },
     {
       "week": 5,
-      "checklist": "Delegation Boundaries: Read, write, send, spend; Voice; Totals, not just actions; Coverage",
+      "checklist": "Agent Permissions: Read, write, send, spend; Voice; Totals, not just actions; Coverage",
       "domainsUsed": [
         "Campus literary magazine submissions (creative writing, editing)",
         "Thesis research trip to a state archive with grant budget (history)",
         "City council agenda monitoring for the campus newspaper (journalism, civic life)"
       ],
       "keyTerms": [
-        "standing delegation",
-        "always-on agent",
-        "agent's own computer",
-        "connectors and plugins",
-        "memory",
-        "triggers",
-        "permission model",
-        "read / write / send / spend",
-        "mandatory approval",
-        "independent gate (Sentinel)",
-        "principal and agent",
+        "agent",
+        "standing permission",
+        "read, write, send, spend",
+        "approval step",
         "apparent authority",
-        "prompt injection (named only)"
+        "prompt injection (named)"
       ],
       "closingBridge": "When should an agent fix its own work, and who checks the fix?",
       "reconciles": [
