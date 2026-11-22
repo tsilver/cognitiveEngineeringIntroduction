@@ -230,8 +230,8 @@
       "slug": "week-14",
       "title": "Oral Defenses I",
       "shortTitle": "Oral Defenses I",
-      "status": "planned",
-      "version": null,
+      "status": "draft-3-review",
+      "version": "v1",
       "draft2Week": null
     },
     {
@@ -240,8 +240,8 @@
       "slug": "week-15",
       "title": "Oral Defenses II",
       "shortTitle": "Oral Defenses II",
-      "status": "planned",
-      "version": null,
+      "status": "draft-3-review",
+      "version": "v1",
       "draft2Week": null
     }
   ],

@@ -308,6 +308,34 @@
         "Uses the Week 11 rubric for scoring",
         "Final list synthesizes all checklists"
       ]
+    },
+    {
+      "week": 14,
+      "checklist": "Oral Defense Rubric: Explain the workflow; Justify the choices; Answer a challenge; Name the limits",
+      "domainsUsed": [
+        "Students' own Deliberate AI Toolkits (oral defense)"
+      ],
+      "keyTerms": [
+        "oral defense",
+        "peer examiner",
+        "oral defense rubric",
+        "examiner sheet"
+      ],
+      "closingBridge": "What did today's questions show you that the written toolkits didn't?"
+    },
+    {
+      "week": 15,
+      "checklist": "Oral Defense Rubric: Explain the workflow; Justify the choices; Answer a challenge; Name the limits",
+      "domainsUsed": [
+        "Students' own Deliberate AI Toolkits (oral defense)"
+      ],
+      "keyTerms": [
+        "oral defense",
+        "final reflection",
+        "course feedback",
+        "reviewing the oral examination"
+      ],
+      "closingBridge": "Is AI an oracle or a partner, and what is your answer now?"
     }
   ],
   "forwardCommitments": [

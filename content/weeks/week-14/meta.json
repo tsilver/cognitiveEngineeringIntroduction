@@ -1,0 +1,57 @@
+{
+  "week": 14,
+  "module": 5,
+  "slug": "week-14",
+  "currentVersion": "v1",
+  "versions": [
+    {
+      "version": "v1",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v1-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "New week for the 15-week Honors edition: the first oral defense session.",
+      "changes": [
+        "Written from the filled generation prompt with the examination-session exception, and audited with the instructor's audit prompt plus the plain-language check.",
+        "Audit fixes: a freeze pause comes out of the changeover; students not presenting or examining write one question per defense; long sentences split (grade 12.2 to 10.4)."
+      ],
+      "draft": "versions/v1-draft.md",
+      "audit": "audit.md",
+      "prompts": []
+    }
+  ],
+  "checklist": {
+    "name": "Oral Defense Rubric",
+    "items": [
+      {
+        "name": "Explain the workflow",
+        "question": "Walk through the steps and how they connect, including where work is checked."
+      },
+      {
+        "name": "Justify the choices",
+        "question": "What thinking each of your steps protects, and why each hand-off is safe enough."
+      },
+      {
+        "name": "Answer a challenge",
+        "question": "Answer the question asked; adjust or defend the design with evidence."
+      },
+      {
+        "name": "Name the limits",
+        "question": "What it can't guarantee, and how you'd find out or what would change it."
+      }
+    ]
+  },
+  "keyTerms": [
+    "oral defense",
+    "peer examiner",
+    "oral defense rubric",
+    "examiner sheet"
+  ],
+  "domainsUsed": [
+    "Students' own Deliberate AI Toolkits (oral defense)"
+  ],
+  "closingBridge": "What did today's questions show you that the written toolkits didn't?",
+  "title": "Oral Defenses I",
+  "status": "draft-3-review"
+}

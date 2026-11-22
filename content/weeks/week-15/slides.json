@@ -1,0 +1,37 @@
+{
+  "week": 15,
+  "version": "v1",
+  "sourceLesson": "lesson.md",
+  "blocks": [
+    {"block": 1, "start": "0:00", "end": "0:01", "name": "Start", "short": "Start"},
+    {"block": 2, "start": "0:01", "end": "0:21", "name": "Defenses 7–8", "short": "Defenses 7–8"},
+    {"block": 3, "start": "0:21", "end": "0:41", "name": "Defenses 9–10", "short": "Defenses 9–10"},
+    {"block": 4, "start": "0:41", "end": "1:00", "name": "Defenses 11–12", "short": "Defenses 11–12"}
+  ],
+  "slides": [
+    {"type": "title", "kicker": "Week 15 · Module 5: Your Workflow and Its Defense", "title": "Oral Defenses II", "subtitle": "Six defenses, then a last word in writing",
+     "notes": "Same format as Week 14. While students settle, show the best practice questions from Week 13 (anonymous)."},
+    {"type": "table", "block": 1, "heading": "Each defense: 10 minutes",
+     "columns": ["Minutes", "What happens"],
+     "rows": [["0–3", "You present: your who-does-what map, key choices and reasons"],
+       ["3–8", "Questions: first examiner, second examiner, then the instructor"],
+       ["8–9", "Everyone scores in silence"],
+       ["9–10", "Changeover"]],
+     "notes": "0:00–0:01. Repeat Week 14's three points. Give the closing words now: reflection and feedback due within 48 hours."},
+    {"type": "statement", "block": 2, "heading": "Defense in progress", "text": "Why is this workflow right-sized?",
+     "caption": "Explain · Justify · Answer a challenge · Name the limits",
+     "notes": "Leave this up during defenses. Firm timing; a 'limits' question for every student; record right after each defense."},
+    {"type": "exit", "block": 4, "heading": "Final reflection (within 48 hours)", "intro": "Your last AI Process Log entry.",
+     "items": [{"label": "Keep", "prompt": "One choice from your toolkit you're confident you will keep."},
+       {"label": "Revisit", "prompt": "One you expect to change as AI changes, and what would trigger it."},
+       {"label": "Return to Week 1", "prompt": "Is AI an oracle or a partner? What is your answer now?"}],
+     "notes": "Show at the start and leave the link in the LMS."},
+    {"type": "prompts", "block": 4, "heading": "Course feedback",
+     "items": ["Which week should change most, and how?",
+       "Did the oral defense let you show what you learned? What would make it fairer?",
+       "Was the Course Lexicon useful? Which words should be added?"],
+     "notes": "This is a draft edition: prompts, drafts, audits and sources are published, and 'How I Built This' records how it was made. Feedback that changes the next edition is credited in its changelog."},
+    {"type": "bridge", "block": 4, "label": "The last question", "text": "Is AI an oracle or a partner, and what is your answer now?",
+     "notes": "Thank the class as they leave. After the course: review whether the oral examination worked (see the guide's table)."}
+  ]
+}

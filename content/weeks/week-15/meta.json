@@ -1,0 +1,57 @@
+{
+  "week": 15,
+  "module": 5,
+  "slug": "week-15",
+  "currentVersion": "v1",
+  "versions": [
+    {
+      "version": "v1",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v1-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "New week for the 15-week Honors edition: the second oral defense session, the final reflection and course feedback, and a review of whether the oral examination worked.",
+      "changes": [
+        "Written from the filled generation prompt with the examination-session exception, and audited with the instructor's audit prompt plus the plain-language check.",
+        "Audit fixes: closing words moved to the start minute (the last defense ends on the hour); an inaccurate sentence removed."
+      ],
+      "draft": "versions/v1-draft.md",
+      "audit": "audit.md",
+      "prompts": []
+    }
+  ],
+  "checklist": {
+    "name": "Oral Defense Rubric",
+    "items": [
+      {
+        "name": "Explain the workflow",
+        "question": "Walk through the steps and how they connect, including where work is checked."
+      },
+      {
+        "name": "Justify the choices",
+        "question": "What thinking each of your steps protects, and why each hand-off is safe enough."
+      },
+      {
+        "name": "Answer a challenge",
+        "question": "Answer the question asked; adjust or defend the design with evidence."
+      },
+      {
+        "name": "Name the limits",
+        "question": "What it can't guarantee, and how you'd find out or what would change it."
+      }
+    ]
+  },
+  "keyTerms": [
+    "oral defense",
+    "final reflection",
+    "course feedback",
+    "reviewing the oral examination"
+  ],
+  "domainsUsed": [
+    "Students' own Deliberate AI Toolkits (oral defense)"
+  ],
+  "closingBridge": "Is AI an oracle or a partner, and what is your answer now?",
+  "title": "Oral Defenses II",
+  "status": "draft-3-review"
+}
