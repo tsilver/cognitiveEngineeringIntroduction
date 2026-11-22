@@ -242,7 +242,7 @@
     "2026-draft-2": {
       "folder": "1xU4bkQaOli6jPSFZNvbQ_NuGFNt8zIa7",
       "folderName": "Edition 2026-draft-2 (created 2026-11-22)",
-      "status": "current",
+      "status": "frozen practitioner baseline",
       "subfolders": {
         "planning": "1QRDZ_Siw-_xM2LXDjWmiJPAGzJMt5V9H",
         "module1": "1Ra6x1ibo9y1pw04Ott_TD5zYmEHlihqp",
@@ -326,14 +326,111 @@
     "2026-draft-3": {
       "folder": "1hRKjCYwtVH_VRmN1NVDFmvT7LKxdOM_s",
       "folderName": "Edition 2026-draft-3 \u2013 Honors 15-week (created 2026-11-22)",
-      "status": "planning",
+      "status": "current",
       "subfolders": {
-        "planning": "1d56rd1Ro0wi8ltIxnVMdNKGQ3y1jWpF4"
+        "planning": "1d56rd1Ro0wi8ltIxnVMdNKGQ3y1jWpF4",
+        "lexicon": "1bpcOCqqZNdvem6wiXDp4hK6FmeKlahSi",
+        "module1": "1fEPmIqyuNbrSzyK6spe-eqe1UUXEuLUw",
+        "module2": "1S2ATmF8V0_szoom1VohMZiqsTsUOE8o_",
+        "module3": "1OO1XuL4va4FkZrIttDNZhOYAB7Qu_59k",
+        "module4": "1oSPr0916ZAOFbzAU9bijuBUVULycGwAs",
+        "module5": "1UfcphTPFFZKTaTPyItAHRY67nF6Wn40V",
+        "productSource": "1GxAAPh6SnnreKfHiEbMH_V8uBIQ0U4sX"
       },
       "planning": {
-        "lexiconReview": "1sQTIRLDs9p274gCGZeBHQnt_umfzq4WKu-4S9jjiSDk",
-        "instructionsLog": "1Ra5KOuhSktC8x6lz9puep22I8IvD630WcvVTdoUxzwk"
-      }
+        "syllabus": "1x5w9KzKjhFIJmURBmSA10iS8JUF3Ca8RolU3y2t3t-I",
+        "wordListApproved": "1XKh82cYJUGpn1dzvchkqVLYOsxZMWsmiBhBpMSIGBkk",
+        "methodology": "1we65OjHw5rxVk62zCbOMv4lwrOMbQANbEJ2Js8p7-vc",
+        "continuityLog": "14mCUAJvo5tmtUfYaIo0Fm47MavnNVRsCUMeuf9NggB0",
+        "sources": "1piAMr3VRQ48fHKNQ5ti6GMZDB2LYHBWzrkhqxXgP6Xc",
+        "instructionsLog": "1uieXacMDhfkvxhSHHe7cfPK7jZh23uQj8joZ8KKlEhE",
+        "superseded": {
+          "wordListProposal": "1sQTIRLDs9p274gCGZeBHQnt_umfzq4WKu-4S9jjiSDk",
+          "instructionsLogSnapshot1348": "1Ra5KOuhSktC8x6lz9puep22I8IvD630WcvVTdoUxzwk"
+        }
+      },
+      "weeks": {
+        "1": {
+          "lesson": "136WCFfv9VsyatdyDf8_kSxs-p2yoQwrTh8X7L8KYjVE",
+          "developmentRecord": "1Tx4pioX96PyWDoCT-tuMrQrxB1_XNZXhzRfm9zgWczg",
+          "slides": "1OrGfGDwmsfWveGHXqXBzZNR8YGUuRTC5qGjKACm2D4Y"
+        },
+        "2": {
+          "lesson": "1z6TJ_aLRbFO2r-3kAkf9-5stIi-NQ182UbUxIxQxJ6c",
+          "developmentRecord": "1hPSfhaCD2fuJCRRdYKF1FSs8ApMxH_CqsEMyQlG5iCU",
+          "slides": "1h3QJoKRLmKnqhBBcdMZL1AXu3rlnK9MJYHHD5eVHSZ0"
+        },
+        "3": {
+          "lesson": "19uPz8nHpNyxj0QnForXDXUmErq8bftrkHOrf0EQiAxI",
+          "developmentRecord": "1XUyeqfGOars9Qyi_9JAEC7_N24T4LdaPuLV2EAWO34M",
+          "slides": "1XqMzrzPz7L_HGIG7-T1TxbABu4TiE9bMelYW8qGb3Ws"
+        },
+        "4": {
+          "lesson": "1PgyGlpCz-zI1OwqG-rtLoUu_HP3KyuzNNw3PiR3UMpw",
+          "developmentRecord": "1QDV-okTgcNbYa88iYT7ZxMRJzyeaJ_jZQvTiKr2YdfA",
+          "slides": "1sjDF7sylr_m-XrDZTuVRXniedZ1_4Cmmpfwg8i7KmNQ"
+        },
+        "5": {
+          "lesson": "16nANejiQ6trKAjRLz_GUsxXAGsrBf8C0xqKxw9AUOr4",
+          "developmentRecord": "1x0-KO1YBaUHaBECPJjJZo8s_8SfEMCdjJRHupoyaq_4",
+          "slides": "1h0kusZpr4OB5JViAuZ23Del65z1UfVXmaPzof2-h6DY"
+        },
+        "6": {
+          "lesson": "1E_t4NKArsqVWgZC-2Y25X0pWNTtYqPG9mFwRUFTuD4A",
+          "developmentRecord": "1gZG6k1HNoQBGaK7H_CCslu_er3pSQi8xZFuBlN-CN5U",
+          "slides": "1fGYxiwZH3jrtgHekNofbix_8c8imXSvm3kn-2hMxKd4"
+        },
+        "7": {
+          "lesson": "1Ey-jZy_zPbsBJ6q3ZSe7KLdU6oN_-4qIL6l-207EcKM",
+          "developmentRecord": "1FvU0oy7oFk2APC2yLoThqoY6e87UKPa7UPnAwVGojXc",
+          "slides": "1Pq6PuDo0a9Dgsf9zVGIDOFk0gx-bY5SP924V1A44FJE"
+        },
+        "8": {
+          "lesson": "1znAC-YYlKJvFtF-NqqLrADYJ19fARdqcwLfNoBqnzLQ",
+          "developmentRecord": "1z1BCgiJDVHi-jGS94364BA9XC4uM1u-ylL16g2RsZW4",
+          "slides": "1XGVirTcOeEs2gJDA2p78xMX4koLHz3RX9S646K5cVuY"
+        },
+        "9": {
+          "lesson": "1OaSMqgDePh4-soRhz4O4vf-pVb91a8BmbFyuogy67X8",
+          "developmentRecord": "1XEGHal8ed-V4LuWXxYQIoP4AVI3j0EomC2dYiNysIzg",
+          "slides": "1xbydJRAcGhUvfp7MpPJti6s1v3WEnT2fImLXBF-uXus"
+        },
+        "10": {
+          "lesson": "1FVtjRtKABYlKgBKyswYJxMVuuY7ApsJ7QNSIHvfmI8s",
+          "developmentRecord": "1Qro0BNr3G8C2RxvRrlNz_7KsduspCqGeavA22rn9Dl8",
+          "slides": "1p1L0jcl9qi0Pe8M-wLo8qbeU43wYZg-4YlR94rcNkVA"
+        },
+        "11": {
+          "lesson": "1e_jfPLdg0zecn9JuOsk-7kUkW7inHXe9cK_cBAxwNDc",
+          "developmentRecord": "1URJLmOk202lK0AW-bzSnwwahZ4GhNV1saSbj65bNaNg",
+          "slides": "1keECcNSLGlOLrnSzTwoQEOhL4IU7zlgQV0CZRXWqjbE"
+        },
+        "12": {
+          "lesson": "1fYh2zcM44mf9KD6ptID2hdyffSol9-IwaaWRI6HaEgM",
+          "developmentRecord": "1kI_YQIUxbvWIeP1N9MXOP0ZuQ0usRx9JwC15GIMu2Rc",
+          "slides": "1PWI06eC8WinKLxcCDgSKO1ZLaEntD935GOZrogZSY74"
+        },
+        "13": {
+          "lesson": "1gCcbDaOTm-XPU7-xUnfl2-WPO6qPPryGybCo_tlAojM",
+          "developmentRecord": "1yJQxxzqwtWGOrg-e3wcX1fXW_O3mCCsgLamoYFq5Z8s",
+          "slides": "1CyByR_hjOGnVdm9hcu6HX0bZb0YPp2U2W0r5w3yBJfs"
+        },
+        "14": {
+          "lesson": "1b_egmr3Y9BORzTXBL7HSKiTtZ021bJJOsX0a4vSPuhk",
+          "developmentRecord": "1TKBYPJCw5gOx2n7hMw7sMivC4B9bp3PU344QzSlJK_U",
+          "slides": "1H-bQGD2RbncoP1TOeonS4Flw998rqgXVeMXlRGTIOu4"
+        },
+        "15": {
+          "lesson": "11C_FRqhBLKpWRzvk5dFEMuKAwCbLTP5O6QHU7KagLAE",
+          "developmentRecord": "1Ca5zuXwq21IBxeD83wvt1ObghWEQLvedR5S5ZTtVSd8",
+          "slides": "1OdCfd6Hs7QGS8fnOp_D7s2H2cGVQ5XQIT7AE7BppIdk"
+        }
+      },
+      "courseLexicon": "1T7fw9yM3VcgBZRFn2NrKvWaikk8X6gjOprKJrVus-ts",
+      "productSpec": "1rpNwdeTpsKlcCe1dWBAmAf7rVnkRGt3lizU8Qthmf4w"
     }
+  },
+  "topLevel": {
+    "howIBuiltThis": "1HB-4mR1FiQ_aoeONMS4c-LGjS7f-1l8GytSZ6v2wTaQ"
   }
 }
