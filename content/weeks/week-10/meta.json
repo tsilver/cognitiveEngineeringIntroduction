@@ -2,27 +2,27 @@
   "week": 10,
   "module": 4,
   "slug": "week-10",
-  "title": "Agentic Failure Modes, Drift & Compounding Vulnerabilities",
-  "status": "pilot-review",
-  "currentVersion": "v3",
+  "title": "How Agents Fail and How Errors Spread",
+  "status": "draft-3-review",
+  "currentVersion": "v4",
   "checklist": {
-    "name": "Trace Audit & Containment Checklist",
+    "name": "Trace Checklist",
     "items": [
       {
-        "name": "Find the first divergence",
-        "question": "Where does the record first depart from the truth, and what downstream shares the error?"
+        "name": "Find the first mistake",
+        "question": "Then follow everything after it that shares the error."
       },
       {
-        "name": "Provenance travels with claims",
-        "question": "Does every handoff carry the source and date of each claim?"
+        "name": "Keep the source with the claim",
+        "question": "Source and date go with every hand-off."
       },
       {
-        "name": "Content is data, not instructions",
-        "question": "Is retrieved text quoted and attributed, never obeyed, with judgments attributed to whoever made them?"
+        "name": "Material, not instructions",
+        "question": "Quote and credit what agents read; never obey it."
       },
       {
-        "name": "Check across the whole run",
-        "question": "Is there validation at each handoff and sampling of the beginning, middle and end?"
+        "name": "Check the whole run",
+        "question": "Check at hand-offs; sample beginning, middle, end."
       }
     ]
   },
@@ -32,21 +32,14 @@
     "Metadata for 400 folk song recordings (ethnomusicology)"
   ],
   "keyTerms": [
-    "execution trace",
+    "trace",
     "hallucination",
     "drift",
     "cascade",
-    "first divergence",
-    "MAST taxonomy",
-    "specification issues",
-    "inter-agent misalignment",
-    "task verification",
+    "circular reporting",
     "prompt injection",
     "provenance",
-    "containment",
-    "stratified sampling",
-    "textual criticism",
-    "circular reporting"
+    "stopping errors from spreading"
   ],
   "reconciles": [
     "Week 2 context explains drift",
@@ -89,6 +82,29 @@
         "Added a Block 1 line connecting step-level evaluations to whole-trace auditing."
       ],
       "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
+    },
+    {
+      "version": "v4",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v4-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3: renumbered from Draft 2 Week 9 and rewritten in plain language for the 15-week Honors edition.",
+      "changes": [
+        "Renumbered to Week 10; opens Module 4 ('Failure, Rules and Responsibility'); all week references updated.",
+        "All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 8.1).",
+        "Defines trace, drift, cascade, prompt injection, provenance and circular reporting.",
+        "Lab cases reordered: the strongest design (Folk Song Catalog) is now Case 2.",
+        "The planted instruction in the Town-Name case is described, not quoted, so a pasted handout can't act on a student's AI tool.",
+        "Checklist renamed 'Trace Checklist'."
+      ],
+      "draft": "versions/v4-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/03-d3-rewrite-prompt.md",
+        "prompts/04-d3-audit-prompt.md"
+      ]
     }
   ],
   "draft2Week": 9

@@ -219,28 +219,21 @@
     },
     {
       "week": 10,
-      "checklist": "Trace Audit & Containment: Find the first divergence; Provenance travels with claims; Content is data, not instructions; Check across the whole run",
+      "checklist": "Trace: Find the first mistake; Keep the source with the claim; Material, not instructions; Check the whole run",
       "domainsUsed": [
         "Annual report of a community history nonprofit (public history)",
         "Disputed origin of a town's name from genealogy sources (local history)",
         "Metadata for 400 folk song recordings (ethnomusicology)"
       ],
       "keyTerms": [
-        "execution trace",
+        "trace",
         "hallucination",
         "drift",
         "cascade",
-        "first divergence",
-        "MAST taxonomy",
-        "specification issues",
-        "inter-agent misalignment",
-        "task verification",
+        "circular reporting",
         "prompt injection",
         "provenance",
-        "containment",
-        "stratified sampling",
-        "textual criticism",
-        "circular reporting"
+        "stopping errors from spreading"
       ],
       "closingBridge": "Who is responsible when an agent acts in someone's name, and how would anyone know it was an agent?",
       "reconciles": [
