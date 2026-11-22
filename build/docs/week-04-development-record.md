@@ -1,8 +1,8 @@
 # Week 4 Development Record
 
-Full record of how the Week 4 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 04 Lesson Plan document.
+Full record of how the current Week 4 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 04 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -40,7 +40,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 4 research notes
@@ -51,13 +57,7 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 - Distillation: standard technique (Hinton, Vinyals and Dean, "Distilling the Knowledge in a Neural Network," 2015).
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 4 stress-test audit of draft v1
@@ -85,7 +85,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 7. **The bridge is not drawn from the lab.** **Fix:** extend Case 3: the department now wants the tagging pipeline to run every night on newly scanned charters and email results to faculty without anyone pressing enter. Close on what changes when a model no longer waits for a person.
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 4: The Open-Weights Revolution & Local Infrastructure
@@ -194,3 +194,11 @@ Debrief (5 min), then build the checklist (5 min):
 
 **Bridge (3 min).** In every case so far, a student pressed enter and waited. Next week: agents that keep working after you close the laptop.
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 7 findings, including sourcing, removal of a Week 8 preview, a quantization calculation, research-ethics depth, a less obvious Case 2, and a lab-based bridge.
+- **v3**, 2026-11-22, Claude Opus 5.5 at instructor's direction: Forward reference updated for the redesigned Week 8.
+  - Removed the forward reference to national strategies; Week 8 now returns to model origin as a selection constraint and to evaluating fit.
+  - Reason: Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2).

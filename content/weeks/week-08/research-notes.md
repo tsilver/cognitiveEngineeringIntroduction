@@ -1,22 +1,25 @@
 ---
 week: 8
-compiled: 2026-11-16
+version: v3-v4 (2026-draft-2)
+compiled: 2026-11-22
+note: Research for the redesigned Week 8. Notes for the retired geopolitics version are in retired/v1-research-notes.md; its policy sources are reused here for Part C.
 ---
 
-# Week 8 research notes
+# Week 8 research notes (redesign)
 
-## United States
-- "Winning the Race: America's AI Action Plan," White House, July 23, 2025; issued pursuant to EO 14179; three pillars (innovation; infrastructure; international diplomacy and security); 103 recommendations; frames a "race to achieve global dominance" (Wilson Center; Skadden; Baker Botts; Akin Gump).
-- Includes encouraging open-source and open-weight AI (Akin Gump); exporting the American AI stack to allies (AIGL summary); federal adoption.
-- Wilson Center one-year audit (as of Aug 27, 2026): majority of recommendations seeing progress; tangible delivery in infrastructure, energy, procurement lagging; March 2026 National Policy Framework.
+## Judge models
+- Zheng et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena" (arXiv:2306.05685; NeurIPS 2023 D&B): all LLM judges tested showed strong position bias, most favoring the first position; verbosity bias; the paper also reports high agreement between strong LLM judges and humans despite these limits.
+- Panickssery et al. (2024): self-preference; judges favor their own generations.
+- 2026 work (arXiv:2604.23178) compares nine debiasing strategies across judge models from four provider families; mitigation by order randomization and length control is standard practice (e.g., length-controlled win rates, Dubois et al. 2024).
 
-## China
-- State Council Opinions on Deepening the Implementation of "AI+" (Guo Fa [2025] No. 11), approved July 31, published Aug 26, 2025; six areas (science and technology, industrial development, consumption, people's livelihoods, governance, global cooperation); phased goals 2027/2030/2035 (SESEC; Yicai; CSET translation).
-- Foundations include fundamental AI models (SESEC summary).
-- "AI + Manufacturing" implementation opinions, formulated Dec 25, 2025, MIIT and others (CSET translation); translator's note: 安全 rendered "safety," "security," or "safety and security" at translator's discretion.
-- Oct 9, 2026: CPC Central Committee and State Council Opinions on new quality productive forces, AI+ clause; warns of accountability for herd behavior and blind investment causing major losses (FourWeekMBA from Xinhua text). Secondary.
+## Benchmarks and leaderboards
+- "Benchmarking is Broken" position paper (arXiv:2510.07575): data contamination increasingly inevitable with trillion-token corpora; selective reporting by developers.
+- "Pitfalls of Evaluating Language Models with Open Benchmarks" (arXiv:2507.00460): models trained on public test sets top leaderboards but fail on paraphrased tests.
+- Baack, Buschek and Bohacek, "Unsteady Metrics and Benchmarking Cultures of AI Model Builders," FAccT 2026: benchmarking as a culture; Goodhart's law.
 
-## Vantage points
-- OODA Loop: AI+ as "a whole-of-society mobilization directive."
-- Caixin: "China's 'AI+' Action Plan Aims for a Smart Economy."
-- Open-weights leadership by Chinese labs: see Week 4 sources (Ertas 2026).
+## Part C (geopolitics, five minutes)
+- Reuses retired sources: US AI Action Plan (July 23, 2025; encourages open-source/open-weight; exporting the American AI stack); State Council AI+ Opinions (Aug 2025; adoption targets for 2027/2030/2035); Ertas 2026 on lab origin of leading open-weights models.
+- Institutional restrictions by origin or jurisdiction stated generally; no specific rule cited.
+
+## Arithmetic
+- 40 items: 90% = 36 correct, 94% = 37.6; difference under two items. Rater agreement 37/40 = 92.5%.

@@ -1,7 +1,7 @@
 ---
 week: 1
 module: 1
-version: v2
+version: v3
 status: pilot-review
 title: "Beyond the Oracle: Foundations of Cognitive Engineering"
 ---
@@ -43,7 +43,7 @@ As the first session, Block 1 replaces the usual continuity bridge with course o
 
 **The course arc (4 min)**
 
-- Map the 12-week trajectory briefly: human and machine foundations (Weeks 1–3); open weights, always-on agents and self-correcting loops (Weeks 4–6); compute proportionality and global AI strategies (Weeks 7–8); failure, governance and agent identity (Weeks 9–10); and applied workflow design (Weeks 11–12).
+- Map the 12-week trajectory briefly: human and machine foundations (Weeks 1–3); open weights, always-on agents and self-correcting loops (Weeks 4–6); compute proportionality and evaluating which model fits a task (Weeks 7–8); failure, governance and agent identity (Weeks 9–10); and applied workflow design (Weeks 11–12).
 - State the core premise of the course: shifting from treating AI as an answer-dispensing oracle to engineering it as a task-proportional cognitive partner.
 
 ### Block 2. Conceptual Framing: Processing, Stakes, and Proportionality (15 minutes)

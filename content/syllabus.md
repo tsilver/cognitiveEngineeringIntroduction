@@ -1,19 +1,19 @@
 ---
 title: "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts"
-edition: 2026-draft-1
+edition: 2026-draft-2
 status: draft
-asOf: 2026-11-16
+asOf: 2026-11-22
 ---
 
 # Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts
 
-Wilmington College Honors Program. Draft edition 2026-draft-1. Items marked **[PLACEHOLDER]** are proposals for the instructor to confirm or replace.
+Wilmington College Honors Program. Draft edition 2026-draft-2 (revised 2026-11-22). Items marked **[PLACEHOLDER]** are proposals for the instructor to confirm or replace.
 
 ## Course description
 
 Most people meet AI as an oracle: you ask, it answers, and the fluency of the answer stands in for its truth. This seminar trains a different habit. Students learn to treat AI as a task-proportional cognitive partner, deciding deliberately which parts of an inquiry stay human, which can be delegated, and how every delegated output will be checked.
 
-The course moves from the mechanics of how language models produce text, through the rise of always-on autonomous agents, to the economic, environmental and geopolitical choices shaping AI, and finally to governance and personal workflow design. All examples are drawn from humanities and social science work: interpreting texts, weighing historical evidence, reasoning about ethics and policy.
+The course moves from the mechanics of how language models produce text, through the rise of always-on autonomous agents, to the economic and environmental costs of AI and the evidence needed to choose a model proportionate to a task, and finally to governance and personal workflow design. All examples are drawn from humanities and social science work: interpreting texts, weighing historical evidence, reasoning about ethics and policy.
 
 ## Learning outcomes
 
@@ -23,7 +23,7 @@ By the end of the course, students will be able to:
 2. Apply criteria for allocating work between human judgment and computation, and defend those choices.
 3. Design instructions and workflows that constrain AI tools and make their intermediate work inspectable.
 4. Analyze the permission models, failure modes and self-correction loops of autonomous agents.
-5. Evaluate the environmental, economic and geopolitical trade-offs behind competing approaches to AI.
+5. Design a small task evaluation to choose a proportionate model, weighing quality against environmental, economic, privacy and origin constraints.
 6. Assemble and defend a personal "Deliberate AI Toolkit" that documents tool choices, constraints and audit steps.
 
 ## Format
@@ -48,7 +48,7 @@ AI tools are neither banned nor treated as autopilots in this course. You may us
 | Lab participation | 15% | Preparation for and contribution to the weekly pair labs and class synthesis |
 | Exit tickets | 15% | Eleven weekly 3-line applications of the session's checklist (lowest two dropped) |
 | AI Process Log | 20% | A running record of AI use in this and other courses, reviewed at Weeks 4, 8 and 11 |
-| Analytical brief | 20% | A 1,500-word analysis of one autonomous-agent product or AI policy, due after Week 8 |
+| Analytical brief | 20% | A 1,500-word analysis of one autonomous-agent product, one AI policy, or a model-selection evaluation of your own, due after Week 8 |
 | Capstone: Deliberate AI Toolkit and defense | 30% | A documented personal workflow with an audit rubric (Week 11), defended in Week 12 |
 
 **[PLACEHOLDER: late-work policy, attendance policy, accessibility statement, and Honors Program requirements.]**
@@ -71,11 +71,11 @@ AI tools are neither banned nor treated as autopilots in this course. You may us
 
 **Week 6. Self-Improving Feedback Loops & Agentic Orchestration.** How a single agent plans, uses tools and critiques its own work. Goals: diagram a generator, critic and refiner loop; identify where a self-correcting loop stalls, circles or amplifies its first mistake. Auditing full multi-agent traces is left to Week 9.
 
-### Module 3: Macro Paradigms: Proportionality, Industrial AI & Geopolitics
+### Module 3: Proportionality & Model Selection
 
 **Week 7. Compute Proportionality & "Green AI."** Matching model size and reasoning effort to the task; energy use and carbon intensity. Goals: contrast brute-force scaling with efficient models; estimate the environmental cost of always-on agents. This week extends Week 1's cognitive proportionality to compute.
 
-**Week 8. Contested Paradigms: Frontier AGI and Industrial AI Strategies.** Competing national and corporate strategies for AI. Goals: examine the argument that US investment concentrates on general-purpose frontier models while Chinese policy emphasizes industrial deployment, robotics and open-weights models, and test where that contrast holds and where it breaks down; debate whether leadership is better measured by benchmark results or by adoption across the economy.
+**Week 8. Right-Sizing the Model: Evaluations for Proportional Choice.** Choosing among a local open-weights model, an open-weights model on a cloud host and a large commercial model by evidence. Goals: design a small evaluation on your own material (test items, rubric, human scoring) and use it to choose the smallest adequate option; explain why leaderboard rank may not predict fitness for a task and how judge models can be biased; weigh results against cost, energy, privacy, license and origin. A short segment places model origin in context: how US and Chinese policy and economic settings shape which models are offered, and why institutions may restrict by origin or data jurisdiction.
 
 ### Module 4: Governance, Auditing & Agentic Responsibility
 

@@ -4,23 +4,58 @@
   "slug": "week-01",
   "title": "Beyond the Oracle: Foundations of Cognitive Engineering",
   "status": "pilot-review",
-  "currentVersion": "v2",
+  "currentVersion": "v3",
   "checklist": {
     "name": "Computation vs. Human Judgment Checklist",
     "items": [
-      { "name": "Accountability", "question": "Can the human verify and defend every claim?" },
-      { "name": "Productive friction", "question": "Is the cognitive struggle the actual point of the task?" },
-      { "name": "Conflict vs. structure", "question": "Does the task weigh unresolved human disagreement, or organize bounded text?" },
-      { "name": "Negative constraints", "question": "Did the user specify what the model must not do?" }
+      {
+        "name": "Accountability",
+        "question": "Can the human verify and defend every claim?"
+      },
+      {
+        "name": "Productive friction",
+        "question": "Is the cognitive struggle the actual point of the task?"
+      },
+      {
+        "name": "Conflict vs. structure",
+        "question": "Does the task weigh unresolved human disagreement, or organize bounded text?"
+      },
+      {
+        "name": "Negative constraints",
+        "question": "Did the user specify what the model must not do?"
+      }
     ]
   },
-  "domainsUsed": ["Sophocles, Antigone (philosophy seminar)", "Causes of the 1848 revolutions (historiography)", "Competing definitions of liberty in primary sources (political theory)"],
-  "keyTerms": ["cognitive engineering", "passive reliance", "intentional tool engineering", "statistical token generation", "algorithmic (cognitive) proportionality", "interpretive narrowing", "sycophancy", "false coherence", "negative constraints"],
+  "domainsUsed": [
+    "Sophocles, Antigone (philosophy seminar)",
+    "Causes of the 1848 revolutions (historiography)",
+    "Competing definitions of liberty in primary sources (political theory)"
+  ],
+  "keyTerms": [
+    "cognitive engineering",
+    "passive reliance",
+    "intentional tool engineering",
+    "statistical token generation",
+    "algorithmic (cognitive) proportionality",
+    "interpretive narrowing",
+    "sycophancy",
+    "false coherence",
+    "negative constraints"
+  ],
   "closingBridge": "Why did the chatbot invent a causal link between crop failures and print culture that the student never asked for?",
   "versions": [
-    { "version": "v1", "file": "versions/v1-gemini-original.md", "date": "2026-11 (before 2026-11-16)", "author": "Instructor with Gemini", "summary": "Original Week 1 guide supplied as PDF." },
     {
-      "version": "v2", "file": "lesson.md", "date": "2026-11-16", "author": "Claude Opus 5.5 at instructor's direction",
+      "version": "v1",
+      "file": "versions/v1-gemini-original.md",
+      "date": "2026-11 (before 2026-11-16)",
+      "author": "Instructor with Gemini",
+      "summary": "Original Week 1 guide supplied as PDF."
+    },
+    {
+      "version": "v2",
+      "file": "lesson.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5 at instructor's direction",
       "summary": "Reformatted to the standard deliverable. Content kept; changes listed.",
       "changes": [
         "Added the required Session Title Options section (one primary, four alternatives).",
@@ -30,6 +65,18 @@
         "Lab transcripts marked as constructed for teaching.",
         "Added an explicit closing bridge question for the continuity log."
       ]
+    },
+    {
+      "version": "v3",
+      "file": "lesson.md",
+      "snapshot": "versions/v3-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Course arc updated for the redesigned Module 3.",
+      "changes": [
+        "Course-arc sentence: Weeks 7-8 now 'compute proportionality and evaluating which model fits a task'."
+      ],
+      "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
     }
   ]
 }

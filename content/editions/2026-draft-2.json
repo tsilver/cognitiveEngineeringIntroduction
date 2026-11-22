@@ -1,0 +1,28 @@
+{
+  "edition": "2026-draft-2",
+  "status": "draft",
+  "created": "2026-11-22",
+  "basedOn": "2026-draft-1",
+  "weeks": {
+    "1": "v3",
+    "2": "v2",
+    "3": "v2",
+    "4": "v3",
+    "5": "v2",
+    "6": "v2",
+    "7": "v3",
+    "8": "v4",
+    "9": "v3",
+    "10": "v2",
+    "11": "v3",
+    "12": "v3"
+  },
+  "changelog": [
+    {
+      "date": "2026-11-22",
+      "summary": "Module 3 refocused on proportionality and model selection. Week 8 redesigned (v3 draft, audit, v4) around task evaluations for choosing among local, hosted open and large commercial models, with five minutes of geopolitics as a selection constraint; retired Week 8 v1-v2 kept only in version history. Dependent updates: Week 1 (course arc), Week 4 (forward reference), Week 7 (bridge), Week 9 (opening), Week 11 (allocation map and rubric), Week 12 (commitments and scoring sheet). Syllabus: Module 3 title, course description, learning outcome 5, analytical brief options.",
+      "decidedBy": "Instructor, 2026-11-21 and 2026-11-22"
+    }
+  ],
+  "driveFolder": "Edition 2026-draft-2 (created 2026-11-22)"
+}

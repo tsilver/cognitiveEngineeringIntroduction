@@ -1,8 +1,8 @@
 # Week 11 Development Record
 
-Full record of how the Week 11 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 11 Lesson Plan document.
+Full record of how the current Week 11 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 11 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -40,7 +40,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 11 research notes
@@ -48,13 +54,7 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 Synthesis week; no new external claims. The allocation map draws on the ten checklists in content/continuity-log.json. Week 12 readings verified 2026-11-16: Narayanan and Kapoor, "AI as Normal Technology," Knight First Amendment Institute, April 15, 2025; Kokotajlo, Alexander, Larsen, Lifland and Dean, "AI 2027," April 2025; Kapoor, Narayanan, Kokotajlo, Lifland et al., "Common Ground between AI 2027 & AI as Normal Technology," Asterisk Magazine, November 12, 2025.
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 11 stress-test audit of draft v1
@@ -86,7 +86,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 8. **The bridge gives no preparation.** **Fix:** give the defense question students must be ready for ("Why is this proportional?") and assign the two short readings for the horizons discussion: the opening section of "AI as Normal Technology" and the summary of "AI 2027," plus their joint "common ground" article.
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 11: Designing a Deliberate Cognitive Engineering Workflow
@@ -190,3 +190,12 @@ Proportionality fails in both directions: delegating too much (dispossession of 
 
 **Bridge (3 min).** Next week: defend your toolkit.
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 8 findings, including a complete allocation map, consistency with the AI policy, rubric descriptors, the learning-goal distinction, a subtler Case 1 and assigned readings for Week 12.
+- **v3**, 2026-11-22, Claude Opus 5.5 at instructor's direction: Allocation map and rubric updated for the redesigned Week 8.
+  - Allocation map: Week 8's checklist moves from gathering sources to choosing and processing with models.
+  - Rubric 'Evidence' criterion now names a task evaluation as strong evidence.
+  - Reason: Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2).

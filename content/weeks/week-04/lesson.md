@@ -1,7 +1,7 @@
 ---
 week: 4
 module: 2
-version: v2
+version: v3
 status: pilot-review
 generatedBy: Claude Opus 5.5 (v1 from prompts/01-generation-prompt.md, revised per audit.md)
 date: 2026-11-16
@@ -67,7 +67,7 @@ date: 2026-11-16
 **Part C. The state of play, as of this edition (3 min)**
 
 - Independent trackers reported in mid-2026 that the best open-weights models trail the closed frontier by only a few points on composite capability indexes, a much smaller gap than a year earlier. Treat the exact numbers as a snapshot; the ranking changes month to month.
-- Most of the top-ranked open-weights models in 2026 come from Chinese labs, while the US release most often run on consumer hardware is OpenAI's gpt-oss family (August 2025, Apache 2.0 license). Note this only as a fact; Week 8 examines why national strategies differ.
+- Most of the top-ranked open-weights models in 2026 come from Chinese labs, while the US release most often run on consumer hardware is OpenAI's gpt-oss family (August 2025, Apache 2.0 license). Note this only as a fact here; Week 8 returns to model origin as one constraint in choosing a model, alongside evaluating whether a model is good enough.
 - For this course the practical point is that "the small local option" and "the capable option" are no longer always different choices, but they still are for laptop-sized models.
 
 ### Block 3. Subtle Applied Lab & Criteria Synthesis (25 minutes)

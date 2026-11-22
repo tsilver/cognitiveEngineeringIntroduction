@@ -1,65 +1,289 @@
 {
-  "week": 4, "version": "v2", "sourceLesson": "lesson.md",
+  "week": 4,
+  "version": "v3",
+  "sourceLesson": "lesson.md",
   "slides": [
-    { "type": "title", "kicker": "Week 4 · Module 2: Autonomy & Self-Correction", "title": "Where the Model Runs", "subtitle": "The Open-Weights Revolution & Local Infrastructure", "notes": "Opens Module 2." },
-    { "type": "bridge", "block": 1, "label": "Last week we asked", "text": "Where did the confidential letters go, and does a model have to run on someone else's computer?", "notes": "0:00–0:04. Take answers." },
-    { "type": "arc", "block": 1, "heading": "Opening Module 2", "notes": "0:04–0:07. Where models run (W4), how they act alone (W5), how they correct themselves (W6)." },
-    { "type": "statement", "block": 1, "heading": "Same harness, different machine", "text": "Match where a model runs to what the task needs.", "caption": "Not a lecture on which companies to trust. Week 3's harness applies wherever the model runs.", "notes": "0:07–0:10." },
-    { "type": "terms", "block": 2, "heading": "Weights, open and closed", "items": [
-      { "term": "Weights", "def": "The learned numbers that make up a trained model. Whoever holds them can run it." },
-      { "term": "Closed vs. open weights", "def": "Closed: access only through the developer. Open weights: downloadable under a license; training data and code often not released." },
-      { "term": "Local inference", "def": "Running the model on your own hardware, so prompts never leave your machine." },
-      { "term": "Quantization and distillation", "def": "Lower-precision weights to fit smaller hardware; a small student model trained on a large teacher's outputs." } ],
-      "notes": "0:10–0:15. Discussion: 'open access' promises readers can see the material. What does 'open weights' promise, and to whom? Not privacy." },
-    { "type": "statement", "block": 2, "heading": "Board calculation", "text": "4-bit weights = half a byte each.", "caption": "8 billion parameters ≈ 4–5 GB: fits a laptop. 120 billion ≈ 60 GB: does not.", "notes": "0:15–0:16." },
-    { "type": "table", "block": 2, "heading": "Three ways to run a model", "columns": ["", "Closed, developer cloud", "Open weights, third-party host", "Open weights, your machine"], "rows": [
-      ["Capability", "Highest at the frontier", "Near frontier for largest models", "Limited by hardware"],
-      ["Your text goes", "Developer's servers, its terms", "Host's servers, host's terms", "Nowhere"],
-      ["Cost", "Per token or subscription", "Usually cheaper per token", "Hardware and time"],
-      ["Control", "Developer can change it", "Depends on host", "Version fixed by you"],
-      ["Accountable", "Developer", "Host and developer", "You"] ],
-      "notes": "0:16–0:22 (Part B)." },
-    { "type": "statement", "block": 2, "heading": "State of play, as of this edition", "text": "The best open-weights models now trail the closed frontier by only a few points.", "caption": "Mid-2026 tracker snapshots. Laptop-sized models still trade capability for privacy. Week 8 returns to who builds them and why.", "notes": "0:22–0:25. Snapshot; numbers change monthly." },
-    { "type": "lab-setup", "block": 3, "heading": "Lab: did the choice fit the task?", "quote": "Each student chose where to run a model for a reason. Decide whether the choice fit the task.", "steps": ["Work in pairs", "Read the three cases", "Answer the three questions", "13 minutes"], "notes": "0:25–0:27." },
-    { "type": "case", "block": 3, "label": "Case 1", "title": "The Field Notes", "context": "Anthropology. 25 code-switched (Spanish-English) interview transcripts; review-board protocol requires encrypted devices she controls.", "turns": [
-      { "who": "Choice", "text": "A small open-weights model (about 8B parameters, quantized) on her laptop summarizes each interview's themes." },
-      { "who": "Result", "text": "Fluent summaries. Checking three against her notes: Spanish idioms and jokes dropped or read literally; one participant's ironic remark about the clinic summarized as praise." } ],
-      "notes": "Key: privacy solved (and consent honored), capability ignored. The weaker model misrepresented exactly the voices the protocol protects." },
-    { "type": "case", "block": 3, "label": "Case 2", "title": "The Open Archive Project", "context": "Local history. 19th-century town newspapers plus donated family letters naming living descendants.", "turns": [
-      { "who": "Choice", "text": "A large open-weights model with a permissive license, documented carefully in the project plan, run through an inexpensive cloud hosting service." },
-      { "who": "Unread", "text": "The host's terms, on a separate page: prompts retained 30 days for abuse monitoring and used to improve the service." } ],
-      "notes": "Key: diligence on the wrong document. License governs use of the model; host terms govern the text. Archival care for living third parties travels with the letters." },
-    { "type": "case", "block": 3, "label": "Case 3", "title": "The Distilled Specialist", "context": "Classics. Tagging grammatical forms in 600 medieval Latin charters with a small distilled model on lab computers.", "turns": [
-      { "who": "Test", "text": "50 lines already tagged by a faculty member: 6% errors, concentrated in abbreviated words." },
-      { "who": "Design", "text": "Full corpus run locally; every abbreviated word reviewed by hand; large cloud model used only for public-domain editions." },
-      { "who": "Notice", "text": "The cloud model makes the same mistake on one regional abbreviation as the small model." } ],
-      "notes": "Key: fit, measured. The shared mistake shows distillation can inherit a teacher's blind spots. Hold the nightly-pipeline idea for the bridge." },
-    { "type": "prompts", "block": 3, "heading": "Pair questions", "items": [
-      "Case 1: Was running the model locally the right decision? What did the student fail to check?",
-      "Case 2: The club documented the license carefully. Why didn't that answer the privacy question, and what would you need to know before sending the letters?",
-      "Case 3: What did the 50-line test reveal that a general benchmark could not? Why does the shared mistake matter?" ],
-      "notes": "0:27–0:40." },
-    { "type": "checklist", "block": 3, "blank": true, "heading": "Deployment Fit Checklist", "items": [
-      { "name": "Data first", "question": "What obligations attach to this text, and where may it go?" },
-      { "name": "Host, not license", "question": "Who runs the model, and what do their terms say about retention?" },
-      { "name": "Capability where it matters", "question": "Test on a sample of your own hardest material." },
-      { "name": "Inheritance", "question": "Small and distilled models inherit their teacher's blind spots." } ],
-      "notes": "0:40–0:45 debrief; 0:45–0:50 build." },
-    { "type": "checklist", "block": 3, "heading": "Deployment Fit Checklist", "items": [
-      { "name": "Data first", "question": "What obligations attach to this text, and where may it go?" },
-      { "name": "Host, not license", "question": "Who runs the model, and what do their terms say about retention?" },
-      { "name": "Capability where it matters", "question": "Test on a sample of your own hardest material." },
-      { "name": "Inheritance", "question": "Small and distilled models inherit their teacher's blind spots." } ],
-      "notes": "Reveal after the class version." },
-    { "type": "exit", "block": 4, "heading": "Exit ticket", "intro": "Where Should It Run? For a real task this week.", "items": [
-      { "label": "Data obligations", "prompt": "What rules or expectations attach to the material?" },
-      { "label": "Where it should run", "prompt": "Closed cloud, hosted open weights, local, or no AI? Why?" },
-      { "label": "Sample test", "prompt": "What small sample of your own material will you check first?" } ],
-      "notes": "0:50–0:57." },
-    { "type": "bridge", "block": 4, "label": "Next week", "text": "What changes when a model no longer waits for a person to press enter?", "next": "Week 5: Always-On Agents: Muse, Dots, and Grok Bot", "notes": "0:57–1:00. The department wants Case 3's pipeline to run nightly and email results. Who checks the abbreviations then?" },
-    { "type": "sources", "heading": "Sources", "items": [
-      "AI2Work. \"Open-Weight Models Close the Gap.\" August 11, 2026 (summarizing Epoch AI and Artificial Analysis indexes).",
-      "Ertas. \"The 2026 Open Source AI Model Landscape.\" 2026.",
-      "Hinton, G., Vinyals, O., and Dean, J. \"Distilling the Knowledge in a Neural Network.\" 2015." ], "notes": "Reference slide." }
+    {
+      "type": "title",
+      "kicker": "Week 4 · Module 2: Autonomy & Self-Correction",
+      "title": "Where the Model Runs",
+      "subtitle": "The Open-Weights Revolution & Local Infrastructure",
+      "notes": "Opens Module 2."
+    },
+    {
+      "type": "bridge",
+      "block": 1,
+      "label": "Last week we asked",
+      "text": "Where did the confidential letters go, and does a model have to run on someone else's computer?",
+      "notes": "0:00–0:04. Take answers."
+    },
+    {
+      "type": "arc",
+      "block": 1,
+      "heading": "Opening Module 2",
+      "notes": "0:04–0:07. Where models run (W4), how they act alone (W5), how they correct themselves (W6)."
+    },
+    {
+      "type": "statement",
+      "block": 1,
+      "heading": "Same harness, different machine",
+      "text": "Match where a model runs to what the task needs.",
+      "caption": "Not a lecture on which companies to trust. Week 3's harness applies wherever the model runs.",
+      "notes": "0:07–0:10."
+    },
+    {
+      "type": "terms",
+      "block": 2,
+      "heading": "Weights, open and closed",
+      "items": [
+        {
+          "term": "Weights",
+          "def": "The learned numbers that make up a trained model. Whoever holds them can run it."
+        },
+        {
+          "term": "Closed vs. open weights",
+          "def": "Closed: access only through the developer. Open weights: downloadable under a license; training data and code often not released."
+        },
+        {
+          "term": "Local inference",
+          "def": "Running the model on your own hardware, so prompts never leave your machine."
+        },
+        {
+          "term": "Quantization and distillation",
+          "def": "Lower-precision weights to fit smaller hardware; a small student model trained on a large teacher's outputs."
+        }
+      ],
+      "notes": "0:10–0:15. Discussion: 'open access' promises readers can see the material. What does 'open weights' promise, and to whom? Not privacy."
+    },
+    {
+      "type": "statement",
+      "block": 2,
+      "heading": "Board calculation",
+      "text": "4-bit weights = half a byte each.",
+      "caption": "8 billion parameters ≈ 4–5 GB: fits a laptop. 120 billion ≈ 60 GB: does not.",
+      "notes": "0:15–0:16."
+    },
+    {
+      "type": "table",
+      "block": 2,
+      "heading": "Three ways to run a model",
+      "columns": [
+        "",
+        "Closed, developer cloud",
+        "Open weights, third-party host",
+        "Open weights, your machine"
+      ],
+      "rows": [
+        [
+          "Capability",
+          "Highest at the frontier",
+          "Near frontier for largest models",
+          "Limited by hardware"
+        ],
+        [
+          "Your text goes",
+          "Developer's servers, its terms",
+          "Host's servers, host's terms",
+          "Nowhere"
+        ],
+        [
+          "Cost",
+          "Per token or subscription",
+          "Usually cheaper per token",
+          "Hardware and time"
+        ],
+        [
+          "Control",
+          "Developer can change it",
+          "Depends on host",
+          "Version fixed by you"
+        ],
+        [
+          "Accountable",
+          "Developer",
+          "Host and developer",
+          "You"
+        ]
+      ],
+      "notes": "0:16–0:22 (Part B)."
+    },
+    {
+      "type": "statement",
+      "block": 2,
+      "heading": "State of play, as of this edition",
+      "text": "The best open-weights models now trail the closed frontier by only a few points.",
+      "caption": "Mid-2026 tracker snapshots. Laptop-sized models still trade capability for privacy. Week 8 shows how to test whether a smaller model is good enough.",
+      "notes": "0:22–0:25. Snapshot; numbers change monthly."
+    },
+    {
+      "type": "lab-setup",
+      "block": 3,
+      "heading": "Lab: did the choice fit the task?",
+      "quote": "Each student chose where to run a model for a reason. Decide whether the choice fit the task.",
+      "steps": [
+        "Work in pairs",
+        "Read the three cases",
+        "Answer the three questions",
+        "13 minutes"
+      ],
+      "notes": "0:25–0:27."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 1",
+      "title": "The Field Notes",
+      "context": "Anthropology. 25 code-switched (Spanish-English) interview transcripts; review-board protocol requires encrypted devices she controls.",
+      "turns": [
+        {
+          "who": "Choice",
+          "text": "A small open-weights model (about 8B parameters, quantized) on her laptop summarizes each interview's themes."
+        },
+        {
+          "who": "Result",
+          "text": "Fluent summaries. Checking three against her notes: Spanish idioms and jokes dropped or read literally; one participant's ironic remark about the clinic summarized as praise."
+        }
+      ],
+      "notes": "Key: privacy solved (and consent honored), capability ignored. The weaker model misrepresented exactly the voices the protocol protects."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 2",
+      "title": "The Open Archive Project",
+      "context": "Local history. 19th-century town newspapers plus donated family letters naming living descendants.",
+      "turns": [
+        {
+          "who": "Choice",
+          "text": "A large open-weights model with a permissive license, documented carefully in the project plan, run through an inexpensive cloud hosting service."
+        },
+        {
+          "who": "Unread",
+          "text": "The host's terms, on a separate page: prompts retained 30 days for abuse monitoring and used to improve the service."
+        }
+      ],
+      "notes": "Key: diligence on the wrong document. License governs use of the model; host terms govern the text. Archival care for living third parties travels with the letters."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 3",
+      "title": "The Distilled Specialist",
+      "context": "Classics. Tagging grammatical forms in 600 medieval Latin charters with a small distilled model on lab computers.",
+      "turns": [
+        {
+          "who": "Test",
+          "text": "50 lines already tagged by a faculty member: 6% errors, concentrated in abbreviated words."
+        },
+        {
+          "who": "Design",
+          "text": "Full corpus run locally; every abbreviated word reviewed by hand; large cloud model used only for public-domain editions."
+        },
+        {
+          "who": "Notice",
+          "text": "The cloud model makes the same mistake on one regional abbreviation as the small model."
+        }
+      ],
+      "notes": "Key: fit, measured. The shared mistake shows distillation can inherit a teacher's blind spots. Hold the nightly-pipeline idea for the bridge."
+    },
+    {
+      "type": "prompts",
+      "block": 3,
+      "heading": "Pair questions",
+      "items": [
+        "Case 1: Was running the model locally the right decision? What did the student fail to check?",
+        "Case 2: The club documented the license carefully. Why didn't that answer the privacy question, and what would you need to know before sending the letters?",
+        "Case 3: What did the 50-line test reveal that a general benchmark could not? Why does the shared mistake matter?"
+      ],
+      "notes": "0:27–0:40."
+    },
+    {
+      "type": "checklist",
+      "block": 3,
+      "blank": true,
+      "heading": "Deployment Fit Checklist",
+      "items": [
+        {
+          "name": "Data first",
+          "question": "What obligations attach to this text, and where may it go?"
+        },
+        {
+          "name": "Host, not license",
+          "question": "Who runs the model, and what do their terms say about retention?"
+        },
+        {
+          "name": "Capability where it matters",
+          "question": "Test on a sample of your own hardest material."
+        },
+        {
+          "name": "Inheritance",
+          "question": "Small and distilled models inherit their teacher's blind spots."
+        }
+      ],
+      "notes": "0:40–0:45 debrief; 0:45–0:50 build."
+    },
+    {
+      "type": "checklist",
+      "block": 3,
+      "heading": "Deployment Fit Checklist",
+      "items": [
+        {
+          "name": "Data first",
+          "question": "What obligations attach to this text, and where may it go?"
+        },
+        {
+          "name": "Host, not license",
+          "question": "Who runs the model, and what do their terms say about retention?"
+        },
+        {
+          "name": "Capability where it matters",
+          "question": "Test on a sample of your own hardest material."
+        },
+        {
+          "name": "Inheritance",
+          "question": "Small and distilled models inherit their teacher's blind spots."
+        }
+      ],
+      "notes": "Reveal after the class version."
+    },
+    {
+      "type": "exit",
+      "block": 4,
+      "heading": "Exit ticket",
+      "intro": "Where Should It Run? For a real task this week.",
+      "items": [
+        {
+          "label": "Data obligations",
+          "prompt": "What rules or expectations attach to the material?"
+        },
+        {
+          "label": "Where it should run",
+          "prompt": "Closed cloud, hosted open weights, local, or no AI? Why?"
+        },
+        {
+          "label": "Sample test",
+          "prompt": "What small sample of your own material will you check first?"
+        }
+      ],
+      "notes": "0:50–0:57."
+    },
+    {
+      "type": "bridge",
+      "block": 4,
+      "label": "Next week",
+      "text": "What changes when a model no longer waits for a person to press enter?",
+      "next": "Week 5: Always-On Agents: Muse, Dots, and Grok Bot",
+      "notes": "0:57–1:00. The department wants Case 3's pipeline to run nightly and email results. Who checks the abbreviations then?"
+    },
+    {
+      "type": "sources",
+      "heading": "Sources",
+      "items": [
+        "AI2Work. \"Open-Weight Models Close the Gap.\" August 11, 2026 (summarizing Epoch AI and Artificial Analysis indexes).",
+        "Ertas. \"The 2026 Open Source AI Model Landscape.\" 2026.",
+        "Hinton, G., Vinyals, O., and Dean, J. \"Distilling the Knowledge in a Neural Network.\" 2015."
+      ],
+      "notes": "Reference slide."
+    }
   ]
 }

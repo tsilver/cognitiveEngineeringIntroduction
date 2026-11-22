@@ -1,7 +1,7 @@
 ---
 week: 11
 module: 5
-version: v2
+version: v3
 status: pilot-review
 generatedBy: Claude Opus 5.5 (v1 from prompts/01-generation-prompt.md, revised per audit.md)
 date: 2026-11-16
@@ -50,8 +50,8 @@ A workflow is a sequence of phases. Each phase is assigned to human judgment, en
 | Phase | Allocation options | Checklists that apply |
 |---|---|---|
 | Framing the question | Human | Week 1 Computation vs. Human Judgment |
-| Gathering and weighing sources | Human, engineered compute, agent | Week 2 Context Economy; Week 5 Delegation Boundaries; Week 8 Strategy Claims; Week 10 Agent Accountability |
-| Processing material | Engineered compute, local or cloud | Week 3 Harness Design; Week 4 Deployment Fit; Week 7 Compute Proportionality |
+| Gathering and weighing sources | Human, engineered compute, agent | Week 2 Context Economy; Week 5 Delegation Boundaries; Week 10 Agent Accountability |
+| Choosing models and processing material | The smallest model shown adequate, local or cloud | Week 3 Harness Design; Week 4 Deployment Fit; Week 7 Compute Proportionality; Week 8 Model Selection Evaluation |
 | Analysis and interpretation | Human, with compute support | Week 1; Week 6 Feedback Loop Design |
 | Writing | Human-led, with bounded compute for mechanical tasks (formatting, citation checks) | Week 1; course AI policy |
 | Verification | Human plus external checks | Week 6; Week 9 Trace Audit & Containment |
@@ -103,7 +103,7 @@ Debrief each case for about a minute and a half (5 min), then build the rubric w
 
 1. **Allocation with reasons:** Every phase is assigned, and the reason fits the learning goal, guarding against both over- and under-delegation. *Strong evidence:* the student can say what thinking each human-only phase protects.
 2. **Boundaries:** Where each tool runs and what it may do are stated, including consent from people affected. *Strong evidence:* data obligations, host terms and permissions are named for each tool.
-3. **Evidence:** Harnesses, provenance and external checks make the work inspectable. *Strong evidence:* a sample checked against sources, with an error rate and a correction log.
+3. **Evidence:** Harnesses, provenance and external checks make the work inspectable. *Strong evidence:* a task evaluation that justified the model choice, plus a sample checked against sources, with an error rate and a correction log.
 4. **Audit and disclosure:** The workflow reports what it did and what it cost. *Strong evidence:* a methods note with AI use, failures found, and an energy estimate with its boundary.
 
 ### Block 4. Exit Ticket & Week 12 Bridge (10 minutes)

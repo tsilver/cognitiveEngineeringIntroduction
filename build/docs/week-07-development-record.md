@@ -1,8 +1,8 @@
 # Week 7 Development Record
 
-Full record of how the Week 7 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 07 Lesson Plan document.
+Full record of how the current Week 7 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 07 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -41,7 +41,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 7 research notes
@@ -54,13 +60,7 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 - Case 2 arithmetic: 40 sites x 24 h x 105 days = 100,800 checks; x 0.3 Wh = 30.2 kWh; x 3.9 Wh = 393 kWh.
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 7 stress-test audit of draft v1
@@ -93,7 +93,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 9. **The bridge is generic.** **Fix:** extend Case 3: the small local model in her pipeline is an open-weights model from a Chinese lab, and a committee member asks whether she should be using it. Close on whether it matters who built a model, and what different national strategies say AI is for.
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 7: Compute Proportionality & "Green AI"
@@ -202,3 +202,12 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 
 **Bridge (3 min).** Next week: why countries invest in AI so differently.
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 9 findings, including sources and secondary-source flags, measurement boundaries, local costs, a less obvious Case 1 and a lab-based bridge to Week 8.
+- **v3**, 2026-11-22, Claude Opus 5.5 at instructor's direction: Bridge rewritten for the redesigned Week 8 (evaluations for model selection).
+  - Closing bridge now asks how to show a smaller model is good enough, and carries the committee member's question about a Chinese-lab model into Week 8's short geopolitics segment.
+  - Block 1 and overview lines that previewed national strategies now preview evaluations.
+  - Reason: Instructor decision, 2026-11-22: refocus Week 8 on proportionality and model evaluation; keep 5 minutes of geopolitics.

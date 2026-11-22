@@ -1,8 +1,8 @@
 # Week 2 Development Record
 
-Full record of how the Week 2 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 02 Lesson Plan document.
+Full record of how the current Week 2 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 02 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -30,7 +30,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 2 research notes
@@ -66,13 +72,7 @@ Roberts, N., et al. "Test-Time Scaling Makes Overtraining Compute-Optimal." arXi
 - Rule of thumb that one English token is roughly three-quarters of a word; rarer words, names, archaic spellings and many non-English scripts split into more tokens. Presented as approximate and tokenizer-dependent.
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 2 stress-test audit of draft v1
@@ -104,7 +104,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 11. **The bridge is generic.** It should come from an unresolved problem in today's lab. **Fix:** close on Case 1: the student could not see which transcripts the model had actually checked. What if the instructions required the model to show that before answering?
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 2: Under the Hood: Tokens, Context Economics & Inference Scaling
@@ -222,3 +222,8 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 
 **Bridge (3 min).** In Cases 1 and 2 the students wrote ordinary conversational requests. Next week: interfaces. How can you design instructions that force the model to show what it used before it answers?
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 11 findings on pacing, prerequisite leaks, depth and obvious examples.

@@ -1,18 +1,81 @@
 {
-  "week": 11, "module": 5, "slug": "week-11",
+  "week": 11,
+  "module": 5,
+  "slug": "week-11",
   "title": "Designing a Deliberate Cognitive Engineering Workflow",
-  "status": "pilot-review", "currentVersion": "v2",
-  "checklist": { "name": "Deliberate Workflow Rubric", "items": [
-    { "name": "Allocation with reasons", "question": "Is every phase assigned, with a reason that fits the learning goal and guards against over- and under-delegation?" },
-    { "name": "Boundaries", "question": "Are data obligations, host terms, permissions and consent stated for each tool?" },
-    { "name": "Evidence", "question": "Do harnesses, provenance and external checks make the work inspectable, with a sampled error rate and correction log?" },
-    { "name": "Audit and disclosure", "question": "Does a methods note report AI use, failures found, and costs with their boundary?" } ] },
-  "domainsUsed": ["Reconstruction-era Ohio newspapers for a thesis (history)", "Handwritten letters from the 1918 influenza epidemic (public health history)", "Pennsylvania Dutch heritage-language documentation (linguistics)"],
-  "keyTerms": ["allocation map", "workflow phase", "audit rubric", "over-delegation and under-delegation", "learning goal", "methods section as disclosure"],
-  "reconciles": ["Maps all ten prior checklists to workflow phases", "Corrects 'writing is human-only' to human-led with bounded compute, per the course AI policy"],
+  "status": "pilot-review",
+  "currentVersion": "v3",
+  "checklist": {
+    "name": "Deliberate Workflow Rubric",
+    "items": [
+      {
+        "name": "Allocation with reasons",
+        "question": "Is every phase assigned, with a reason that fits the learning goal and guards against over- and under-delegation?"
+      },
+      {
+        "name": "Boundaries",
+        "question": "Are data obligations, host terms, permissions and consent stated for each tool?"
+      },
+      {
+        "name": "Evidence",
+        "question": "Do harnesses, provenance and external checks make the work inspectable, with a sampled error rate and correction log?"
+      },
+      {
+        "name": "Audit and disclosure",
+        "question": "Does a methods note report AI use, failures found, and costs with their boundary?"
+      }
+    ]
+  },
+  "domainsUsed": [
+    "Reconstruction-era Ohio newspapers for a thesis (history)",
+    "Handwritten letters from the 1918 influenza epidemic (public health history)",
+    "Pennsylvania Dutch heritage-language documentation (linguistics)"
+  ],
+  "keyTerms": [
+    "allocation map",
+    "workflow phase",
+    "audit rubric",
+    "over-delegation and under-delegation",
+    "learning goal",
+    "methods section as disclosure"
+  ],
+  "reconciles": [
+    "Maps all ten prior checklists to workflow phases",
+    "Corrects 'writing is human-only' to human-led with bounded compute, per the course AI policy"
+  ],
   "closingBridge": "Why is your workflow proportional, and what would change your answer in five years?",
   "sources": [],
   "versions": [
-    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
-    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 8 findings, including a complete allocation map, consistency with the AI policy, rubric descriptors, the learning-goal distinction, a subtler Case 1 and assigned readings for Week 12." } ]
+    {
+      "version": "v1",
+      "file": "versions/v1-draft.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/01-generation-prompt.md",
+      "summary": "First draft from the generation template."
+    },
+    {
+      "version": "v2",
+      "file": "lesson.md",
+      "snapshot": "versions/v2-final.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/02-audit-prompt.md",
+      "audit": "audit.md",
+      "summary": "Revised after the stress-test audit: 8 findings, including a complete allocation map, consistency with the AI policy, rubric descriptors, the learning-goal distinction, a subtler Case 1 and assigned readings for Week 12."
+    },
+    {
+      "version": "v3",
+      "file": "lesson.md",
+      "snapshot": "versions/v3-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Allocation map and rubric updated for the redesigned Week 8.",
+      "changes": [
+        "Allocation map: Week 8's checklist moves from gathering sources to choosing and processing with models.",
+        "Rubric 'Evidence' criterion now names a task evaluation as strong evidence."
+      ],
+      "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
+    }
+  ]
 }

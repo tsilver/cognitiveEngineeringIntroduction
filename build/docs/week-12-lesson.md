@@ -56,7 +56,7 @@ This session is the planned exception to the four-block arc: twelve defenses can
 |---|---|---|---|---|
 | **Allocation with reasons:** each phase assigned; reasons fit the learning goal; guards against over- and under-delegation | Phases unassigned or unexplained | Assigned; reasons generic | Reasons fit the goal | Can name the thinking each human-only phase protects and why each delegation is safe |
 | **Boundaries:** where tools run, what they may do, consent | Not stated | Partly stated | Stated for each tool | Includes host terms, permissions and the people affected |
-| **Evidence:** harness, provenance, external checks | None | Described, not shown | Sample checked against sources | Error rate, correction log and an external check |
+| **Evidence:** harness, provenance, external checks | None | Described, not shown | Sample checked against sources | A task evaluation for the model choice, plus error rate, correction log and an external check |
 | **Audit and disclosure:** methods note, failures, costs | None | AI use listed | Failures and AI use reported | Costs reported with their boundary and assumptions |
 
 One sentence: the strongest part of this toolkit, and one question you still have.
@@ -85,9 +85,9 @@ One sentence: the strongest part of this toolkit, and one question you still hav
 Build the course's final four-point list with the class, drawing on the term's checklists:
 
 1. **Keep the framing:** The question, the interpretation and the argument stay human, whatever the tools can do (Weeks 1 and 11).
-2. **Engineer the middle:** Delegate bounded, checkable work through harnesses, with the smallest adequate tool, where it is allowed to run (Weeks 2–4, 7).
+2. **Engineer the middle:** Delegate bounded, checkable work through harnesses, with the smallest tool shown adequate by your own evaluation, where it is allowed to run (Weeks 2–4, 7, 8).
 3. **Audit what comes back:** Evidence before verdict, provenance on every claim, and someone accountable for every action taken in your name (Weeks 5, 6, 9, 10).
-4. **Revisit the allocation:** Capabilities and costs will change; re-examine what you delegate at least once a year, and ask each time what thinking it would replace (Weeks 8, 12).
+4. **Revisit the allocation:** Capabilities and costs will change; re-run your task evaluations and re-examine what you delegate at least once a year, asking each time what thinking it would replace (Weeks 8, 12).
 
 ### Block 4. Closing (3 minutes)
 

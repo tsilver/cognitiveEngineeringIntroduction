@@ -1,8 +1,8 @@
 # Week 3 Development Record
 
-Full record of how the Week 3 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 03 Lesson Plan document.
+Full record of how the current Week 3 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 03 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -41,7 +41,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 3 research notes
@@ -51,13 +57,7 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 - Census and form categories as a subject of historical and sociological study: cited as a general scholarly theme for discussion, not a specific claim.
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 3 stress-test audit of draft v1
@@ -90,7 +90,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 9. **The bridge is generic.** **Fix:** add a detail to Case 3 (two letters from a private family archive, shared under a confidentiality agreement, pasted into a commercial chatbot) and close on the question it raises: where did those letters go, and does the model have to run on someone else's computer?
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 3: Interface Design: From Prompt Engineering to System Harnesses
@@ -212,3 +212,8 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 
 **Bridge (3 min).** Next week we move from how instructions are written to where the model runs: open-weights models and local computing.
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 9 findings, including a factual correction ('deterministic'), a live rewrite of Week 2's case, an instructor key, a flaw added to the model-good case, and a lab-based bridge.

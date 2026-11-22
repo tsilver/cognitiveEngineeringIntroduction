@@ -1,8 +1,8 @@
 # Week 10 Development Record
 
-Full record of how the Week 10 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 10 Lesson Plan document.
+Full record of how the current Week 10 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 10 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -40,7 +40,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 10 research notes
@@ -58,13 +64,7 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 - Jevons, The Coal Question (1865); rebound effect in energy economics.
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 10 stress-test audit of draft v1
@@ -99,7 +99,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 8. **The bridge is generic.** **Fix:** extend Case 3: impressed by her memo, the supervisor asks the intern to design the office's AI-assisted reporting workflow. Where would she put the human checkpoints? That is Week 11's task.
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 10: Governance, Agent Identity & Societal Implications
@@ -199,3 +199,8 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 
 **Bridge (3 min).** Next week: design your own workflow.
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 8 findings, including sourced figures with the working paper's revision, critics of proof of human, neutral liability positions, a harder Case 2 and a bridge into workflow design.

@@ -1,61 +1,267 @@
 {
-  "week": 7, "version": "v2", "sourceLesson": "lesson.md",
+  "week": 7,
+  "version": "v3",
+  "sourceLesson": "lesson.md",
   "slides": [
-    { "type": "title", "kicker": "Week 7 · Module 3: Macro Paradigms", "title": "The Right-Sized Tool", "subtitle": "Compute Proportionality & \"Green AI\"", "notes": "Opens Module 3." },
-    { "type": "bridge", "block": 1, "label": "Last week we asked", "text": "Was the computation proportional to what it gained?", "notes": "0:00–0:03. Week 6: 400 calls to raise a fluency score." },
-    { "type": "table", "block": 1, "heading": "One idea, two scales", "columns": ["", "Cognitive proportionality (Week 1)", "Compute proportionality (Week 7)"], "rows": [
-      ["Question", "How much of the thinking should be delegated?", "How much computation does a delegated task deserve?"],
-      ["Dials", "Stakes, ambiguity, learning goals", "Model size, reasoning time, frequency, volume"],
-      ["Earlier weeks", "Productive friction, accountability", "W2 reasoning, W4 small models, W5 schedules, W6 loops"] ],
-      "notes": "0:03–0:07. Reconcile the vocabulary explicitly." },
-    { "type": "arc", "block": 1, "heading": "Opening Module 3", "notes": "0:07–0:10. This week counts the cost; next week asks why nations and companies spend so differently." },
-    { "type": "statement", "block": 2, "heading": "Red AI and Green AI", "text": "Report efficiency alongside accuracy.", "caption": "Schwartz, Dodge, Smith and Etzioni (2020): a field that reports only accuracy rewards spending.", "notes": "0:10–0:13 (Part A). Values in evaluation, not good and bad models." },
-    { "type": "table", "block": 2, "heading": "What a prompt costs", "columns": ["Kind of use", "Reported energy", "Source"], "rows": [
-      ["Median Gemini text prompt", "0.24 Wh (whole system); 0.10 Wh (active chips only)", "Google, measured, 2025"],
-      ["Typical frontier chatbot query", "Median 0.31 Wh (0.16–0.60)", "Microsoft Research, Joule, 2026*"],
-      ["Long reasoning answer (~5,000 tokens)", "About 3.9 Wh (~13x)", "Same study*"],
-      ["Long agentic tasks", "Tens of Wh or more", "2026 summaries*"] ],
-      "notes": "0:13–0:19 (Part B). *Secondary summaries; confirm. What is counted changes the number. Water and siting costs fall on particular communities. Energy per prompt fell 33x at Google in a year while total demand kept growing; Week 10 names this pattern." },
-    { "type": "statement", "block": 2, "heading": "Software Carbon Intensity", "text": "SCI = ((E × I) + M) per R", "caption": "ISO/IEC 21031:2024. Energy × grid carbon intensity, plus embodied hardware emissions, per functional unit. Every term is a choice: which energy, which grid, how much hardware, per what?", "notes": "0:19–0:25 (Part C). SCI for AI ratified by the Green Software Foundation in 2026. A rate lets you compare designs for the same job." },
-    { "type": "lab-setup", "block": 3, "heading": "Lab: did the computation fit?", "quote": "Nothing in these cases is broken. Decide whether the computation fit the task.", "steps": ["Work in pairs", "Bring a calculator", "Do Case 2's math", "13 minutes"], "notes": "0:25–0:27. Protect three minutes for arithmetic." },
-    { "type": "case", "block": 3, "label": "Case 1", "title": "The Hymnal Index", "context": "Religious studies. 2,000 hymn titles: standardize capitals, alphabetize ignoring articles, merge duplicates.", "turns": [
-      { "who": "Worry", "text": "Remembering Week 2: archaic spellings and about 40 Latin titles invite the pull of the probable." },
-      { "who": "Choice", "text": "The most capable model with extended reasoning, in batches of 100. The result is correct." } ],
-      "notes": "Key: real risk, disproportionate remedy. A script sorts and merges without changing spellings; a person checks the Latin titles and merges." },
-    { "type": "case", "block": 3, "label": "Case 2", "title": "The Water-Policy Watch", "context": "Political science. An always-on agent checks 40 news sites every hour for a 15-week semester, with extended reasoning on every check. Most hours nothing is new.", "turns": [
-      { "who": "Calculate", "text": "How many checks in the semester? Energy at 0.3 Wh per check? At 3.9 Wh per check?" } ],
-      "notes": "Answer: 40 x 24 x 105 = 100,800 checks; about 30 kWh vs. about 393 kWh. 1 kWh runs a 1,000-watt microwave for an hour. Fix: trigger on new articles, cheap filter, reason only on hits." },
-    { "type": "case", "block": 3, "label": "Case 3", "title": "The Tiered Pipeline", "context": "Environmental history. 5,000 pages of 1930s Soil Conservation Service field reports.", "turns": [
-      { "who": "Design", "text": "Small local model sorts relevant pages; mid-size model extracts dates, counties and practices; large reasoning model handles only 60 ambiguous pages." },
-      { "who": "Methods", "text": "Reports estimated energy per page, using Google's 0.24 Wh median for every call at every stage." } ],
-      "notes": "Key: proportionate design, borrowed number. Short-prompt medians don't fit whole-page inputs or reasoning; report a range and assumptions. Hold whose model she used for the bridge." },
-    { "type": "prompts", "block": 3, "heading": "Pair questions", "items": [
-      "Case 1: Her worry was real and the result was correct. Why is this still a design problem, and what would a proportionate design be?",
-      "Case 2: Do the calculation. Which design changes would cut the total most?",
-      "Case 3: What is good about the design? What is wrong with the estimate?" ],
-      "notes": "0:27–0:40." },
-    { "type": "checklist", "block": 3, "blank": true, "heading": "Compute Proportionality Checklist", "items": [
-      { "name": "Smallest adequate tool", "question": "Script first, then small model, large model, reasoning." },
-      { "name": "Count the multiplier", "question": "Frequency × volume × reasoning length." },
-      { "name": "Trigger on change", "question": "New information starts the work; filter cheaply first." },
-      { "name": "Estimate and disclose", "question": "Per unit of work, with boundary, assumptions and a range." } ],
-      "notes": "0:40–0:45 debrief with Case 2 on the board; 0:45–0:50 build." },
-    { "type": "checklist", "block": 3, "heading": "Compute Proportionality Checklist", "items": [
-      { "name": "Smallest adequate tool", "question": "Script first, then small model, large model, reasoning." },
-      { "name": "Count the multiplier", "question": "Frequency × volume × reasoning length." },
-      { "name": "Trigger on change", "question": "New information starts the work; filter cheaply first." },
-      { "name": "Estimate and disclose", "question": "Per unit of work, with boundary, assumptions and a range." } ],
-      "notes": "Reveal after the class version." },
-    { "type": "exit", "block": 4, "heading": "Exit ticket", "intro": "Compute Budget. For one AI-assisted workflow you use or plan to use.", "items": [
-      { "label": "Smallest tool", "prompt": "Which step could use a smaller tool, or no model at all?" },
-      { "label": "Multiplier", "prompt": "How often, on how much material, with how much reasoning?" },
-      { "label": "Estimate", "prompt": "A rough weekly energy range, and why your borrowed figure may not fit." } ],
-      "notes": "0:50–0:57." },
-    { "type": "bridge", "block": 4, "label": "Next week", "text": "Does it matter who built a model, and what do national strategies say AI is for?", "next": "Week 8: Contested Paradigms: Frontier AGI and Industrial AI Strategies", "notes": "0:57–1:00. Case 3's small model is from a Chinese lab; a committee member asks whether she should use it." },
-    { "type": "sources", "heading": "Sources", "items": [
-      "Schwartz et al. \"Green AI.\" Communications of the ACM, 2020.",
-      "Google. Energy, emissions and water of serving Gemini. arXiv:2508.15734, 2025.",
-      "Microsoft Research, Joule (2026), via IntuitionLabs and Global Footprint Network summaries.",
-      "ISO/IEC 21031:2024 (SCI); Green Software Foundation, SCI for AI (2026)." ], "notes": "Reference slide." }
+    {
+      "type": "title",
+      "kicker": "Week 7 · Module 3: Proportionality & Model Selection",
+      "title": "The Right-Sized Tool",
+      "subtitle": "Compute Proportionality & \"Green AI\"",
+      "notes": "Opens Module 3."
+    },
+    {
+      "type": "bridge",
+      "block": 1,
+      "label": "Last week we asked",
+      "text": "Was the computation proportional to what it gained?",
+      "notes": "0:00–0:03. Week 6: 400 calls to raise a fluency score."
+    },
+    {
+      "type": "table",
+      "block": 1,
+      "heading": "One idea, two scales",
+      "columns": [
+        "",
+        "Cognitive proportionality (Week 1)",
+        "Compute proportionality (Week 7)"
+      ],
+      "rows": [
+        [
+          "Question",
+          "How much of the thinking should be delegated?",
+          "How much computation does a delegated task deserve?"
+        ],
+        [
+          "Dials",
+          "Stakes, ambiguity, learning goals",
+          "Model size, reasoning time, frequency, volume"
+        ],
+        [
+          "Earlier weeks",
+          "Productive friction, accountability",
+          "W2 reasoning, W4 small models, W5 schedules, W6 loops"
+        ]
+      ],
+      "notes": "0:03–0:07. Reconcile the vocabulary explicitly."
+    },
+    {
+      "type": "arc",
+      "block": 1,
+      "heading": "Opening Module 3",
+      "notes": "0:07–0:10. This week counts the cost; next week asks how to show a smaller option is good enough."
+    },
+    {
+      "type": "statement",
+      "block": 2,
+      "heading": "Red AI and Green AI",
+      "text": "Report efficiency alongside accuracy.",
+      "caption": "Schwartz, Dodge, Smith and Etzioni (2020): a field that reports only accuracy rewards spending.",
+      "notes": "0:10–0:13 (Part A). Values in evaluation, not good and bad models."
+    },
+    {
+      "type": "table",
+      "block": 2,
+      "heading": "What a prompt costs",
+      "columns": [
+        "Kind of use",
+        "Reported energy",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Median Gemini text prompt",
+          "0.24 Wh (whole system); 0.10 Wh (active chips only)",
+          "Google, measured, 2025"
+        ],
+        [
+          "Typical frontier chatbot query",
+          "Median 0.31 Wh (0.16–0.60)",
+          "Microsoft Research, Joule, 2026*"
+        ],
+        [
+          "Long reasoning answer (~5,000 tokens)",
+          "About 3.9 Wh (~13x)",
+          "Same study*"
+        ],
+        [
+          "Long agentic tasks",
+          "Tens of Wh or more",
+          "2026 summaries*"
+        ]
+      ],
+      "notes": "0:13–0:19 (Part B). *Secondary summaries; confirm. What is counted changes the number. Water and siting costs fall on particular communities. Energy per prompt fell 33x at Google in a year while total demand kept growing; Week 10 names this pattern."
+    },
+    {
+      "type": "statement",
+      "block": 2,
+      "heading": "Software Carbon Intensity",
+      "text": "SCI = ((E × I) + M) per R",
+      "caption": "ISO/IEC 21031:2024. Energy × grid carbon intensity, plus embodied hardware emissions, per functional unit. Every term is a choice: which energy, which grid, how much hardware, per what?",
+      "notes": "0:19–0:25 (Part C). SCI for AI ratified by the Green Software Foundation in 2026. A rate lets you compare designs for the same job."
+    },
+    {
+      "type": "lab-setup",
+      "block": 3,
+      "heading": "Lab: did the computation fit?",
+      "quote": "Nothing in these cases is broken. Decide whether the computation fit the task.",
+      "steps": [
+        "Work in pairs",
+        "Bring a calculator",
+        "Do Case 2's math",
+        "13 minutes"
+      ],
+      "notes": "0:25–0:27. Protect three minutes for arithmetic."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 1",
+      "title": "The Hymnal Index",
+      "context": "Religious studies. 2,000 hymn titles: standardize capitals, alphabetize ignoring articles, merge duplicates.",
+      "turns": [
+        {
+          "who": "Worry",
+          "text": "Remembering Week 2: archaic spellings and about 40 Latin titles invite the pull of the probable."
+        },
+        {
+          "who": "Choice",
+          "text": "The most capable model with extended reasoning, in batches of 100. The result is correct."
+        }
+      ],
+      "notes": "Key: real risk, disproportionate remedy. A script sorts and merges without changing spellings; a person checks the Latin titles and merges."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 2",
+      "title": "The Water-Policy Watch",
+      "context": "Political science. An always-on agent checks 40 news sites every hour for a 15-week semester, with extended reasoning on every check. Most hours nothing is new.",
+      "turns": [
+        {
+          "who": "Calculate",
+          "text": "How many checks in the semester? Energy at 0.3 Wh per check? At 3.9 Wh per check?"
+        }
+      ],
+      "notes": "Answer: 40 x 24 x 105 = 100,800 checks; about 30 kWh vs. about 393 kWh. 1 kWh runs a 1,000-watt microwave for an hour. Fix: trigger on new articles, cheap filter, reason only on hits."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 3",
+      "title": "The Tiered Pipeline",
+      "context": "Environmental history. 5,000 pages of 1930s Soil Conservation Service field reports.",
+      "turns": [
+        {
+          "who": "Design",
+          "text": "Small local model sorts relevant pages; mid-size model extracts dates, counties and practices; large reasoning model handles only 60 ambiguous pages."
+        },
+        {
+          "who": "Methods",
+          "text": "Reports estimated energy per page, using Google's 0.24 Wh median for every call at every stage."
+        }
+      ],
+      "notes": "Key: proportionate design, borrowed number. Short-prompt medians don't fit whole-page inputs or reasoning; report a range and assumptions. Hold for the bridge: how did she know it was the best small model?"
+    },
+    {
+      "type": "prompts",
+      "block": 3,
+      "heading": "Pair questions",
+      "items": [
+        "Case 1: Her worry was real and the result was correct. Why is this still a design problem, and what would a proportionate design be?",
+        "Case 2: Do the calculation. Which design changes would cut the total most?",
+        "Case 3: What is good about the design? What is wrong with the estimate?"
+      ],
+      "notes": "0:27–0:40."
+    },
+    {
+      "type": "checklist",
+      "block": 3,
+      "blank": true,
+      "heading": "Compute Proportionality Checklist",
+      "items": [
+        {
+          "name": "Smallest adequate tool",
+          "question": "Script first, then small model, large model, reasoning."
+        },
+        {
+          "name": "Count the multiplier",
+          "question": "Frequency × volume × reasoning length."
+        },
+        {
+          "name": "Trigger on change",
+          "question": "New information starts the work; filter cheaply first."
+        },
+        {
+          "name": "Estimate and disclose",
+          "question": "Per unit of work, with boundary, assumptions and a range."
+        }
+      ],
+      "notes": "0:40–0:45 debrief with Case 2 on the board; 0:45–0:50 build."
+    },
+    {
+      "type": "checklist",
+      "block": 3,
+      "heading": "Compute Proportionality Checklist",
+      "items": [
+        {
+          "name": "Smallest adequate tool",
+          "question": "Script first, then small model, large model, reasoning."
+        },
+        {
+          "name": "Count the multiplier",
+          "question": "Frequency × volume × reasoning length."
+        },
+        {
+          "name": "Trigger on change",
+          "question": "New information starts the work; filter cheaply first."
+        },
+        {
+          "name": "Estimate and disclose",
+          "question": "Per unit of work, with boundary, assumptions and a range."
+        }
+      ],
+      "notes": "Reveal after the class version."
+    },
+    {
+      "type": "exit",
+      "block": 4,
+      "heading": "Exit ticket",
+      "intro": "Compute Budget. For one AI-assisted workflow you use or plan to use.",
+      "items": [
+        {
+          "label": "Smallest tool",
+          "prompt": "Which step could use a smaller tool, or no model at all?"
+        },
+        {
+          "label": "Multiplier",
+          "prompt": "How often, on how much material, with how much reasoning?"
+        },
+        {
+          "label": "Estimate",
+          "prompt": "A rough weekly energy range, and why your borrowed figure may not fit."
+        }
+      ],
+      "notes": "0:50–0:57."
+    },
+    {
+      "type": "bridge",
+      "block": 4,
+      "label": "Next week",
+      "text": "How would you show that a smaller model is good enough for your task?",
+      "next": "Week 8: Right-Sizing the Model: Evaluations for Proportional Choice",
+      "notes": "0:57–1:00. Case 3: she called it 'the best small model for the job.' Her committee asks how she knows, and whether to use a Chinese-lab model at all."
+    },
+    {
+      "type": "sources",
+      "heading": "Sources",
+      "items": [
+        "Schwartz et al. \"Green AI.\" Communications of the ACM, 2020.",
+        "Google. Energy, emissions and water of serving Gemini. arXiv:2508.15734, 2025.",
+        "Microsoft Research, Joule (2026), via IntuitionLabs and Global Footprint Network summaries.",
+        "ISO/IEC 21031:2024 (SCI); Green Software Foundation, SCI for AI (2026)."
+      ],
+      "notes": "Reference slide."
+    }
   ]
 }

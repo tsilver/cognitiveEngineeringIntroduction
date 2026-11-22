@@ -1,118 +1,121 @@
 
-# Week 8: Contested Paradigms: Frontier AGI and Industrial AI Strategies
+# Week 8: Right-Sizing the Model: Evaluations for Proportional Choice
 
 ## Session title options
 
-**Primary (syllabus):** Contested Paradigms: Frontier AGI and Industrial AI Strategies
+**Primary (syllabus):** Right-Sizing the Model: Evaluations for Proportional Choice
 
 **Alternatives:**
 
-- Seminar: Minds or Factories? Testing a Popular Contrast
-- LMS module: Week 8: US and Chinese AI Strategies Compared
-- Discussion-led: What Counts as Leading?
-- Short form: Benchmarks or Adoption
+- Seminar: How Do You Know It's Good Enough?
+- LMS module: Week 8: Evaluations and Model Selection
+- Discussion-led: The Leaderboard Is Someone Else's Exam
+- Short form: Prove "Adequate"
 
 ## Session overview (60 minutes)
 
 | Time | Duration | Block | Core activity and pedagogical focus |
 |---|---|---|---|
-| 0:00–0:10 | 10 min | 1. Continuity, Framing & Norms | Whose model? from Week 7; ground rules for discussing national strategies |
-| 0:10–0:25 | 15 min | 2. Conceptual Framing | The two policy documents; the popular contrast; evidence that supports and complicates it |
-| 0:25–0:50 | 25 min | 3. Subtle Applied Lab & Synthesis | Pair critique of three analyses (15 min), then a Strategy Claims Checklist (10 min) |
-| 0:50–1:00 | 10 min | 4. Exit Ticket & Bridge | Test one claim about AI leadership; preview Week 9 |
+| 0:00–0:10 | 10 min | 1. Continuity, Framing & Norms | The committee's two questions from Week 7; the three deployment options as a choice to be made by evidence |
+| 0:10–0:25 | 15 min | 2. Conceptual Framing | Leaderboards vs. task evaluations; building a small test set; model-as-judge and its biases; model origin as a selection constraint |
+| 0:25–0:50 | 25 min | 3. Subtle Applied Lab & Synthesis | Pair critique of three model-selection decisions (15 min), then a Model Selection Evaluation Checklist (10 min) |
+| 0:50–1:00 | 10 min | 4. Exit Ticket & Bridge | An evaluation plan for a real task; preview Week 9 |
 
 ## Detailed instructor guide
 
 ### Block 1. Continuity, Framing & Norms (10 minutes)
 
-**Objective:** Turn a practical question (whose model?) into an evidence-based inquiry about national strategies, with ground rules that keep the discussion analytical.
+**Objective:** Turn "the smallest adequate tool" from Week 7 into a question that needs evidence, and close Module 3.
 
-- Read the bridge: does it matter who built a model, and what do national strategies say AI is for? Take answers (4 min).
-- Set ground rules (3 min): we are testing a claim, not choosing a side. Every statement about a country's strategy should point to a document, a figure or a named analyst. Students may hold strong views about either government; the exercise asks them to separate what a document says from how analysts characterize it. Return to Case 3 of Week 7 only as a prompt: whether to use a model depends on the Week 4 questions (where it runs, what the license and host terms say), which can be answered for any model.
-- Situate (3 min): Week 7 counted the cost of computation; Week 8 asks why nations spend so differently.
+- Read the bridge: how would you show that a smaller model is good enough for your task? Recall the committee member's two questions (4 min).
+- Recall Week 4's three options: a small open-weights model on your own machine; an open-weights model on a cloud host; a large commercial model from a major provider. Week 7 added cost. Today adds evidence of quality (3 min).
+- Close Module 3: proportionality means choosing the smallest option that is good enough, and "good enough" has to be shown, not assumed (3 min).
 
-### Block 2. Conceptual Framing: Two Documents and a Contrast (15 minutes)
+### Block 2. Conceptual Framing: Evidence for "Adequate" (15 minutes)
 
-**Objective:** Read the two strategies from their primary documents, state the popular contrast precisely, and test it against complicating evidence.
+**Objective:** Give students a method for showing that a model is good enough for a task, an understanding of where common shortcuts mislead, and a short, balanced account of why model origin can matter.
 
-**Part A. The documents (5 min)**
+**Part A. Leaderboards and task evaluations (4 min)**
 
-- **United States:** "Winning the Race: America's AI Action Plan," released by the White House on July 23, 2025. It frames AI as a race for "global dominance" and organizes 103 recommendations under three pillars: accelerating innovation, building American AI infrastructure, and international diplomacy and security. It emphasizes deregulation, data center and energy buildout, export of the "American AI stack" to allies, federal adoption, and encouragement of open-source and open-weight models.
-- **China:** State Council Opinions on Deepening the Implementation of the "Artificial Intelligence+" Action (State Council Document No. 11 of 2025), published August 26, 2025. It sets phased goals for 2027, 2030 and 2035 for integrating AI into six areas: science and technology, industrial development, consumption, people's livelihoods, governance and international cooperation, and lists foundations that include strengthening fundamental models. Follow-on documents include implementation opinions on "AI + Manufacturing" (December 2025).
+- Public benchmarks and leaderboards rank models on fixed test sets. They are useful for building a shortlist, but critics of current practice point to known problems: test sets leak into training data (contamination), developers report favorable results selectively, and every benchmark measures someone else's task. Week 6's lesson applies: a measure that becomes a target stops measuring well.
+- A **task evaluation** tests candidate models on examples drawn from your own material and scores them against your own standard. It answers the question a leaderboard cannot: is this model good enough for *this* work?
 
-**Part B. The popular contrast, stated precisely (5 min)**
+**Part B. Building a small evaluation (6 min)**
 
-| Dimension | "Frontier-first" emphasis (associated with US private investment) | "Diffusion-first" emphasis (associated with China's AI+ policy) | Complicating evidence |
-|---|---|---|---|
-| Stated aim | Lead in the most capable systems | Integrate AI across the economy and society | The US plan also pushes federal adoption; China's plan also funds fundamental models |
-| Main driver | Private capital and firms, with federal support for infrastructure | State guidance, with private firms building the models | Both rely on large private firms |
-| Measure of success | Capability and benchmark leadership | Adoption and penetration targets by date | Chinese labs compete on frontier benchmarks; US policy tracks adoption |
-| Open weights | Policy encourages them; frontier flagships mostly closed | Leading open-weights releases in 2026 came mostly from Chinese labs | Prominent US open-weights families also exist |
+1. **Collect** 20–50 real examples from across the full range of your material, deliberately including the hardest cases (Week 2's rare names and period language; Week 4's code-switching).
+2. **Define correct.** Write the answer, or a short rubric, for each item.
+3. **Run** every candidate with the same harness (Week 3), so differences come from the model and not the instructions.
+4. **Score**, ideally with two people working independently, and check how often they agree. If they rarely agree, the rubric needs work before the models do.
+5. **Compare** scores against cost and energy (Week 7) and against the constraints of where the model runs (Week 4).
 
-**Part C. Vantage points and metaphors (5 min)**
+**Humanities connection.** None of this is new to teachers. Writing a rubric, checking whether two graders agree, and asking whether a test measures what we actually care about (what psychometricians call validity) are the problems of grading essays. Researchers who study technology and society now examine benchmarking itself as a culture with its own incentives.
 
-- **Analysts differ (3 min).** Read three short characterizations aloud. A US security-analysis outlet describes AI+ as "a whole-of-society mobilization directive." Chinese financial press describes it as a plan for a "smart economy." A Washington think tank's one-year audit of the US plan found most of its recommendations in progress, with slower tangible delivery in infrastructure and energy. A reported October 2026 Chinese policy document warns against herd and "blind" investment in AI. Ask: which of these is description, which is evaluation, and from where?
-- **Metaphors (2 min).** The US plan's governing metaphor is a race ending in dominance. The Chinese documents speak of "AI plus" (AI added to every sector) and "new quality productive forces." Ask: what does each metaphor make visible, and what does it hide? The contrast describes emphasis, not exclusive paths.
+**Models as judges.** A model can score other models' outputs, which saves time. Research on judge models has found three recurring biases: they tend to favor the answer shown first (position bias), longer answers (verbosity bias), and answers resembling their own (self-preference). Mitigations: randomize the order, control for length, use a judge from a different model family, and check the judge against a small blind sample scored by people.
+
+**Part C. Origin as a selection constraint (5 min)**
+
+- **Context, briefly.** Both the United States and China treat AI as a strategic priority and support the buildout of computing and energy for it. They differ in how. The 2025 US Action Plan emphasizes private investment, infrastructure, deregulation and exporting American AI, and it encourages open-weight models, while the leading US frontier models are mostly offered through their developers' own cloud services. China's 2025 "AI+" policy sets dated adoption targets across the economy, reflecting state-guided planning and a large manufacturing base, and many of the strongest open-weights models in 2026 come from Chinese labs. In both countries, releasing open weights also serves a strategy of wide adoption. Treat these as characterizations to test, not verdicts on either government.
+- **What it means for a choice.** Running any open-weights model on your own computer sends nothing to its developer. Using any hosted service, American or Chinese, sends your text to that host under its terms and its country's laws (Week 4: host, not license). Some universities, agencies and companies restrict which models or hosts may be used, citing security or data-jurisdiction rules. Check your institution's policy, and record origin, license and host as columns in the decision, alongside quality and cost.
 
 ### Block 3. Subtle Applied Lab & Criteria Synthesis (25 minutes)
 
-**Objective:** Evaluate analyses of national AI strategy for sourcing, translation and measurement, and turn the findings into a checklist for claims about AI leadership.
+**Objective:** Judge whether the evidence behind three model choices supports them, and turn the findings into a checklist for selecting a model.
 
-**Setup (2 min).** Pairs. "Each student is analyzing national AI strategy. Judge the analysis, not the countries."
+**Setup (2 min).** Pairs. "Each student chose a model. Decide whether the evidence supports the choice."
 
 #### Lab handout (constructed for teaching)
 
-**Case 1. The Crisp Op-Ed**
+**Case 1. The Leaderboard Pick**
 
-> A student writing an op-ed for the campus paper asks a chatbot for "the key difference between US and Chinese AI strategy." It answers: "The US is building minds; China is building factories." She checks the line against two commentaries from US think tanks, both of which make the same contrast in nearly the same words, and builds her piece on it. Three sources agree.
+> A legal history student is summarizing 300 transcribed 1850s county court records of estate disputes. Wanting a model matched to legal material, she chooses the one ranked first in a popular leaderboard's "legal reasoning" category and runs it with extended reasoning. The summaries are fluent. Checking ten against the records, she finds that terms of art such as "dower" and "administrator de bonis non" have been paraphrased into modern language that changes their legal meaning. The leaderboard's legal category, she later learns, consists of modern bar-exam questions.
 
-**Case 2. Safety or Security?**
+**Case 2. The Agreeable Judge**
 
-> A student analyzing China's AI+ document uses a machine translation. She counts the word "security" 31 times and "safety" twice *(counts constructed for this lab)*, and argues the plan prioritizes state security over public safety. A published English translation of a related document notes that the Chinese term 安全 (*ānquán*) is rendered "safety," "security" or "safety and security" at the translator's discretion.
+> A women's history student compares a small local model and a large commercial model on summaries of 60 suffrage pamphlets. She asks the large model to score every summary from 1 to 10. In every pair the large model's summary is shown first. The judge prefers the large model's summaries 52 times out of 60. Before paying for the large model, she and a classmate score 15 pairs blind and find the two models equally accurate. The large model's summaries are about twice as long.
 
-**Case 3. The Indicator Table**
+**Case 3. The Excavation Evaluation**
 
-> A debate team preparing both sides of "Technological leadership is measured by benchmark records, not adoption" builds a table: frontier benchmark scores, open-weights model downloads, enterprise adoption surveys and industrial robot installations, each with a source and date and a note on what it measures and misses. Their "adoption" column uses model downloads from a popular hosting site.
+> An archaeology student must classify 2,000 pottery descriptions from excavation notebooks into the site's typology. The excavation agreement does not allow notebook contents to leave the project's computers. She builds a 40-item test set; she and the site director score answers independently and agree on 37. Results: small local model 90%, hosted open model 92%, large commercial model 94%. She chooses the local model and records the cost, energy estimate and the data restriction in a decision table. A spot check of notebooks from the 1970s, which use older type names, finds the local model correct on only 7 of 10. Her test set came entirely from the 2019 season.
 
 **Instructor key (not on the handout)**
 
-- **Case 1. Agreement is not corroboration.** A crisp, balanced-sounding contrast is highly probable text (Week 2), and commentaries from one vantage point may repeat it. Three agreeing sources felt like confirmation; none was a primary document, and none came from another vantage. Listen for students who propose reading both primary documents and one analysis from a different perspective.
-- **Case 2. The argument is about the translator.** Her count measures an English rendering. Where one Chinese word covers two English concepts, a frequency argument needs the original text or a translation whose choices are documented. Connect to Week 2's tokens and Week 3's lesson that a form shapes what can be recorded.
-- **Case 3. Good method, one proxy.** Indicators with sources, dates and limits are the right approach. But downloads measure developer interest, not economic adoption, which is Week 6's proxy problem in a new setting. Better adoption indicators include firm surveys of use in production and sector-specific deployment data, each with its own limits.
+- **Case 1. A matched-looking benchmark is still someone else's exam.** "Legal reasoning" on modern bar questions says nothing about 19th-century terms of art. Ten records from her own material, scored before choosing, would have revealed the problem and might have favored a smaller or cheaper model. Connect to Week 2: rare period terms are pulled toward familiar modern ones.
+- **Case 2. The judge had all three biases.** Position (always first), verbosity (twice as long) and self-preference (judging its own family). The blind human sample of 15 was the real evaluation; the judge's 52-of-60 was a measure of its preferences. Listen for students who propose the mitigations: randomize order, control length, use a different-family judge, check against people.
+- **Case 3. Strong method, narrow coverage.** Two independent scorers agreeing on 37 of 40 shows the rubric works; the decision table records cost, energy and the data restriction; the local choice honors the excavation agreement. Two lessons remain. First, with 40 items, 90% and 94% differ by fewer than two answers: a small evaluation is good at catching unacceptable options and coverage gaps, not at ranking close ones. Second, a test set drawn from one season cannot vouch for notebooks with older type names, the same coverage problem as sampling only the start of a run.
 
 #### Pair discussion (13 min)
 
-1. **Case 1:** What would you need to check before publishing the line?
-2. **Case 2:** What does her count actually measure?
-3. **Case 3:** What does "downloads" measure? What would better measure adoption?
+1. **Case 1:** She tried to match the benchmark to her task. Why wasn't that enough, and what should she have done before choosing?
+2. **Case 2:** Name every reason the judge might have favored the large model. What would a fair comparison have looked like?
+3. **Case 3:** What did the evaluation get right? What can 40 items not tell you, and what did her test set miss?
 
-#### Whole-class synthesis: Strategy Claims Checklist (10 min)
+#### Whole-class synthesis: Model Selection Evaluation Checklist (10 min)
 
 Debrief each case for about a minute and a half (5 min), then build the checklist (5 min):
 
-1. **Primary documents first:** Read what the strategy itself says before reading what others say about it.
-2. **Vantage points:** Whose analysis is this, from where, and is it describing or evaluating? Agreement among sources from one vantage point is not corroboration.
-3. **Translation:** Check key terms in the original or a translation whose choices are documented.
-4. **Indicators:** For any measure of "leadership," state what it measures, what it misses and when it was taken.
+1. **Your task, your data:** Test on 20–50 examples from across the full range of your own material, including the hardest cases.
+2. **Leaderboards shortlist; they don't decide:** Use public rankings to choose candidates, not winners.
+3. **Judge the judge:** If a model scores, randomize order, control for length, use a different family, and check it against a blind human sample; check that two human scorers agree.
+4. **Decide on the whole table:** Set the quality threshold first, then choose the smallest, cheapest and most private option that meets it, recording cost, energy, host, license and origin.
 
 ### Block 4. Exit Ticket & Week 9 Bridge (10 minutes)
 
-**Exit ticket: Test a Claim (7 min).** Pick one claim about AI leadership you have heard or read this term. Write three lines:
+**Exit ticket: Evaluation Plan (7 min).** For a task in any course where you might use AI, write three lines:
 
-1. **Claim:** State it precisely.
-2. **Evidence:** Which primary document or indicator would support it, and which would complicate it?
-3. **Vantage:** Whose view does the claim reflect, and where would you find another?
+1. **Test items:** Which 20–50 examples would you use, and which are the hardest?
+2. **Scorer:** Who scores them, against what rubric, and how will you check agreement?
+3. **Threshold and constraints:** What score is good enough, and what else (cost, privacy, host, license, origin) limits the choice?
 
-**Bridge to Week 9 (3 min).** One more detail from Case 3. The team's research agent built the indicator table overnight and handed it to a second agent that drafted the debate brief. One figure in the table, from 2023, was labeled 2026. The drafting agent made it the brief's headline claim, and the team almost argued from it. Ask: how do errors travel between agents, and where should a person look to find where one began? Module 4 opens with failure modes, drift and how errors compound across multi-step and multi-agent work.
+**Bridge to Week 9 (3 min).** Return to Case 3. Pleased with the result, she plans a three-step chain: one model classifies each description, a second writes catalog entries from the classifications, and a third cross-references the entries against the site database. She evaluates each step separately, and each passes. Ask: if every step passes its own test, can the chain still fail? Module 4 opens next week with how errors travel through multi-step and multi-agent work, and how to audit a trace to find where an error began.
 
-**Closing bridge question:** How do errors travel between agents, and where should you look to find where one began?
+**Closing bridge question:** Each step passed its own evaluation. How do errors still travel between agents, and where should you look to find where one began?
 
 ## Sources
 
-- The White House. "Winning the Race: America's AI Action Plan." July 23, 2025. https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf (accessed 2026-11-16).
-- Wilson Center. "America's AI Action Plan After One Year: What the Administration Has Done, and What Comes Next." 2026. https://www.wilsoncenter.org/article/americas-ai-action-plan-after-one-year-what-administration-has-done-and-what-comes-next (accessed 2026-11-16).
-- State Council of the People's Republic of China. "Opinions on Deepening the Implementation of the 'Artificial Intelligence+' Action" (Guo Fa [2025] No. 11). August 2025. https://www.gov.cn/zhengce/content/202508/content_7037861.htm; English translation by CSET, Georgetown University: https://cset.georgetown.edu/publication/china-ai-plus-opinions-2025/ (accessed 2026-11-16).
-- CSET translation of the "AI + Manufacturing" implementation opinions (December 2025), including the translator's note on 安全. https://cset.georgetown.edu/publication/china-ai-plus-manufacturing-initiative-opinions/ (accessed 2026-11-16).
-- OODA Loop. "China's State Council Issues Strategic Guidance on AI." 2025. Caixin. "Commentary: China's 'AI+' Action Plan Aims for a Smart Economy." August 29, 2025.
-- FourWeekMBA. "China Orders Full AI+ Rollout, Warns on Blind Investment," on the CPC Central Committee and State Council Opinions on new quality productive forces published by Xinhua, October 9, 2026. Secondary; confirm against the Xinhua text.
-- Akin Gump. "White House Issues Long-Awaited AI Action Plan and Accompanying Executive Orders." July 25, 2025 (open-source and open-weight provisions).
+- Zheng, L., et al. "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena." NeurIPS 2023 (Datasets and Benchmarks). https://arxiv.org/abs/2306.05685 (accessed 2026-11-22). Position, verbosity and self-enhancement biases; high agreement with humans despite them.
+- Panickssery, A., Bowman, S. R., and Feng, S. "LLM Evaluators Recognize and Favor Their Own Generations." 2024. https://arxiv.org/abs/2404.13076 (accessed 2026-11-22).
+- "Benchmarking is Broken" (position paper). arXiv:2510.07575, 2025. https://arxiv.org/abs/2510.07575 (accessed 2026-11-22). Contamination and selective reporting.
+- Baack, S., Buschek, C., and Bohacek, M. "Unsteady Metrics and Benchmarking Cultures of AI Model Builders." FAccT 2026. https://doi.org/10.1145/3805689.3812240 (accessed 2026-11-22).
+- The White House. "Winning the Race: America's AI Action Plan." July 23, 2025.
+- State Council. Opinions on Deepening the Implementation of the "Artificial Intelligence+" Action (Guo Fa [2025] No. 11), August 2025; English translation by CSET, Georgetown University.
+- Ertas. "The 2026 Open Source AI Model Landscape." 2026 (lab of origin of leading open-weights models).

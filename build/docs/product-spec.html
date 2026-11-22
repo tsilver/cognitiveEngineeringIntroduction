@@ -1,4 +1,4 @@
-<html><head><meta charset=utf-8></head><body><h1 id="product-spec-cognitive-engineering-i-an-open-course">Product
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="product-spec-cognitive-engineering-i-an-open-course">Product
 Spec: Cognitive Engineering I, an Open Course</h1>
 <p>Status: draft for build in Claude Code. Owner: Tom Silver. Target:
 Vercel.</p>
@@ -31,10 +31,15 @@ after the content changes.</li>
 <li><strong>Student privacy by default.</strong> Feedback is shown to
 other users without names unless the student chooses otherwise. Exit
 tickets and graded work are never collected in this product.</li>
-<li><strong>Editions, not churn.</strong> Content changes during a term
-are versioned per week. An edition is a frozen set of week versions (for
-example <code>2026-draft-1</code>, <code>2027-spring</code>), so a
-cohort always knows what it was taught.</li>
+<li><strong>Editions, not churn.</strong> Each edition is also published
+to Google Drive in its own folder named with the edition and creation
+date, for example
+<code>Edition 2026-draft-2 (created 2026-11-22)</code>.</li>
+<li><strong>Editions, versioned per week.</strong> Content changes
+during a term are versioned per week. An edition is a frozen set of week
+versions (for example <code>2026-draft-1</code>,
+<code>2027-spring</code>), so a cohort always knows what it was
+taught.</li>
 </ol>
 <h2 id="3-users-and-roles">3. Users and roles</h2>
 <table>
@@ -134,6 +139,12 @@ produced them.</li>
 </ol>
 <p>Every AI-produced version carries a disclosure line: model, date,
 prompt file, and who reviewed it.</p>
+<p>Versions marked <code>"retired": true</code> in
+<code>meta.json</code> (for example Week 8 v1–v2, replaced in edition
+2026-draft-2) appear only in this timeline, labeled with their
+<code>retiredReason</code>, and are never shown as a current lesson.
+Their prompts and audits live in the week's <code>retired/</code>
+folder.</p>
 <h3 id="instructor-key-visibility">Instructor key visibility</h3>
 <p>The lesson files contain "Instructor key" subsections. In the
 <strong>Lab handout</strong> tab and in slides, keys are hidden. In the

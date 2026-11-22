@@ -14,7 +14,8 @@ The design follows from the course's own AI policy. Students in the course must 
 2. **Nothing is hidden about how content was made.** Every AI-generated version shows its model, prompt, inputs and audit. Every version that followed feedback links to the feedback items that motivated it.
 3. **Feedback is anchored.** Feedback attaches to a specific week, version and section (or slide), so it stays meaningful after the content changes.
 4. **Student privacy by default.** Feedback is shown to other users without names unless the student chooses otherwise. Exit tickets and graded work are never collected in this product.
-5. **Editions, not churn.** Content changes during a term are versioned per week. An edition is a frozen set of week versions (for example `2026-draft-1`, `2027-spring`), so a cohort always knows what it was taught.
+5. **Editions, not churn.** Each edition is also published to Google Drive in its own folder named with the edition and creation date, for example `Edition 2026-draft-2 (created 2026-11-22)`.
+6. **Editions, versioned per week.** Content changes during a term are versioned per week. An edition is a frozen set of week versions (for example `2026-draft-1`, `2027-spring`), so a cohort always knows what it was taught.
 
 ## 3. Users and roles
 
@@ -49,6 +50,8 @@ A vertical timeline built from `meta.json.versions`:
 6. Later versions: the feedback items and revision proposal that produced them.
 
 Every AI-produced version carries a disclosure line: model, date, prompt file, and who reviewed it.
+
+Versions marked `"retired": true` in `meta.json` (for example Week 8 v1–v2, replaced in edition 2026-draft-2) appear only in this timeline, labeled with their `retiredReason`, and are never shown as a current lesson. Their prompts and audits live in the week's `retired/` folder.
 
 ### Instructor key visibility
 

@@ -1,8 +1,8 @@
 # Week 5 Development Record
 
-Full record of how the Week 5 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 05 Lesson Plan document.
+Full record of how the current Week 5 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 05 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -41,7 +41,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 5 research notes
@@ -64,13 +70,7 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 - Principal, agent, actual and apparent authority: general doctrine (Restatement (Third) of Agency, 2006). Cited as a concept for discussion.
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 5 stress-test audit of draft v1
@@ -105,7 +105,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 11. **The bridge is a single line.** **Fix:** develop Case 2's second order into the closing question: the agent noticed its own mistake and corrected it, and the correction compounded the cost. When should an agent fix its own work, and who checks the fix?
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 5: Always-On Agents: Muse, Dots, and Grok Bot
@@ -217,3 +217,8 @@ Debrief (5 min), then build the checklist (5 min):
 
 **Bridge (3 min).** Return to Case 2's second order. Next week: what happens when an agent critiques and corrects its own work.
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 11 findings, including primary sources for all three products, corrected Grok Bot description, permission details, a Week 6 boundary clarification, agency-law framing and a developed bridge.

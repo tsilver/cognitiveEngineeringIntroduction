@@ -1,7 +1,7 @@
 ---
 week: 7
 module: 3
-version: v2
+version: v3
 status: pilot-review
 generatedBy: Claude Opus 5.5 (v1 from prompts/01-generation-prompt.md, revised per audit.md)
 date: 2026-11-16
@@ -27,7 +27,7 @@ date: 2026-11-16
 | 0:00–0:10 | 10 min | 1. Continuity, Framing & Norms | The 400-call translation loop from Week 6; open Module 3; cognitive and compute proportionality |
 | 0:10–0:25 | 15 min | 2. Conceptual Framing | Red and Green AI; measured energy per prompt; the reasoning and agent multipliers; Software Carbon Intensity |
 | 0:25–0:50 | 25 min | 3. Subtle Applied Lab & Synthesis | Pair critique of three compute choices with a short calculation (15 min), then a Compute Proportionality Checklist (10 min) |
-| 0:50–1:00 | 10 min | 4. Exit Ticket & Bridge | Estimate the compute for a real workflow; preview Week 8 |
+| 0:50–1:00 | 10 min | 4. Exit Ticket & Bridge | Estimate the compute for a real workflow; preview Week 8's evaluations |
 
 ## Detailed instructor guide
 
@@ -37,7 +37,7 @@ date: 2026-11-16
 
 - Read the bridge: was the computation proportional to what it gained? Recall Week 6's 400 calls to raise a fluency score (3 min).
 - Reconcile terms explicitly (4 min). In Week 1, **cognitive proportionality** asked how much of the thinking to delegate, given the stakes and learning goals. **Compute proportionality** asks how much computation a delegated task deserves: what size of model, how much reasoning time, how often. Week 2's answer-time reasoning, Week 4's small local models, Week 5's always-on agents and Week 6's loops are all dials on the same budget.
-- Open Module 3 (3 min): this week counts the cost; next week asks why nations and companies spend so differently.
+- Open Module 3 (3 min): this week counts the cost of computation; next week asks how to show that a smaller, cheaper option is good enough.
 
 ### Block 2. Conceptual Framing: Counting the Cost (15 minutes)
 
@@ -95,7 +95,7 @@ date: 2026-11-16
 
 - **Case 1. A real risk, a disproportionate remedy.** Her worry was legitimate, but extended reasoning on all 2,000 titles does not address it well: a model can still "correct" archaic spellings. A proportionate design sorts and merges with a spreadsheet or short script, which changes no spelling, and has a person check the 40 Latin titles and any merged duplicates. Listen for students who see that the smallest adequate tool here is not a model at all.
 - **Case 2. The multiplier.** 40 × 24 × 105 = 100,800 checks. At 0.3 Wh, about 30 kWh; at 3.9 Wh, about 393 kWh. For scale, 1 kWh runs a 1,000-watt microwave for an hour. Better design: trigger on new articles rather than on the clock, filter with a cheap step, and reason only on hits.
-- **Case 3. Proportionate design, borrowed number.** Tiering is good design and matches Week 4's local-first principle. But a median figure for short prompts does not fit long, whole-page inputs, and the reasoning stage costs roughly an order of magnitude more per call; her estimate is likely low. She should report a range and state her assumptions, as the SCI approach requires. Hold the question of whose model she used for the bridge.
+- **Case 3. Proportionate design, borrowed number.** Tiering is good design and matches Week 4's local-first principle. But a median figure for short prompts does not fit long, whole-page inputs, and the reasoning stage costs roughly an order of magnitude more per call; her estimate is likely low. She should report a range and state her assumptions, as the SCI approach requires. Hold for the bridge the question of how she knew which small model was best.
 
 #### Pair discussion (13 min)
 
@@ -120,9 +120,9 @@ Debrief each case for about a minute and a half, putting the Case 2 arithmetic o
 2. **Multiplier:** How often does it run, on how much material, and with how much reasoning?
 3. **Estimate:** A rough energy range per week, with the figure you borrowed and why it may not fit.
 
-**Bridge to Week 8 (3 min).** Return to Case 3. The small local model at the first stage of her pipeline is an open-weights model from a Chinese lab, chosen because it was the best small model for the job. A member of her thesis committee asks whether she should be using it. Ask the class to hold two questions: does it matter who built a model, and what do different national strategies say AI is for? Week 8 examines the claim that the United States and China pursue different kinds of AI, and tests where that claim holds.
+**Bridge to Week 8 (3 min).** Return to Case 3. She chose the small local model at the first stage of her pipeline as "the best small model for the job." A member of her thesis committee asks two questions: how does she know it is good enough, and should she be using it at all, since it is an open-weights model from a Chinese lab? Today's checklist says to use the smallest *adequate* tool. Next week is about the word "adequate": how to build a small evaluation on your own material, use it to choose among a local model, a hosted open model and a large commercial model, and weigh the result against cost, privacy, license and where a model comes from.
 
-**Closing bridge question:** Does it matter who built a model, and what do national strategies say AI is for?
+**Closing bridge question:** How would you show that a smaller model is good enough for your task?
 
 ## Sources
 

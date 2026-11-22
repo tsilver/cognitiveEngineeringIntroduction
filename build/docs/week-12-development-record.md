@@ -1,8 +1,8 @@
 # Week 12 Development Record
 
-Full record of how the Week 12 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 12 Lesson Plan document.
+Full record of how the current Week 12 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 12 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -41,7 +41,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 12 research notes
@@ -52,13 +58,7 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 - Rotation arithmetic: 12 students; 3 rotations x 4 presenters; 8 visitors per rotation, 2 per station; 13 min = 5 + 5 + 2 + 1.
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 12 stress-test audit of draft v1
@@ -89,7 +89,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 7. **"Invite feedback" is vague.** The course is published as a draft edition that changes in response to feedback. **Fix:** make the closing concrete: the end-of-course survey asks which week should change most and how, students can audit the course's own development record, and the next edition will credit the feedback that changed it.
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 12: Capstone Portfolio Defense & Future Horizons
@@ -158,3 +158,12 @@ METR measures the length of tasks (in human working time) that AI agents can com
 
 **Course feedback:** invite students to give feedback on the course.
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template, adapted to the gallery format.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 7 findings, including grading basis, rotation timing, updated capability figures with caveats, fair characterization of both forecasts and their common ground, printable artifacts, a final 4-point list, and a concrete feedback close.
+- **v3**, 2026-11-22, Claude Opus 5.5 at instructor's direction: Final commitments updated for the redesigned Week 8.
+  - 'Revisit the allocation' commitment now says to re-run task evaluations as models change (Weeks 8, 12).
+  - Scoring sheet 'Evidence' level 4 and the 'Engineer the middle' commitment now include a task evaluation (Week 8).
+  - Reason: Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2).

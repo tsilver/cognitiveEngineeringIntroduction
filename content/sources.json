@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-22",
   "sources": [
     {
       "id": "liu-2024-lost-in-the-middle",
@@ -328,12 +328,11 @@
       "citation": "Wilson Center. \"America's AI Action Plan After One Year.\" 2026.",
       "url": "https://www.wilsoncenter.org/article/americas-ai-action-plan-after-one-year-what-administration-has-done-and-what-comes-next",
       "accessed": "2026-11-16",
-      "usedIn": [
-        8
-      ],
+      "usedIn": [],
       "claims": [
         "Majority of recommendations in progress as of Aug 2026; tangible delivery in infrastructure and energy slower."
-      ]
+      ],
+      "retiredWith": "Week 8 v1-v2"
     },
     {
       "id": "china-2025-ai-plus",
@@ -354,12 +353,11 @@
       "citation": "CSET (Georgetown). English translations of the AI+ Opinions and the AI + Manufacturing implementation opinions.",
       "url": "https://cset.georgetown.edu/publication/china-ai-plus-manufacturing-initiative-opinions/",
       "accessed": "2026-11-16",
-      "usedIn": [
-        8
-      ],
+      "usedIn": [],
       "claims": [
         "Translator's note: 安全 rendered safety, security, or safety and security at translator's discretion."
-      ]
+      ],
+      "retiredWith": "Week 8 v1-v2"
     },
     {
       "id": "fourweekmba-2026-npf",
@@ -367,13 +365,12 @@
       "citation": "FourWeekMBA. \"China Orders Full AI+ Rollout, Warns on Blind Investment.\" Oct 2026, on Xinhua text of Oct 9, 2026.",
       "url": "https://fourweekmba.com/ai-china-orders-full-ai-rollout-warns-on-blind-investment/",
       "accessed": "2026-11-16",
-      "usedIn": [
-        8
-      ],
+      "usedIn": [],
       "claims": [
         "Opinions on new quality productive forces warn against herd and blind investment."
       ],
-      "checkBeforeTeaching": true
+      "checkBeforeTeaching": true,
+      "retiredWith": "Week 8 v1-v2"
     },
     {
       "id": "cemri-2025-mast",
@@ -518,6 +515,58 @@
       ],
       "claims": [
         "Both agree AI is a normal technology prior to strong AGI; near-term priorities overlap."
+      ]
+    },
+    {
+      "id": "zheng-2023-llm-judge",
+      "type": "paper",
+      "citation": "Zheng, L., et al. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023 (Datasets and Benchmarks).",
+      "url": "https://arxiv.org/abs/2306.05685",
+      "accessed": "2026-11-22",
+      "usedIn": [
+        8
+      ],
+      "claims": [
+        "Position, verbosity and self-enhancement biases in LLM judges; high agreement with humans despite them."
+      ]
+    },
+    {
+      "id": "panickssery-2024-self-preference",
+      "type": "paper",
+      "citation": "Panickssery, A., Bowman, S. R., and Feng, S. \"LLM Evaluators Recognize and Favor Their Own Generations.\" 2024.",
+      "url": "https://arxiv.org/abs/2404.13076",
+      "accessed": "2026-11-22",
+      "usedIn": [
+        8
+      ],
+      "claims": [
+        "Self-preference bias in LLM evaluators."
+      ]
+    },
+    {
+      "id": "benchmarking-broken-2025",
+      "type": "position-paper",
+      "citation": "\"Benchmarking is Broken\" (position paper). arXiv:2510.07575, 2025.",
+      "url": "https://arxiv.org/abs/2510.07575",
+      "accessed": "2026-11-22",
+      "usedIn": [
+        8
+      ],
+      "claims": [
+        "Contamination increasingly inevitable; selective reporting by developers."
+      ]
+    },
+    {
+      "id": "baack-2026-benchmark-cultures",
+      "type": "paper",
+      "citation": "Baack, S., Buschek, C., and Bohacek, M. \"Unsteady Metrics and Benchmarking Cultures of AI Model Builders.\" FAccT 2026.",
+      "url": "https://doi.org/10.1145/3805689.3812240",
+      "accessed": "2026-11-22",
+      "usedIn": [
+        8
+      ],
+      "claims": [
+        "Benchmarking studied as a culture with incentives; Goodhart's law."
       ]
     }
   ]

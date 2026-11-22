@@ -16,7 +16,7 @@
 
 | Time | Duration | Block | Core activity and pedagogical focus |
 |---|---|---|---|
-| 0:00–0:10 | 10 min | 1. Continuity, Framing & Norms | The 2023 figure that became a headline; open Module 4 |
+| 0:00–0:10 | 10 min | 1. Continuity, Framing & Norms | A chain whose steps each passed their evaluations; open Module 4 |
 | 0:10–0:25 | 15 min | 2. Conceptual Framing | Hallucination, drift and cascades; a taxonomy of multi-agent failures; prompt injection; containment |
 | 0:25–0:50 | 25 min | 3. Subtle Applied Lab & Synthesis | Pair audit of three execution traces (15 min), then a Trace Audit & Containment Checklist (10 min) |
 | 0:50–1:00 | 10 min | 4. Exit Ticket & Bridge | Audit plan for a real multi-step workflow; preview Week 10 |
@@ -27,7 +27,8 @@
 
 **Objective:** Introduce the execution trace as the primary evidence for auditing autonomous work, and open Module 4.
 
-- Read the bridge: how do errors travel between agents, and where should you look to find where one began? Take answers (4 min).
+- Read the bridge: each step passed its own evaluation; how do errors still travel between agents, and where should you look to find where one began? Recall Week 8's planned excavation chain (classify, write catalog entries, cross-reference). Take answers (4 min).
+- Make the link explicit: Week 8's evaluations test one step at a time; an execution trace shows how steps interact.
 - Introduce the execution trace: a step-by-step record of what each agent read, did and passed on (3 min).
 - Open Module 4: auditing (this week), then governance and identity (Week 10) (3 min).
 

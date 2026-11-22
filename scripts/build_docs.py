@@ -53,11 +53,39 @@ def sources_md() -> str:
 
 def dev_record(n: int) -> str:
     w = C / "weeks" / f"week-{n:02d}"
-    parts = [f"# Week {n} Development Record", "", f"Full record of how the Week {n} lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week {n:02d} Lesson Plan document.", ""]
-    for title, f in [("1. Generation prompt (Turn 1)", "prompts/01-generation-prompt.md"), ("2. Research notes", "research-notes.md"), ("3. Audit prompt (Turn 2)", "prompts/02-audit-prompt.md"), ("4. Audit findings", "audit.md"), ("5. First draft (v1)", "versions/v1-draft.md")]:
-        body = strip_frontmatter((w / f).read_text())
+    parts = [f"# Week {n} Development Record", "", f"Full record of how the current Week {n} lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week {n:02d} Lesson Plan document.", ""]
+    prompts = sorted((w / "prompts").glob("*.md"))
+    drafts = sorted((w / "versions").glob("v*-draft.md"), key=lambda p: int(p.name[1:].split("-")[0]))
+    items = [(f"Prompt: {p.stem}", p) for p in prompts if p.name != "README.md"]
+    items += [("Research notes", w / "research-notes.md"), ("Audit findings", w / "audit.md")]
+    if drafts:
+        items.append((f"First draft ({drafts[-1].stem.split('-')[0]})", drafts[-1]))
+    for title, f in items:
+        if not f.exists():
+            continue
+        body = strip_frontmatter(f.read_text())
         body = re.sub(r"^(#{1,5}) ", lambda m: "#" * min(len(m.group(1)) + 1, 6) + " ", body, flags=re.M)
         parts += [f"## {title}", "", body, ""]
+    meta = json.loads((w / "meta.json").read_text())
+    parts += ["## Version history", ""]
+    for v in meta["versions"]:
+        tag = " (retired)" if v.get("retired") else ""
+        parts.append(f"- **{v['version']}{tag}**, {v['date']}, {v['author']}: {v['summary']}")
+        for ch in v.get("changes", []):
+            parts.append(f"  - {ch}")
+        if v.get("reason"):
+            parts.append(f"  - Reason: {v['reason']}")
+        if v.get("retiredReason"):
+            parts.append(f"  - Retired: {v['retiredReason']}")
+    parts.append("")
+    retired = w / "retired"
+    if retired.exists():
+        parts += ["## Retired versions", "", "These versions were replaced by instructor decision and are kept here only as version history. They are not part of the current edition.", ""]
+        for title, f in [("Retired lesson (v2, edition 2026-draft-1)", w / "versions" / "v2-final.md"), ("Retired audit", retired / "v1-audit.md"), ("Retired generation prompt", retired / "v1-01-generation-prompt.md")]:
+            if f.exists():
+                body = strip_frontmatter(f.read_text())
+                body = re.sub(r"^(#{1,4}) ", lambda m: "#" * min(len(m.group(1)) + 2, 6) + " ", body, flags=re.M)
+                parts += [f"### {title}", "", body, ""]
     return "\n".join(parts)
 
 
@@ -65,11 +93,12 @@ write("syllabus", strip_frontmatter((C / "syllabus.md").read_text()))
 write("methodology", strip_frontmatter((C / "methodology.md").read_text()))
 write("continuity-log", continuity_md())
 write("sources", sources_md())
+write("product-spec", (ROOT / "docs" / "PRODUCT_SPEC.md").read_text())
 write("instructions-log", strip_frontmatter((C / "provenance" / "instructions-log.md").read_text()))
 for n in range(1, 13):
     d = C / "weeks" / f"week-{n:02d}"
     if (d / "lesson.md").exists():
         write(f"week-{n:02d}-lesson", strip_frontmatter((d / "lesson.md").read_text()))
-    if (d / "audit.md").exists():
+    if (d / "meta.json").exists():
         write(f"week-{n:02d}-development-record", dev_record(n))
 print("\n".join(sorted(p.name for p in OUT.glob("*.html"))))

@@ -1,8 +1,8 @@
 # Week 9 Development Record
 
-Full record of how the Week 9 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 09 Lesson Plan document.
+Full record of how the current Week 9 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 09 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -40,7 +40,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 9 research notes
@@ -51,13 +57,7 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 - Circular reporting: established term in journalism and intelligence analysis.
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 9 stress-test audit of draft v1
@@ -90,7 +90,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 9. **The bridge is generic.** **Fix:** extend Case 1: the report went out by email under the nonprofit director's name, and the foundation's program officer asks who wrote it and who is responsible for the wrong number. Close on identity and responsibility.
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 9: Agentic Failure Modes, Drift & Compounding Vulnerabilities
@@ -201,3 +201,12 @@ Researchers at UC Berkeley analyzed traces from multi-agent systems and grouped 
 
 **Bridge (3 min).** Next week: identity, responsibility and governance.
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 9 findings, including sources, a textual-criticism framing, a drift explanation, a second error in Case 1, a less obvious Case 2, and a bridge to responsibility and identity.
+- **v3**, 2026-11-22, Claude Opus 5.5 at instructor's direction: Opening reconnected to the redesigned Week 8.
+  - Opening now picks up Week 8's new bridge (a chain whose steps each passed their own evaluations) instead of the retired debate-team case.
+  - Added a Block 1 line connecting step-level evaluations to whole-trace auditing.
+  - Reason: Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2).

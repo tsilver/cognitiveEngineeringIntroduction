@@ -1,8 +1,8 @@
 # Week 6 Development Record
 
-Full record of how the Week 6 lesson was produced: the filled generation prompt, the research notes, the audit prompt, the audit findings and the first draft. The final lesson is in the Week 06 Lesson Plan document.
+Full record of how the current Week 6 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 06 Lesson Plan document.
 
-## 1. Generation prompt (Turn 1)
+## Prompt: 01-generation-prompt
 
 
 You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."
@@ -42,7 +42,13 @@ You are designing a 60-minute university lesson plan for the liberal arts course
 Generate the complete Session Title Options, 4-Row Overview Table, and Detailed Instructor Guide.
 
 
-## 2. Research notes
+## Prompt: 02-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Research notes
 
 
 ## Week 6 research notes
@@ -57,13 +63,7 @@ Stable research literature; no time-sensitive product claims.
 - Sommers (1980), College Composition and Communication: revision strategies of student and experienced writers.
 
 
-## 3. Audit prompt (Turn 2)
-
-
-Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
-
-
-## 4. Audit findings
+## Audit findings
 
 
 ## Week 6 stress-test audit of draft v1
@@ -95,7 +95,7 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 8. **The bridge states a cost without making it countable.** **Fix:** make it concrete: five rounds across 40 passages is at least 400 model calls (generator plus critic per round) to raise a fluency score. Ask whether the computation was proportional to the gain, which opens Module 3 and connects to Week 1's proportionality.
 
 
-## 5. First draft (v1)
+## First draft (v1)
 
 
 ## Week 6: Self-Improving Feedback Loops & Agentic Orchestration
@@ -200,3 +200,8 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 
 **Bridge (3 min).** Case 1's loop ran five times per passage. Next week: what that computation costs, in energy and carbon.
 
+
+## Version history
+
+- **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
+- **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 8 findings, including a corrected Goodhart/Strathern attribution, composition-studies depth, a harder Case 2, debrief structure and a quantified bridge.

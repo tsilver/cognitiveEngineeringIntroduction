@@ -1,19 +1,89 @@
 {
-  "week": 12, "module": 5, "slug": "week-12",
+  "week": 12,
+  "module": 5,
+  "slug": "week-12",
   "title": "Capstone Portfolio Defense & Future Horizons",
-  "status": "pilot-review", "currentVersion": "v2",
+  "status": "pilot-review",
+  "currentVersion": "v3",
   "format": "gallery-exception",
-  "checklist": { "name": "Cognitive Agency Commitments", "items": [
-    { "name": "Keep the framing", "question": "Do the question, interpretation and argument stay human?" },
-    { "name": "Engineer the middle", "question": "Is delegated work bounded, checkable, harnessed, and done with the smallest adequate tool where it may run?" },
-    { "name": "Audit what comes back", "question": "Evidence before verdict, provenance on every claim, and someone accountable for every action?" },
-    { "name": "Revisit the allocation", "question": "Will you re-examine what you delegate as capabilities and costs change, and what thinking it would replace?" } ] },
-  "domainsUsed": ["Students' own capstone toolkits", "METR time-horizon measurements", "AI 2027 and AI as Normal Technology"],
-  "keyTerms": ["gallery defense", "time horizon (50% task completion)", "task-suite saturation", "scenario vs. forecast vs. essay", "normal technology", "strong AGI", "cognitive agency"],
-  "reconciles": ["Returns to Week 1's oracle-or-partner question", "Uses the Week 11 rubric for scoring", "Final list synthesizes all checklists"],
+  "checklist": {
+    "name": "Cognitive Agency Commitments",
+    "items": [
+      {
+        "name": "Keep the framing",
+        "question": "Do the question, interpretation and argument stay human?"
+      },
+      {
+        "name": "Engineer the middle",
+        "question": "Is delegated work bounded, checkable, harnessed, and done with the smallest adequate tool where it may run?"
+      },
+      {
+        "name": "Audit what comes back",
+        "question": "Evidence before verdict, provenance on every claim, and someone accountable for every action?"
+      },
+      {
+        "name": "Revisit the allocation",
+        "question": "Will you re-examine what you delegate as capabilities and costs change, and what thinking it would replace?"
+      }
+    ]
+  },
+  "domainsUsed": [
+    "Students' own capstone toolkits",
+    "METR time-horizon measurements",
+    "AI 2027 and AI as Normal Technology"
+  ],
+  "keyTerms": [
+    "gallery defense",
+    "time horizon (50% task completion)",
+    "task-suite saturation",
+    "scenario vs. forecast vs. essay",
+    "normal technology",
+    "strong AGI",
+    "cognitive agency"
+  ],
+  "reconciles": [
+    "Returns to Week 1's oracle-or-partner question",
+    "Uses the Week 11 rubric for scoring",
+    "Final list synthesizes all checklists"
+  ],
   "closingBridge": "Twelve weeks ago we asked whether AI is an oracle or a partner. What is your answer now?",
-  "sources": ["metr-2025-time-horizons", "ai-2027", "narayanan-kapoor-2025-normal-tech", "asterisk-2025-common-ground"],
+  "sources": [
+    "metr-2025-time-horizons",
+    "ai-2027",
+    "narayanan-kapoor-2025-normal-tech",
+    "asterisk-2025-common-ground"
+  ],
   "versions": [
-    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template, adapted to the gallery format." },
-    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 7 findings, including grading basis, rotation timing, updated capability figures with caveats, fair characterization of both forecasts and their common ground, printable artifacts, a final 4-point list, and a concrete feedback close." } ]
+    {
+      "version": "v1",
+      "file": "versions/v1-draft.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/01-generation-prompt.md",
+      "summary": "First draft from the generation template, adapted to the gallery format."
+    },
+    {
+      "version": "v2",
+      "file": "lesson.md",
+      "snapshot": "versions/v2-final.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/02-audit-prompt.md",
+      "audit": "audit.md",
+      "summary": "Revised after the stress-test audit: 7 findings, including grading basis, rotation timing, updated capability figures with caveats, fair characterization of both forecasts and their common ground, printable artifacts, a final 4-point list, and a concrete feedback close."
+    },
+    {
+      "version": "v3",
+      "file": "lesson.md",
+      "snapshot": "versions/v3-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Final commitments updated for the redesigned Week 8.",
+      "changes": [
+        "'Revisit the allocation' commitment now says to re-run task evaluations as models change (Weeks 8, 12).",
+        "Scoring sheet 'Evidence' level 4 and the 'Engineer the middle' commitment now include a task evaluation (Week 8)."
+      ],
+      "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
+    }
+  ]
 }

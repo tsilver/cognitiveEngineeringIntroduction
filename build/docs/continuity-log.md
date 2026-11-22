@@ -4,11 +4,11 @@ Edition 2026-draft-1. Updated 2026-11-16. Generated from content/continuity-log.
 
 ## Week 1
 
-**Checklist:** Computation vs. Human Judgment: Accountability; Productive Friction; Conflict vs. Structure; Negative Constraints
+**Checklist:** Computation vs. Human Judgment: Accountability; Productive friction; Conflict vs. structure; Negative constraints
 
-**Case domains used:** Sophocles, Antigone; Causes of the 1848 revolutions; Definitions of liberty in primary sources
+**Case domains used:** Sophocles, Antigone (philosophy seminar); Causes of the 1848 revolutions (historiography); Competing definitions of liberty in primary sources (political theory)
 
-**Key terms:** cognitive engineering, algorithmic (cognitive) proportionality, interpretive narrowing, false coherence, negative constraints
+**Key terms:** cognitive engineering, passive reliance, intentional tool engineering, statistical token generation, algorithmic (cognitive) proportionality, interpretive narrowing, sycophancy, false coherence, negative constraints
 
 **Closing bridge:** Why did the chatbot invent a causal link between crop failures and print culture that the student never asked for?
 
@@ -82,19 +82,19 @@ Edition 2026-draft-1. Updated 2026-11-16. Generated from content/continuity-log.
 
 **Reconciles:** Week 1 cognitive proportionality extended to compute; Week 2 answer-time reasoning cost; Week 4 local-first tiering; Week 5 schedules and Week 6 loops as multipliers
 
-**Closing bridge:** Does it matter who built a model, and what do national strategies say AI is for?
+**Closing bridge:** How would you show that a smaller model is good enough for your task?
 
 ## Week 8
 
-**Checklist:** Strategy Claims: Primary documents first; Vantage points; Translation; Indicators
+**Checklist:** Model Selection Evaluation: Your task, your data; Leaderboards shortlist; they don't decide; Judge the judge; Decide on the whole table
 
-**Case domains used:** Campus op-ed on US and Chinese AI strategy (journalism, international relations); Word-frequency analysis of a translated Chinese policy document (translation, political science); Debate preparation on measures of technological leadership (rhetoric, economics)
+**Case domains used:** Summaries of 1850s county court estate records (legal history); Summaries of suffrage pamphlets judged by a model (women's history); Classifying pottery descriptions from excavation notebooks (archaeology)
 
-**Key terms:** America's AI Action Plan, AI+ (Artificial Intelligence Plus), frontier-first vs. diffusion-first emphasis, vantage point, description vs. evaluation, governing metaphor, new quality productive forces, indicator vs. proxy
+**Key terms:** task evaluation, test set, rubric, inter-rater agreement, validity, benchmark contamination, selective reporting, model-as-judge, position bias, verbosity bias, self-preference, decision table, model origin, data jurisdiction
 
-**Reconciles:** Week 2 pull of the probable: crisp contrasts are probable text; Week 3 forms shape what is recorded, applied to translation; Week 4 open-weights landscape; Week 6 proxy problem applied to adoption indicators
+**Reconciles:** Week 7 'smallest adequate tool' gets a method for 'adequate'; Week 4 deployment options and 'host, not license' become decision-table columns; Week 6 proxy problem applied to leaderboards; Week 3 harness keeps comparisons fair
 
-**Closing bridge:** How do errors travel between agents, and where should you look to find where one began?
+**Closing bridge:** Each step passed its own evaluation. How do errors still travel between agents, and where should you look to find where one began?
 
 ## Week 9
 
@@ -149,4 +149,4 @@ Edition 2026-draft-1. Updated 2026-11-16. Generated from content/continuity-log.
 - Week 3: Open with the Week 2 bridge (Case 1: unseen evidence). Teach system instructions, examples, constraints and required output formats.
 - Week 6: Single-agent generator-critic-refiner loops only; leave multi-agent trace auditing to Week 9.
 - Week 7: Reconcile Week 1 cognitive proportionality and Week 2 answer-time reasoning cost with compute and energy proportionality.
-- Week 8: Treat 'US frontier AGI vs. Chinese industrial AI' as a contested claim to test, with sources from several vantage points.
+- Week 8: Keep the geopolitics to about five minutes, framed as model origin, license and data jurisdiction as practical selection constraints, with sources from several vantage points and no editorializing.

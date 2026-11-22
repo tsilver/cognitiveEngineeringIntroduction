@@ -1,0 +1,18 @@
+{
+  "week": 8, "module": 3, "slug": "week-08",
+  "title": "Contested Paradigms: Frontier AGI and Industrial AI Strategies",
+  "status": "pilot-review", "currentVersion": "v2",
+  "checklist": { "name": "Strategy Claims Checklist", "items": [
+    { "name": "Primary documents first", "question": "Have you read what the strategy itself says before what others say about it?" },
+    { "name": "Vantage points", "question": "Whose analysis is this, from where, describing or evaluating? Is agreement from one vantage mistaken for corroboration?" },
+    { "name": "Translation", "question": "Are key terms checked in the original or a translation with documented choices?" },
+    { "name": "Indicators", "question": "What does each measure of leadership measure, miss, and when was it taken?" } ] },
+  "domainsUsed": ["Campus op-ed on US and Chinese AI strategy (journalism, international relations)", "Word-frequency analysis of a translated Chinese policy document (translation, political science)", "Debate preparation on measures of technological leadership (rhetoric, economics)"],
+  "keyTerms": ["America's AI Action Plan", "AI+ (Artificial Intelligence Plus)", "frontier-first vs. diffusion-first emphasis", "vantage point", "description vs. evaluation", "governing metaphor", "new quality productive forces", "indicator vs. proxy"],
+  "reconciles": ["Week 2 pull of the probable: crisp contrasts are probable text", "Week 3 forms shape what is recorded, applied to translation", "Week 4 open-weights landscape", "Week 6 proxy problem applied to adoption indicators"],
+  "closingBridge": "How do errors travel between agents, and where should you look to find where one began?",
+  "sources": ["us-2025-ai-action-plan", "wilson-2026-action-plan-audit", "china-2025-ai-plus", "cset-ai-plus-translations", "fourweekmba-2026-npf"],
+  "versions": [
+    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
+    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 10 findings, including a corrected contrast table with complicating evidence, modeled vantage points, metaphor analysis, the real translator's note, and a lab-based bridge." } ]
+}

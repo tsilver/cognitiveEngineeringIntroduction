@@ -41,3 +41,19 @@ Attachments: the three PDFs in `source-materials/`.
 - Registered each finished week in the continuity log before generating the next, so every prompt carries the previous week's actual bridge and the full list of used case domains.
 - Week 12 follows the gallery format agreed in the syllabus, with printable scoring sheets and a final four-point list.
 - Uploaded all lessons, development records and decks to the module folders; added updated continuity and sources logs and renamed the pilot versions "SUPERSEDED" rather than deleting them.
+
+## 2026-11-21, 12:21 ET: instructor proposal
+
+> Review this section Module 3: Macro Paradigms: Proportionality, Industrial AI & Geopolitics [Week 7 and Week 8 syllabus entries quoted]. The goal here should be around Proportionality and use of appropriately sized models for a problem space, local open source models vs. hyperscaler models vs. cloud open models. How do we use Evaluations to compare which is appropriate? This seems more directly useful than the geopolitical conversation. Review the impact of this proposed change and what would be impacted.
+
+AI review (summary): Weeks 4 and 7 already cover deployment options and the smallest adequate tool; the missing piece is how to show a model is adequate. Proposed redesigning Week 8 around task evaluations, listed the affected weeks (1, 4, 7, 9, 11, 12), syllabus changes, and Drive implications, and asked whether to keep a short geopolitics segment and whether the old Week 8 should remain visible.
+
+## 2026-11-22, 10:10 ET: instructor decisions
+
+> Keep 5 minutes of geopolitics. Week 8 should appear only in version history. Please help me turn on the Google Docs and Google Slides connectors. I would prefer to have the materials placed in a separate folder where the folder name is versioned and contains the date of creation to organize.
+
+## Decisions taken in response
+
+- New edition 2026-draft-2. Week 8 regenerated as v3 (draft) and v4 (after audit); v1-v2 marked retired in meta.json and shown only in the version history; the retired prompts, audit and research notes moved to week-08/retired/.
+- About five minutes of geopolitics kept in Week 8 Block 2, Part C, framed as model origin, license and data jurisdiction as practical selection constraints, with similarities and differences in context and no verdict on either government.
+- Each edition is published to Drive in its own folder named with the edition and creation date; the 2026-draft-1 folders were moved, not changed, into "Edition 2026-draft-1 (created 2026-11-16)".

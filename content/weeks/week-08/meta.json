@@ -1,18 +1,20 @@
 {
   "week": 8, "module": 3, "slug": "week-08",
-  "title": "Contested Paradigms: Frontier AGI and Industrial AI Strategies",
-  "status": "pilot-review", "currentVersion": "v2",
-  "checklist": { "name": "Strategy Claims Checklist", "items": [
-    { "name": "Primary documents first", "question": "Have you read what the strategy itself says before what others say about it?" },
-    { "name": "Vantage points", "question": "Whose analysis is this, from where, describing or evaluating? Is agreement from one vantage mistaken for corroboration?" },
-    { "name": "Translation", "question": "Are key terms checked in the original or a translation with documented choices?" },
-    { "name": "Indicators", "question": "What does each measure of leadership measure, miss, and when was it taken?" } ] },
-  "domainsUsed": ["Campus op-ed on US and Chinese AI strategy (journalism, international relations)", "Word-frequency analysis of a translated Chinese policy document (translation, political science)", "Debate preparation on measures of technological leadership (rhetoric, economics)"],
-  "keyTerms": ["America's AI Action Plan", "AI+ (Artificial Intelligence Plus)", "frontier-first vs. diffusion-first emphasis", "vantage point", "description vs. evaluation", "governing metaphor", "new quality productive forces", "indicator vs. proxy"],
-  "reconciles": ["Week 2 pull of the probable: crisp contrasts are probable text", "Week 3 forms shape what is recorded, applied to translation", "Week 4 open-weights landscape", "Week 6 proxy problem applied to adoption indicators"],
-  "closingBridge": "How do errors travel between agents, and where should you look to find where one began?",
-  "sources": ["us-2025-ai-action-plan", "wilson-2026-action-plan-audit", "china-2025-ai-plus", "cset-ai-plus-translations", "fourweekmba-2026-npf"],
+  "title": "Right-Sizing the Model: Evaluations for Proportional Choice",
+  "status": "pilot-review", "currentVersion": "v4",
+  "checklist": { "name": "Model Selection Evaluation Checklist", "items": [
+    { "name": "Your task, your data", "question": "Is there a test set of 20-50 examples from the full range of your own material, including the hardest cases?" },
+    { "name": "Leaderboards shortlist; they don't decide", "question": "Are public rankings used only to choose candidates?" },
+    { "name": "Judge the judge", "question": "If a model scores, are order randomized, length controlled, a different family used, and results checked against blind human scoring with checked agreement?" },
+    { "name": "Decide on the whole table", "question": "Is the quality threshold set first, then the smallest, cheapest and most private passing option chosen, with cost, energy, host, license and origin recorded?" } ] },
+  "domainsUsed": ["Summaries of 1850s county court estate records (legal history)", "Summaries of suffrage pamphlets judged by a model (women's history)", "Classifying pottery descriptions from excavation notebooks (archaeology)"],
+  "keyTerms": ["task evaluation", "test set", "rubric", "inter-rater agreement", "validity", "benchmark contamination", "selective reporting", "model-as-judge", "position bias", "verbosity bias", "self-preference", "decision table", "model origin", "data jurisdiction"],
+  "reconciles": ["Week 7 'smallest adequate tool' gets a method for 'adequate'", "Week 4 deployment options and 'host, not license' become decision-table columns", "Week 6 proxy problem applied to leaderboards", "Week 3 harness keeps comparisons fair"],
+  "closingBridge": "Each step passed its own evaluation. How do errors still travel between agents, and where should you look to find where one began?",
+  "sources": ["zheng-2023-llm-judge", "panickssery-2024-self-preference", "benchmarking-broken-2025", "baack-2026-benchmark-cultures", "us-2025-ai-action-plan", "china-2025-ai-plus", "ertas-2026-open-landscape"],
   "versions": [
-    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
-    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 10 findings, including a corrected contrast table with complicating evidence, modeled vantage points, metaphor analysis, the real translator's note, and a lab-based bridge." } ]
+    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "retired/v1-01-generation-prompt.md", "summary": "First draft of the geopolitics-centered Week 8 (Contested Paradigms).", "retired": true },
+    { "version": "v2", "file": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "retired/v1-02-audit-prompt.md", "audit": "retired/v1-audit.md", "summary": "Audited geopolitics-centered Week 8. Taught in edition 2026-draft-1.", "retired": true, "retiredReason": "Instructor decision, 2026-11-22: refocus Week 8 on proportionality, model selection and evaluations; keep about five minutes of geopolitics." },
+    { "version": "v3", "file": "versions/v3-draft.md", "date": "2026-11-22", "author": "Claude Opus 5.5 at instructor's direction", "prompt": "prompts/03-generation-prompt.md", "summary": "First draft of the redesigned Week 8: evaluations for proportional model choice." },
+    { "version": "v4", "file": "lesson.md", "snapshot": "versions/v4-final.md", "date": "2026-11-22", "author": "Claude Opus 5.5", "prompt": "prompts/04-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 11 findings, including sources, a fuller and balanced five-minute geopolitics segment, symmetric data-jurisdiction framing, judge-bias mitigations, humanities framing of evaluation, a small-sample statistics point, subtler cases and a bridge into Week 9." } ]
 }
