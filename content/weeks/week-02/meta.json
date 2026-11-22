@@ -2,25 +2,96 @@
   "week": 2,
   "module": 1,
   "slug": "week-02",
-  "title": "Under the Hood: Tokens, Context Economics & Inference Scaling",
-  "status": "pilot-review",
-  "currentVersion": "v2",
+  "title": "How a Model Writes: Tokens, Memory Limits and Thinking Time",
+  "status": "draft-3-review",
+  "currentVersion": "v3",
   "checklist": {
-    "name": "Context Economy Checklist",
+    "name": "Context Window Checklist",
     "items": [
-      { "name": "Relevance over volume", "question": "Does the context contain only what the question needs?" },
-      { "name": "Position", "question": "Is the question after the material, with no key passage buried mid-input?" },
-      { "name": "The probable vs. the particular", "question": "Which rare names, places, dates, quotations or period terms need checking by hand?" },
-      { "name": "Deliberation matched to the task", "question": "Is reasoning time matched to the task, and is a longer answer still treated as a draft?" }
+      {
+        "name": "Relevance over volume",
+        "question": "Only what the question needs; a set you chose beats a set you haven't read."
+      },
+      {
+        "name": "Placement",
+        "question": "Question after the material; nothing key buried in the middle."
+      },
+      {
+        "name": "Check the unusual",
+        "question": "Check rare names, places, dates, quotations and old-fashioned language by hand."
+      },
+      {
+        "name": "Thinking time to fit the task",
+        "question": "More time for multi-step problems; a longer answer is a better draft, not a checked one."
+      }
     ]
   },
-  "domainsUsed": ["Oral-history interviews on a factory closure (sociology)", "1810s Quaker merchant letter, southwestern Ohio, constructed (history, transcription)", "Hume, Enquiry Concerning Human Understanding, Section IV Part II (philosophy)"],
-  "keyTerms": ["token", "next-token prediction", "the pull of the probable", "attention", "context window", "position effects (lost in the middle)", "context rot", "training scale", "answer-time (test-time) reasoning", "context budget"],
-  "reconciles": ["Week 1 'Conflict vs. Structure': 'bounded' now means bounded in size and placement, not only topic"],
+  "domainsUsed": [
+    "Oral-history interviews on a factory closure (sociology)",
+    "1810s Quaker merchant letter, southwestern Ohio, constructed (history, transcription)",
+    "Hume, Enquiry Concerning Human Understanding, Section IV Part II (philosophy)"
+  ],
+  "keyTerms": [
+    "token",
+    "predicting the next token",
+    "the pull of the likely",
+    "hallucination",
+    "attention",
+    "context window",
+    "placement",
+    "thinking time"
+  ],
+  "reconciles": [
+    "Week 1 'Conflict vs. Structure': 'bounded' now means bounded in size and placement, not only topic"
+  ],
   "closingBridge": "How could you design instructions that make a model show what it used before it answers?",
-  "sources": ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "roberts-2026-t2-scaling", "hume-1748-enquiry"],
+  "sources": [
+    "liu-2024-lost-in-the-middle",
+    "hong-2025-context-rot",
+    "roberts-2026-t2-scaling",
+    "hume-1748-enquiry"
+  ],
   "versions": [
-    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
-    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 11 findings on pacing, prerequisite leaks, depth and obvious examples." }
+    {
+      "version": "v1",
+      "file": "versions/v1-draft.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/01-generation-prompt.md",
+      "summary": "First draft from the generation template."
+    },
+    {
+      "version": "v2",
+      "file": "lesson.md",
+      "snapshot": "versions/v2-final.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/02-audit-prompt.md",
+      "audit": "audit.md",
+      "summary": "Revised after the stress-test audit: 11 findings on pacing, prerequisite leaks, depth and obvious examples."
+    },
+    {
+      "version": "v3",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v3-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3 plain-language rewrite for the 15-week Honors edition.",
+      "changes": [
+        "All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 8.0).",
+        "Defines hallucination in Part 2A (audit finding: the word list assigns it to Week 2, but no lesson defined it).",
+        "Table columns renamed: 'What the model learned in training', 'Thinking time', 'The text you give it'.",
+        "Checklist renamed 'Context Window Checklist'; items 'Placement', 'Check the unusual', 'Thinking time to fit the task'.",
+        "Exit ticket steps renamed 'What goes in', 'Check by hand', 'Thinking time'.",
+        "Callback to Week 1 uses the renamed checklist item 'Disagreement or organizing?'."
+      ],
+      "draft": "versions/v3-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/03-d3-rewrite-prompt.md",
+        "prompts/04-d3-audit-prompt.md"
+      ]
+    }
   ]
 }

@@ -1,82 +1,308 @@
 {
   "week": 2,
-  "version": "v2",
+  "version": "v3",
   "sourceLesson": "lesson.md",
   "slides": [
-    { "type": "title", "kicker": "Week 2 · Module 1: Foundations", "title": "Under the Hood", "subtitle": "Tokens, Context Economics & Inference Scaling",
-      "notes": "Today explains last week's invented causal chain by mechanism." },
-    { "type": "bridge", "block": 1, "label": "Last week we asked", "text": "Why did the chatbot invent a causal link between crop failures and print culture that the student never asked for?",
-      "notes": "0:00–0:05. Take three or four hypotheses without correcting them. Write them at the side of the board; return to them at 0:23." },
-    { "type": "statement", "block": 1, "heading": "Today's stance", "text": "Explain the mechanism, not the mistake.", "caption": "A student who asked for a cohesive paragraph got what the mechanism tends to produce.",
-      "notes": "0:05–0:07. Keep it curious, not critical. Understanding the mechanism is what lets you design around it." },
-    { "type": "arc", "block": 1, "heading": "Where we are",
-      "notes": "0:07–0:10. Week 1: who should do the thinking. Week 2: what the model does when it 'reads'. Week 3: how to write instructions that account for it." },
-    { "type": "terms", "block": 2, "heading": "Tokens and prediction", "items": [
-        { "term": "Token", "def": "The unit a model reads and writes: often a common word, often a piece of a rarer one. Rare names and archaic spellings split into more pieces." },
-        { "term": "Next-token prediction", "def": "At each step the model scores every possible next token given everything before it, and picks from the likely ones." },
-        { "term": "Board demo", "def": "Hollingsworth / Hollingshead. After \"Holling\", one ending is far more familiar than the other. (Exact splits depend on the tokenizer.)" } ],
-      "notes": "0:10–0:14 (Part A). Optional: show a free online tokenizer visualizer for under a minute." },
-    { "type": "statement", "block": 2, "heading": "The pull of the probable", "text": "Models drift toward what usually comes next.", "caption": "Familiar names, conventional phrasing, and causes linked the way most historical prose links them.",
-      "notes": "Land the key idea of Part A before moving on." },
-    { "type": "terms", "block": 2, "heading": "Attention, the window and position", "items": [
-        { "term": "Attention", "def": "How the model weighs earlier tokens when choosing the next one. The weights are not equal." },
-        { "term": "Context window", "def": "Everything the model can take into account at once. In the window does not mean used." },
-        { "term": "Position effects", "def": "Information at the start and end of a long input is used better than the middle (Liu et al. 2024). Reliability falls unevenly with length (Hong et al. 2025)." },
-        { "term": "Analogy", "def": "Human recall also favors first and last items (primacy and recency). The mechanisms differ." } ],
-      "notes": "0:14–0:19 (Part B). The psychology analogy is worth a sentence of discussion precisely because the mechanisms differ." },
-    { "type": "table", "block": 2, "heading": "Three resources, three limits", "columns": ["", "Training scale", "Answer-time reasoning", "Context you supply"], "rows": [
-        ["What it is", "Patterns learned before release", "Intermediate steps written while answering", "Documents and instructions in the window"],
-        ["Improves", "Breadth, fluency, competence", "Multi-step logic, checking, planning", "Grounding in your sources"],
-        ["Cannot fix", "Gaps in training text; recent events", "Missing facts, false premises", "Weakly attended or omitted material"],
-        ["Controlled by", "The developer", "Partly you, via settings", "You"] ],
-      "notes": "0:19–0:23 (Part C). Analogy aloud: education, deliberation time, books open on the desk. Researchers increasingly treat the first two as one budget with trade-offs." },
-    { "type": "statement", "block": 2, "heading": "Refining a Week 1 criterion", "text": "\"Bounded\" means bounded in size and placement, not only in topic.", "caption": "Conflict vs. Structure, revisited.",
-      "notes": "0:23–0:25. Return to the Block 1 hypotheses: let students re-explain Week 1 Case 2 with today's terms." },
-    { "type": "lab-setup", "block": 3, "heading": "Lab: what was the model doing?", "quote": "Every one of these students made a reasonable choice.", "steps": ["Work in pairs", "Read the three cases", "Use today's terms", "13 minutes"],
-      "notes": "0:25–0:27. Hand out the cases (constructed for teaching)." },
-    { "type": "case", "block": 3, "label": "Case 1", "title": "The Whole Archive", "context": "Sociology. 40 oral-history transcripts (about 120 pages) on a factory closure, pasted into one message in recording order.", "turns": [
-        { "who": "Student", "text": "Which interviewees talk about the union, and what do they say?" },
-        { "who": "Chatbot", "text": "Nine interviewees discuss the union. (Nine names, one-sentence summaries.) Overall, interviewees describe the union as having been weakened well before the closure." },
-        { "who": "A week later", "text": "Coding by hand, she finds four more who discuss the union at length, all in transcripts 14–27. Two describe it as strong until the final year." } ],
-      "notes": "Key: position effects and false coverage. The omission changed the finding, not just the count (links to Week 1 false coherence). Push 'it didn't read them' toward 'it weighed them weakly'." },
-    { "type": "case", "block": 3, "label": "Case 2", "title": "The Modernized Letter", "context": "History. A letter from an 1810s Quaker merchant in southwestern Ohio (constructed).", "turns": [
-        { "who": "Student", "text": "Modernize the spelling in this passage only. Do not change any names or meaning." },
-        { "who": "Original", "text": "\"Friend Eli Hollingshead hath return'd from the Meeting at Center, and sayeth the Brethren are minded to send an hundred weight of salt to the families at Todd's Fork ere the frost.\"" },
-        { "who": "Chatbot", "text": "\"Friend Eli Hollingsworth has returned from the meeting at the Center, and says the brethren intend to send a hundredweight of salt to the families at Todd's Fork before the frost.\"" } ],
-      "notes": "Key: three non-spelling changes. Hollingshead to Hollingsworth; 'Center' (a place) to 'the Center'; 'are minded to' (inclined) to 'intend to' (stronger). 'Hundredweight' is a correct modernization: ask pairs why it differs." },
-    { "type": "case", "block": 3, "label": "Case 3", "title": "The Deliberate Reader", "context": "Philosophy. Hume, Enquiry Concerning Human Understanding, Section IV, Part II (about 2,000 words) pasted alone, request placed after the text.", "turns": [
-        { "who": "Student", "text": "Reconstruct this argument as numbered premises and a conclusion, and tell me which sentence each premise comes from. Then say which premise you think is weakest." },
-        { "who": "Then", "text": "She asks twice: normally, and with a setting that lets the model reason at length. The longer answer spots two senses of \"experience\", which she confirms. It also cites the wrong sentence for one premise, which she finds by checking." } ],
-      "notes": "Key: three decisions (limited text, request after material, reasoning time matched to task). Better is not the same as checked." },
-    { "type": "prompts", "block": 3, "heading": "Pair questions", "items": [
+    {
+      "type": "title",
+      "kicker": "Week 2 · Module 1: How AI Models Work",
+      "title": "How a Model Writes",
+      "subtitle": "Tokens, Memory Limits and Thinking Time",
+      "notes": "Today explains last week's invented chain of cause and effect by how the model works."
+    },
+    {
+      "type": "bridge",
+      "block": 1,
+      "label": "Last week we asked",
+      "text": "Why did the chatbot invent a causal link between crop failures and print culture that the student never asked for?",
+      "notes": "0:00–0:05. Take three or four hypotheses without correcting them. Write them at the side of the board; return to them at 0:23."
+    },
+    {
+      "type": "statement",
+      "block": 1,
+      "heading": "Today's stance",
+      "text": "Explain how it works, not the mistake.",
+      "caption": "A student who asked for a cohesive paragraph got what the system tends to produce.",
+      "notes": "0:05–0:07. Curious, not critical. Understanding how it works is what lets you design around it."
+    },
+    {
+      "type": "arc",
+      "block": 1,
+      "heading": "Where we are",
+      "notes": "0:07–0:10. Week 1: who should do the thinking. Week 2: what the model does when it 'reads'. Week 3: how to write instructions that account for it."
+    },
+    {
+      "type": "terms",
+      "block": 2,
+      "heading": "Tokens and prediction",
+      "items": [
+        {
+          "term": "Token",
+          "def": "A chunk of text, often part of a word. A model reads and writes one token at a time. Rare names and old spellings split into more pieces."
+        },
+        {
+          "term": "Predicting the next token",
+          "def": "At each step the model works out how likely every next token is, given everything before it, and picks from the likely ones."
+        },
+        {
+          "term": "Board demo",
+          "def": "Hollingsworth / Hollingshead. After \"Holling\", one ending is far more familiar than the other. (Exact splits depend on the model.)"
+        }
+      ],
+      "notes": "0:10–0:14 (Part A). Optional: show a free online tokenizer visualizer for under a minute."
+    },
+    {
+      "type": "statement",
+      "block": 2,
+      "heading": "The pull of the likely",
+      "text": "Models drift toward what usually comes next.",
+      "caption": "Familiar names, familiar phrasing, and causes linked the way most history writing links them. When the likely words describe something that isn't there, that's a hallucination: a confident, fluent claim with nothing behind it.",
+      "notes": "Land the key idea of Part A, and define hallucination, before moving on."
+    },
+    {
+      "type": "terms",
+      "block": 2,
+      "heading": "Attention, the window and placement",
+      "items": [
+        {
+          "term": "Attention",
+          "def": "How a model weighs each earlier word when choosing the next one. The weights aren't equal."
+        },
+        {
+          "term": "Context window",
+          "def": "How much text a model can take in at once: its working memory for one conversation. In the window doesn't mean used."
+        },
+        {
+          "term": "Placement matters",
+          "def": "Information at the start and end of a long input is used better than the middle (Liu et al. 2024). Reliability falls unevenly with length (Hong et al. 2025)."
+        },
+        {
+          "term": "Analogy",
+          "def": "People also remember the first and last items in a list best (primacy and recency). The mechanisms differ."
+        }
+      ],
+      "notes": "0:14–0:19 (Part B). The psychology analogy is worth a sentence of discussion precisely because the mechanisms differ. Research term: position effects."
+    },
+    {
+      "type": "table",
+      "block": 2,
+      "heading": "Three resources, three limits",
+      "columns": [
+        "",
+        "Learned in training",
+        "Thinking time",
+        "Text you give it"
+      ],
+      "rows": [
+        [
+          "What it is",
+          "Patterns learned before release",
+          "Extra steps written while answering",
+          "Documents and instructions in the window"
+        ],
+        [
+          "Helps with",
+          "Range, fluency, general skill",
+          "Multi-step logic, checking, planning",
+          "Staying close to your sources"
+        ],
+        [
+          "Can't fix",
+          "Gaps in training text; recent events",
+          "Missing facts, false starting points",
+          "Material weighed weakly or left out"
+        ],
+        [
+          "Controlled by",
+          "The company",
+          "Partly you, via settings",
+          "You"
+        ]
+      ],
+      "notes": "0:19–0:23 (Part C). Analogy aloud: education, time spent deliberating, books open on the desk. Researchers treat the first two as one budget with trade-offs (test-time scaling, Roberts et al. 2026)."
+    },
+    {
+      "type": "statement",
+      "block": 2,
+      "heading": "Sharpening a Week 1 item",
+      "text": "\"Fixed\" means limited in size and placement, not only in topic.",
+      "caption": "Disagreement or organizing?, revisited.",
+      "notes": "0:23–0:25. Return to the Part 1 guesses: let students re-explain Week 1 Case 2 with today's terms."
+    },
+    {
+      "type": "lab-setup",
+      "block": 3,
+      "heading": "Lab: what was the model doing?",
+      "quote": "Every one of these students made a reasonable choice.",
+      "steps": [
+        "Work in pairs",
+        "Read the three cases",
+        "Use today's terms",
+        "13 minutes"
+      ],
+      "notes": "0:25–0:27. Hand out the cases (constructed for teaching)."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 1",
+      "title": "The Whole Archive",
+      "context": "Sociology. 40 oral-history transcripts (about 120 pages) on a factory closure, pasted into one message in recording order.",
+      "turns": [
+        {
+          "who": "Student",
+          "text": "Which interviewees talk about the union, and what do they say?"
+        },
+        {
+          "who": "Chatbot",
+          "text": "Nine interviewees discuss the union. (Nine names, one-sentence summaries.) Overall, interviewees describe the union as having been weakened well before the closure."
+        },
+        {
+          "who": "A week later",
+          "text": "Coding by hand, she finds four more who discuss the union at length, all in transcripts 14–27. Two describe it as strong until the final year."
+        }
+      ],
+      "notes": "Key: where things sit, and a false sense of coverage. The omission changed the finding, not just the count (links to Week 1 Case 2). Push 'it didn't read them' toward 'it weighed them weakly'."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 2",
+      "title": "The Modernized Letter",
+      "context": "History. A letter from an 1810s Quaker merchant in southwestern Ohio (constructed).",
+      "turns": [
+        {
+          "who": "Student",
+          "text": "Modernize the spelling in this passage only. Do not change any names or meaning."
+        },
+        {
+          "who": "Original",
+          "text": "\"Friend Eli Hollingshead hath return'd from the Meeting at Center, and sayeth the Brethren are minded to send an hundred weight of salt to the families at Todd's Fork ere the frost.\""
+        },
+        {
+          "who": "Chatbot",
+          "text": "\"Friend Eli Hollingsworth has returned from the meeting at the Center, and says the brethren intend to send a hundredweight of salt to the families at Todd's Fork before the frost.\""
+        }
+      ],
+      "notes": "Key: three non-spelling changes. Hollingshead to Hollingsworth; 'Center' (a place) to 'the Center'; 'are minded to' (inclined) to 'intend to' (stronger). 'Hundredweight' is a correct modernization: ask pairs why it differs."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 3",
+      "title": "The Deliberate Reader",
+      "context": "Philosophy. Hume, Enquiry Concerning Human Understanding, Section IV, Part II (about 2,000 words) pasted alone, request placed after the text.",
+      "turns": [
+        {
+          "who": "Student",
+          "text": "Reconstruct this argument as numbered premises and a conclusion, and tell me which sentence each premise comes from. Then say which premise you think is weakest."
+        },
+        {
+          "who": "Then",
+          "text": "She asks twice: normally, and with a setting that lets the model think at length. The longer answer spots two senses of \"experience\", which she confirms. It also cites the wrong sentence for one premise, which she finds by checking."
+        }
+      ],
+      "notes": "Key: three decisions (limited text, request after material, thinking time matched to the task). Better is not the same as checked."
+    },
+    {
+      "type": "prompts",
+      "block": 3,
+      "heading": "Pair questions",
+      "items": [
         "Case 1: The model received all 40 transcripts. Why did it miss four, and what does their location suggest? How did the omission change the conclusion?",
         "Case 2: Find every change and sort it into \"spelling\" and \"something else.\" Why are the \"something else\" changes harder to catch than a typo?",
-        "Case 3: Name the student's three decisions about context and reasoning time. Which would you skip, and what would it cost you?" ],
-      "notes": "0:27–0:40. Circulate; leave this slide up while pairs work." },
-    { "type": "checklist", "block": 3, "blank": true, "heading": "Context Economy Checklist", "items": [
-        { "name": "Relevance over volume", "question": "Only what the question needs; a chosen set beats an unread one." },
-        { "name": "Position", "question": "Question after the material; nothing key buried mid-input." },
-        { "name": "The probable vs. the particular", "question": "Check rare names, places, dates, quotations and period language by hand." },
-        { "name": "Deliberation matched to the task", "question": "More time for multi-step reasoning; a longer answer is a better draft, not a checked one." } ],
-      "notes": "0:40–0:45 debrief (about 90 seconds per case). 0:45–0:50 build the checklist from student language, then reveal." },
-    { "type": "checklist", "block": 3, "heading": "Context Economy Checklist", "items": [
-        { "name": "Relevance over volume", "question": "Only what the question needs; a chosen set beats an unread one." },
-        { "name": "Position", "question": "Question after the material; nothing key buried mid-input." },
-        { "name": "The probable vs. the particular", "question": "Check rare names, places, dates, quotations and period language by hand." },
-        { "name": "Deliberation matched to the task", "question": "More time for multi-step reasoning; a longer answer is a better draft, not a checked one." } ],
-      "notes": "Reveal after the class version. Keep the class's wording where it is better." },
-    { "type": "exit", "block": 4, "heading": "Exit ticket", "intro": "Context Budget. Choose one reading set or source collection you will work with this week.", "items": [
-        { "label": "Context budget", "prompt": "If you use AI on it, what exactly will you include and leave out?" },
-        { "label": "Probability hazard", "prompt": "Which names, terms, dates or quotations will you check by hand?" },
-        { "label": "Deliberation choice", "prompt": "Quick answer, longer reasoning, or no AI? Why?" } ],
-      "notes": "0:50–0:57." },
-    { "type": "bridge", "block": 4, "label": "Next week", "text": "How could you design instructions that make a model show what it used before it answers?", "next": "Week 3: Interface Design: From Prompt Engineering to System Harnesses",
-      "notes": "0:57–1:00. Return to Case 1: she could not see which transcripts were checked until she coded them by hand a week later." },
-    { "type": "sources", "heading": "Sources", "items": [
+        "Case 3: Name the student's three decisions about what to give the model and how long to let it think. Which would you skip, and what would it cost you?"
+      ],
+      "notes": "0:27–0:40. Circulate; leave this slide up while pairs work."
+    },
+    {
+      "type": "checklist",
+      "block": 3,
+      "blank": true,
+      "heading": "Context Window Checklist",
+      "items": [
+        {
+          "name": "Relevance over volume",
+          "question": "Only what the question needs; a set you chose beats a set you haven't read."
+        },
+        {
+          "name": "Placement",
+          "question": "Question after the material; nothing key buried in the middle."
+        },
+        {
+          "name": "Check the unusual",
+          "question": "Check rare names, places, dates, quotations and old-fashioned language by hand."
+        },
+        {
+          "name": "Thinking time to fit the task",
+          "question": "More time for multi-step problems; a longer answer is a better draft, not a checked one."
+        }
+      ],
+      "notes": "0:40–0:45 debrief (about 90 seconds per case). 0:45–0:50 build the checklist from students' own words, then reveal."
+    },
+    {
+      "type": "checklist",
+      "block": 3,
+      "heading": "Context Window Checklist",
+      "items": [
+        {
+          "name": "Relevance over volume",
+          "question": "Only what the question needs; a set you chose beats a set you haven't read."
+        },
+        {
+          "name": "Placement",
+          "question": "Question after the material; nothing key buried in the middle."
+        },
+        {
+          "name": "Check the unusual",
+          "question": "Check rare names, places, dates, quotations and old-fashioned language by hand."
+        },
+        {
+          "name": "Thinking time to fit the task",
+          "question": "More time for multi-step problems; a longer answer is a better draft, not a checked one."
+        }
+      ],
+      "notes": "Reveal after the class version. Keep the class's wording where it is better."
+    },
+    {
+      "type": "exit",
+      "block": 4,
+      "heading": "Exit ticket",
+      "intro": "What goes in? Choose one reading set or source collection you will work with this week.",
+      "items": [
+        {
+          "label": "What goes in",
+          "prompt": "If you use AI on it, what exactly will you include and leave out?"
+        },
+        {
+          "label": "Check by hand",
+          "prompt": "Which names, terms, dates or quotations will you check yourself?"
+        },
+        {
+          "label": "Thinking time",
+          "prompt": "Quick answer, longer thinking, or no AI? Why?"
+        }
+      ],
+      "notes": "0:50–0:57."
+    },
+    {
+      "type": "bridge",
+      "block": 4,
+      "label": "Next week",
+      "text": "How could you design instructions that make a model show what it used before it answers?",
+      "next": "Week 3: Writing Instructions You Can Check",
+      "notes": "0:57–1:00. Return to Case 1: she could not see which transcripts were checked until she coded them by hand a week later."
+    },
+    {
+      "type": "sources",
+      "heading": "Sources",
+      "items": [
         "Liu, N. F., et al. \"Lost in the Middle: How Language Models Use Long Contexts.\" TACL 12 (2024): 157–173.",
         "Hong, K., Troynikov, A., and Huber, J. \"Context Rot: How Increasing Input Tokens Impacts LLM Performance.\" Chroma, 2025.",
         "Roberts, N., et al. \"Test-Time Scaling Makes Overtraining Compute-Optimal.\" arXiv:2604.01411, COLM 2026.",
-        "Hume, D. An Enquiry Concerning Human Understanding (1748), Section IV." ],
-      "notes": "Reference slide; not presented." }
+        "Hume, D. An Enquiry Concerning Human Understanding (1748), Section IV."
+      ],
+      "notes": "Reference slide; not presented."
+    }
   ]
 }

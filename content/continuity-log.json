@@ -25,26 +25,26 @@
     },
     {
       "week": 2,
-      "checklist": "Context Economy: Relevance over Volume; Position; The Probable vs. the Particular; Deliberation Matched to the Task",
+      "checklist": "Context Window: Relevance over volume; Placement; Check the unusual; Thinking time to fit the task",
       "domainsUsed": [
-        "Factory-closure oral-history interviews",
-        "1810s Quaker merchant letter (constructed)",
-        "Hume, Enquiry, Section IV Part II"
+        "Oral-history interviews on a factory closure (sociology)",
+        "1810s Quaker merchant letter, southwestern Ohio, constructed (history, transcription)",
+        "Hume, Enquiry Concerning Human Understanding, Section IV Part II (philosophy)"
       ],
       "keyTerms": [
         "token",
-        "the pull of the probable",
+        "predicting the next token",
+        "the pull of the likely",
+        "hallucination",
         "attention",
         "context window",
-        "position effects",
-        "context rot",
-        "training scale vs. answer-time reasoning",
-        "context budget"
+        "placement",
+        "thinking time"
       ],
+      "closingBridge": "How could you design instructions that make a model show what it used before it answers?",
       "reconciles": [
-        "Week 1 Conflict vs. Structure refined: bounded in size and placement"
-      ],
-      "closingBridge": "How could you design instructions that make a model show what it used before it answers?"
+        "Week 1 'Conflict vs. Structure': 'bounded' now means bounded in size and placement, not only topic"
+      ]
     },
     {
       "week": 3,

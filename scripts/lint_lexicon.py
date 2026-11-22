@@ -9,7 +9,8 @@ Usage:
 
 Reads content/lexicon/lexicon.json. Scans content/syllabus.md, each week's lesson.md
 and slides.json. Instructor-only "Instructor note" / "Instructor key" paragraphs are
-skipped, since the style rules allow technical terms there.
+skipped, since the style rules allow technical terms there. So are the Sources section and
+sources slides, because cited titles are quoted as published.
 """
 import json, re, sys, glob, os
 
@@ -28,6 +29,7 @@ def strip_md(t):
 def student_text(md):
     """Drop instructor-only blocks (Instructor key/note sections up to next heading)."""
     out, skip = [], False
+    md = re.split(r"\n## Sources\b", md)[0]  # cited titles are quoted as published
     for line in md.splitlines():
         if re.match(r"\s*\*\*Instructor (key|note)", line, re.I):
             skip = True
@@ -35,7 +37,7 @@ def student_text(md):
         if skip and (line.startswith("#") or line.startswith("**Pair") or line.strip() == "---"):
             skip = False
         if not skip:
-            out.append(line)
+            out.append(re.sub(r"\*{1,2}Instructor note:\*{1,2}.*$", "", line))
     return "\n".join(out)
 
 
@@ -50,7 +52,7 @@ def slide_text(path):
             for x in o: walk(x, key)
         elif isinstance(o, dict):
             for k, v in o.items(): walk(v, k)
-    walk(spec)
+    walk([x for x in spec.get("slides", []) if x.get("type") != "sources"])
     return "\n".join(parts)
 
 
