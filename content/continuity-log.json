@@ -244,26 +244,20 @@
     },
     {
       "week": 11,
-      "checklist": "Agent Accountability: Identity is not permission; A human behind it is not a human deciding; Consent travels with data; Count total effects",
+      "checklist": "Agent Responsibility: Identity is not permission; Behind it is not deciding; Consent goes with the data; Count total effects",
       "domainsUsed": [
         "Class trip tickets with proof-of-human limits (theater studies)",
         "Downloading a county historical society's newsletters for model training (digital humanities)",
         "AI drafting in a city housing office (sociology of work, public administration)"
       ],
       "keyTerms": [
-        "agent identity",
-        "Web Bot Auth",
+        "governance",
         "proof of human",
-        "World ID / AgentKit",
-        "accountable delegation",
-        "authorization",
-        "liability positions",
+        "agency law and apparent authority",
         "consent for a specific use",
-        "early-career employment effects",
-        "automation vs. augmentation",
+        "effects on work",
         "Jevons paradox",
-        "rebound effect",
-        "confound"
+        "rebound effect"
       ],
       "closingBridge": "If you had to design the workflow, where would the human checkpoints go?",
       "reconciles": [

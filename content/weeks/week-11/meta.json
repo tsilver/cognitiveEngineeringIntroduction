@@ -2,27 +2,27 @@
   "week": 11,
   "module": 4,
   "slug": "week-11",
-  "title": "Governance, Agent Identity & Societal Implications",
-  "status": "pilot-review",
-  "currentVersion": "v2",
+  "title": "Rules, Identity and Effects on Society",
+  "status": "draft-3-review",
+  "currentVersion": "v3",
   "checklist": {
-    "name": "Agent Accountability Checklist",
+    "name": "Agent Responsibility Checklist",
     "items": [
       {
         "name": "Identity is not permission",
-        "question": "Beyond knowing which agent this is, should it be doing this, at this scale?"
+        "question": "Should it be doing this, at this scale?"
       },
       {
-        "name": "A human behind it is not a human deciding",
-        "question": "Does each delegated action trace back to a person's actual decision?"
+        "name": "Behind it is not deciding",
+        "question": "Does each action trace to a person's decision?"
       },
       {
-        "name": "Consent travels with data",
-        "question": "Does permission for one use extend to this one, and were the people affected asked?"
+        "name": "Consent goes with the data",
+        "question": "Does permission for one use cover this one?"
       },
       {
         "name": "Count total effects",
-        "question": "Does efficiency per task raise total demand, and who bears the costs of the change?"
+        "question": "Total demand, and who bears the costs."
       }
     ]
   },
@@ -32,19 +32,13 @@
     "AI drafting in a city housing office (sociology of work, public administration)"
   ],
   "keyTerms": [
-    "agent identity",
-    "Web Bot Auth",
+    "governance",
     "proof of human",
-    "World ID / AgentKit",
-    "accountable delegation",
-    "authorization",
-    "liability positions",
+    "agency law and apparent authority",
     "consent for a specific use",
-    "early-career employment effects",
-    "automation vs. augmentation",
+    "effects on work",
     "Jevons paradox",
-    "rebound effect",
-    "confound"
+    "rebound effect"
   ],
   "reconciles": [
     "Week 4 consent attaches to a specific use",
@@ -77,6 +71,28 @@
       "prompt": "prompts/02-audit-prompt.md",
       "audit": "audit.md",
       "summary": "Revised after the stress-test audit: 8 findings, including sourced figures with the working paper's revision, critics of proof of human, neutral liability positions, a harder Case 2 and a bridge into workflow design."
+    },
+    {
+      "version": "v3",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v3-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3: renumbered from Draft 2 Week 10 and rewritten in plain language for the 15-week Honors edition.",
+      "changes": [
+        "Renumbered to Week 11; closes Module 4; bridges to Week 12.",
+        "All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 8.9).",
+        "Defines governance; uses the word-list definitions of proof of human and the Jevons paradox; returns to apparent authority (Week 5).",
+        "Lab cases reordered: the well-designed memo (Housing Office) is now Case 1; the bridge builds on it.",
+        "Checklist renamed 'Agent Responsibility Checklist'."
+      ],
+      "draft": "versions/v3-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/03-d3-rewrite-prompt.md",
+        "prompts/04-d3-audit-prompt.md"
+      ]
     }
   ],
   "draft2Week": 10

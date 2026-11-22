@@ -73,12 +73,12 @@
       "id": 5,
       "term": "agency (losses of agency)",
       "patterns": [
-        "\\bagency\\b"
+        "\\bagency\\b(?! law)"
       ],
       "status": "replace",
       "plain": "control over your own thinking",
       "definition": "",
-      "note": "\"Quiet losses of agency\" becomes \"moments when the tool decides for you without your noticing\".",
+      "note": "\"Quiet losses of agency\" becomes \"moments when the tool decides for you without your noticing\". \"Agency law\" (the legal doctrine, Weeks 5 and 11) is a different term and stays.",
       "taughtWeek": 1,
       "firstSeenDraft2": 1
     },
