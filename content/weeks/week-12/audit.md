@@ -1,5 +1,5 @@
 ---
-week: 12
+week: 11
 turn: 2
 prompt: prompts/02-audit-prompt.md
 reviewed: versions/v1-draft.md
@@ -7,29 +7,30 @@ produced: lesson.md (v2)
 date: 2026-11-16
 ---
 
-# Week 12 stress-test audit of draft v1
+# Week 11 stress-test audit of draft v1
+
+## Accuracy and consistency
+
+1. **"Writing: Human" contradicts the course AI policy.** The policy permits documented AI use on any assignment. Writing should be human-led, with bounded compute for mechanical tasks (formatting, citation checking), not AI-free by rule. **Fix:** revise the row.
+2. **The allocation map omits Week 8.** Every checklist from the term should appear somewhere, since this is the synthesis week. Week 8's checklist applies to gathering and weighing sources. **Fix:** map all ten checklists.
 
 ## Pacing realism
 
-1. **The instructor cannot observe twelve defenses in 39 minutes, and v1 never says how the defense is graded.** With four simultaneous stations, the instructor sees roughly three minutes of each. **Fix:** state the grading basis: the toolkit submitted in Week 11 carries most of the weight, informed by the peer rubric sheets and partial observation; offer an alternative (recorded or office-hour defenses) as a placeholder decision.
-2. **Thirteen-minute rotations leave no time to move.** **Fix:** 5 minutes of defense, 5 of questions, 2 of scoring and 1 to rotate; post a visible timer.
+3. **Blocks lack objectives; the synthesis lacks the debrief split; the rubric is four bare labels.** An audit rubric needs descriptors to be usable next week. **Fix:** add objectives, the split, and a one-line "strong evidence" descriptor per criterion.
 
-## Accuracy and currency
+## Prerequisite leaks
 
-3. **The capability trend is a year out of date and lacks caveats.** METR's March 2025 paper reported a doubling time of about seven months since 2019, possibly faster in 2024. Updates in 2026 (Time Horizon 1.1, with a larger task suite) put the doubling time at roughly four months since 2023, with a leading model at about 14.5 hours on its tasks in early 2026. METR and others caution that the tasks are software, machine-learning and cybersecurity work; that 50% reliability is not dependable performance; and that estimates above about 16 hours are unreliable because the task suite saturates. **Fix:** present the trend with these caveats and sources, marking secondary summaries.
-
-## Balance
-
-4. **The two forecasts are caricatured.** "AI 2027" is presented by its authors as a scenario, not a prediction. "AI as Normal Technology" does not understate impact; it compares AI to electricity and the internet. In November 2025 the two sets of authors published a joint article on their common ground, agreeing that AI behaves as a normal technology at least until strong AGI and that near-term policy priorities overlap. **Fix:** describe each fairly and add the joint article.
-
-## Methodology compliance
-
-5. **Ready-to-print artifacts and a 4-point synthesis are missing.** **Fix:** add a printable scoring sheet with the Week 11 descriptors and a station card with the required questions; turn Part C into a class-built 4-point "Cognitive Agency Commitments" list, which serves as the course's final checklist.
+4. None. All prior weeks are available by design; Week 12 appears only in the bridge.
 
 ## Liberal arts depth
 
-6. **Forecasting is treated as data, not as a genre.** Scenario writing and forecasting have their own histories and rhetorical conventions; a scenario persuades through narrative detail, a forecast through probabilities and base rates. **Fix:** add one discussion question on genre, and return to Week 1's opening question (oracle or partner?) to close the arc.
+5. **Disclosure is treated as compliance.** The methods section is a scholarly genre with a history: it exists so that others can evaluate and reproduce work. **Fix:** frame disclosure that way, and note that this course discloses its own construction (prompts, drafts and audits are published with the materials), so students can apply their rubric to the course itself.
+6. **Case 2 needs the learning-goal distinction.** In a paleography course, transcribing by hand would be the point (productive friction, Week 1). In her public-health history project, the question is about the letters' content. Proportionality depends on the learning goal, not on the tool. **Fix:** add to the key, and make the alternative concrete: transcribe a sample by hand to learn the hands, then use a local handwriting-recognition model with human verification.
 
-## Closing
+## Overly obvious examples
 
-7. **"Invite feedback" is vague.** The course is published as a draft edition that changes in response to feedback. **Fix:** make the closing concrete: the end-of-course survey asks which week should change most and how, students can audit the course's own development record, and the next edition will credit the feedback that changed it.
+7. **Case 1's flaw is announced.** "A reasoning model proposes the thesis argument" is a red flag on first reading. **Fix:** make it the Week 1 pattern at thesis scale: the model offers three candidate arguments after the overnight search, and she chooses the most promising. Everything else is excellent.
+
+## Bridge
+
+8. **The bridge gives no preparation.** **Fix:** give the defense question students must be ready for ("Why is this proportional?") and assign the two short readings for the horizons discussion: the opening section of "AI as Normal Technology" and the summary of "AI 2027," plus their joint "common ground" article.

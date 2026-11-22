@@ -1,6 +1,6 @@
 ---
-title: Week 11 audit prompt (Turn 2), used verbatim
-week: 11
+title: Week 10 audit prompt (Turn 2), used verbatim
+week: 10
 turn: 2
 model: Claude Opus 5.5 (claude.ai agent session, 2026-11-16)
 input: versions/v1-draft.md

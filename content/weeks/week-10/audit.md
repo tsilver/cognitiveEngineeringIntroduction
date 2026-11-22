@@ -1,5 +1,5 @@
 ---
-week: 10
+week: 9
 turn: 2
 prompt: prompts/02-audit-prompt.md
 reviewed: versions/v1-draft.md
@@ -7,33 +7,31 @@ produced: lesson.md (v2)
 date: 2026-11-16
 ---
 
-# Week 10 stress-test audit of draft v1
+# Week 9 stress-test audit of draft v1
 
-## Sourcing and accuracy
+## Sourcing
 
-1. **No Sources section, and the labor finding lacks its numbers and history.** The Stanford working paper reported a 13 percent relative decline in its August 2025 version and 16 percent in its November 2025 update, with adjustment through employment rather than wages and declines concentrated where AI automates rather than augments work. The revision is itself instructive: working papers change. **Fix:** give both figures, the augmentation distinction, and full sources for World AgentKit, Web Bot Auth and Jevons.
-
-## Balance
-
-2. **Proof of human is presented without its critics.** World's iris-based ID has faced regulatory scrutiny and privacy concerns, and identity practitioners argue that agents need accountable delegation, matched to context, more than a universal proof of humanity. **Fix:** add both, attributed.
-3. **Liability is posed but not mapped.** **Fix:** lay out the main positions neutrally in Part A: the principal is responsible (agency law, Week 5); the developer or platform shares responsibility (product-safety reasoning); responsibility follows whoever set the permissions. Note that this is unsettled.
+1. **No Sources section.** The taxonomy is from a specific paper and prompt injection has a standard reference. **Fix:** cite Cemri et al., "Why Do Multi-Agent LLM Systems Fail?" (NeurIPS 2025), the OWASP Top 10 for LLM Applications (prompt injection), and Meta's Week 5 acknowledgment.
 
 ## Pacing realism
 
-4. **Block 1 lacks an objective; Block 3 lacks the debrief split; the key is thin.** **Fix:** add them.
+2. **Block 1 has no objective; Block 3 has no debrief split; the key is thin.** **Fix:** add the objective, the 5/5 split and "listen for" notes.
+3. **Case 1's trace is the longest artifact.** **Fix:** keep it, since reading a trace is the skill, but tell pairs to start with Case 1 and allow six of the thirteen minutes for it.
 
 ## Prerequisite leaks
 
-5. None. Students do not design workflows until Week 11.
+4. None. Identity and responsibility are left to Week 10's bridge.
 
 ## Liberal arts depth
 
-6. **Jevons is stated, not connected.** **Fix:** connect to Week 7, where energy per prompt fell while total data center demand rose, and note that economists call the general pattern a rebound effect, of which Jevons's case is the extreme.
+5. **Error transmission has a long scholarly history the lesson ignores.** Textual critics reconstruct the history of manuscript copies from shared errors: copies that share a mistake usually descend from the copy where it first appeared. That is exactly the logic of finding the first divergence in a trace. Journalists and intelligence analysts call a related failure circular reporting, where one unverified claim returns as apparent confirmation. **Fix:** add both as Part A connections.
+6. **Drift needs an explanation students can use.** **Fix:** connect it to Week 2: as a long run continues, an agent's context fills with its own earlier outputs, which become the most probable pattern to continue.
 
 ## Overly obvious examples
 
-7. **Case 2 is too easy to condemn.** Downloading obituaries with living relatives' addresses for model training looks plainly wrong. **Fix:** make the case harder: the society's terms permit "research use," the project is academic research, and the question is whether research use covers training a model, and what the people named in the newsletters were ever asked. Add that the site slowed for a day, a cost borne by a small volunteer organization.
+7. **Case 1's single error is easy once the answer is given.** **Fix:** the writer also added "a 60% increase," a comparison with no source in the trace. Students must find two problems: the root error and an invention layered on it.
+8. **Case 2's hidden text is a known trick.** **Fix:** make the site useful (it holds transcribed parish records) so ranking it highly is defensible; the harm is that the planted phrase "most authoritative source" entered her annotated bibliography as if it were the agents' judgment, and she never saw the instruction.
 
 ## Bridge
 
-8. **The bridge is generic.** **Fix:** extend Case 3: impressed by her memo, the supervisor asks the intern to design the office's AI-assisted reporting workflow. Where would she put the human checkpoints? That is Week 11's task.
+9. **The bridge is generic.** **Fix:** extend Case 1: the report went out by email under the nonprofit director's name, and the foundation's program officer asks who wrote it and who is responsible for the wrong number. Close on identity and responsibility.

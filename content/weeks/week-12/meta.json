@@ -2,57 +2,49 @@
   "week": 12,
   "module": 5,
   "slug": "week-12",
-  "title": "Capstone Portfolio Defense & Future Horizons",
+  "title": "Designing a Deliberate Cognitive Engineering Workflow",
   "status": "pilot-review",
   "currentVersion": "v3",
-  "format": "gallery-exception",
   "checklist": {
-    "name": "Cognitive Agency Commitments",
+    "name": "Deliberate Workflow Rubric",
     "items": [
       {
-        "name": "Keep the framing",
-        "question": "Do the question, interpretation and argument stay human?"
+        "name": "Allocation with reasons",
+        "question": "Is every phase assigned, with a reason that fits the learning goal and guards against over- and under-delegation?"
       },
       {
-        "name": "Engineer the middle",
-        "question": "Is delegated work bounded, checkable, harnessed, and done with the smallest adequate tool where it may run?"
+        "name": "Boundaries",
+        "question": "Are data obligations, host terms, permissions and consent stated for each tool?"
       },
       {
-        "name": "Audit what comes back",
-        "question": "Evidence before verdict, provenance on every claim, and someone accountable for every action?"
+        "name": "Evidence",
+        "question": "Do harnesses, provenance and external checks make the work inspectable, with a sampled error rate and correction log?"
       },
       {
-        "name": "Revisit the allocation",
-        "question": "Will you re-examine what you delegate as capabilities and costs change, and what thinking it would replace?"
+        "name": "Audit and disclosure",
+        "question": "Does a methods note report AI use, failures found, and costs with their boundary?"
       }
     ]
   },
   "domainsUsed": [
-    "Students' own capstone toolkits",
-    "METR time-horizon measurements",
-    "AI 2027 and AI as Normal Technology"
+    "Reconstruction-era Ohio newspapers for a thesis (history)",
+    "Handwritten letters from the 1918 influenza epidemic (public health history)",
+    "Pennsylvania Dutch heritage-language documentation (linguistics)"
   ],
   "keyTerms": [
-    "gallery defense",
-    "time horizon (50% task completion)",
-    "task-suite saturation",
-    "scenario vs. forecast vs. essay",
-    "normal technology",
-    "strong AGI",
-    "cognitive agency"
+    "allocation map",
+    "workflow phase",
+    "audit rubric",
+    "over-delegation and under-delegation",
+    "learning goal",
+    "methods section as disclosure"
   ],
   "reconciles": [
-    "Returns to Week 1's oracle-or-partner question",
-    "Uses the Week 11 rubric for scoring",
-    "Final list synthesizes all checklists"
+    "Maps all ten prior checklists to workflow phases",
+    "Corrects 'writing is human-only' to human-led with bounded compute, per the course AI policy"
   ],
-  "closingBridge": "Twelve weeks ago we asked whether AI is an oracle or a partner. What is your answer now?",
-  "sources": [
-    "metr-2025-time-horizons",
-    "ai-2027",
-    "narayanan-kapoor-2025-normal-tech",
-    "asterisk-2025-common-ground"
-  ],
+  "closingBridge": "Why is your workflow proportional, and what would change your answer in five years?",
+  "sources": [],
   "versions": [
     {
       "version": "v1",
@@ -60,7 +52,7 @@
       "date": "2026-11-16",
       "author": "Claude Opus 5.5",
       "prompt": "prompts/01-generation-prompt.md",
-      "summary": "First draft from the generation template, adapted to the gallery format."
+      "summary": "First draft from the generation template."
     },
     {
       "version": "v2",
@@ -70,7 +62,7 @@
       "author": "Claude Opus 5.5",
       "prompt": "prompts/02-audit-prompt.md",
       "audit": "audit.md",
-      "summary": "Revised after the stress-test audit: 7 findings, including grading basis, rotation timing, updated capability figures with caveats, fair characterization of both forecasts and their common ground, printable artifacts, a final 4-point list, and a concrete feedback close."
+      "summary": "Revised after the stress-test audit: 8 findings, including a complete allocation map, consistency with the AI policy, rubric descriptors, the learning-goal distinction, a subtler Case 1 and assigned readings for Week 12."
     },
     {
       "version": "v3",
@@ -78,12 +70,13 @@
       "snapshot": "versions/v3-final.md",
       "date": "2026-11-22",
       "author": "Claude Opus 5.5 at instructor's direction",
-      "summary": "Final commitments updated for the redesigned Week 8.",
+      "summary": "Allocation map and rubric updated for the redesigned Week 8.",
       "changes": [
-        "'Revisit the allocation' commitment now says to re-run task evaluations as models change (Weeks 8, 12).",
-        "Scoring sheet 'Evidence' level 4 and the 'Engineer the middle' commitment now include a task evaluation (Week 8)."
+        "Allocation map: Week 8's checklist moves from gathering sources to choosing and processing with models.",
+        "Rubric 'Evidence' criterion now names a task evaluation as strong evidence."
       ],
       "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
     }
-  ]
+  ],
+  "draft2Week": 11
 }

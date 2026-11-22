@@ -50,7 +50,7 @@ pres.defineSlideMaster({ title: "DARK", background: { color: HEX.ink }, objects:
 
 // A deck may override the standard four blocks (Week 12's gallery format) with spec.blocks.
 const BLOCKS = spec.blocks || course.format.blockStructure;
-const SHORT = { 1: "Continuity & Framing", 2: "Conceptual Framing", 3: "Lab & Synthesis", 4: "Exit Ticket & Bridge" };
+const SHORT = Object.fromEntries(course.format.blockStructure.map((b) => [b.block, b.short || b.name]));
 const BLOCK_NAMES = spec.blocks ? Object.fromEntries(spec.blocks.map((b) => [b.block, b.short || b.name])) : SHORT;
 const BLOCK_TIMES = Object.fromEntries(BLOCKS.map((b) => [b.block, `${b.start}–${b.end}`]));
 

@@ -2,7 +2,7 @@
   "schema": "lexicon/v1",
   "edition": "2026-draft-3",
   "track": "honors-15wk",
-  "status": "proposed",
+  "status": "approved",
   "asOf": "2026-11-22",
   "weekNumbering": "Draft 3 numbering. Weeks 1-8 unchanged; 9 Run Your Evaluation (new); 10-12 = Draft 2 Weeks 9-11; 13 Workshop and Oral Exam Prep; 14-15 Oral Defenses.",
   "styleRules": [
@@ -128,10 +128,10 @@
       "patterns": [
         "productive friction"
       ],
-      "status": "decide",
+      "status": "keep",
       "plain": "useful effort",
       "definition": "The effort that does the learning, and so shouldn't be handed off.",
-      "note": "Recommend keep and define: it is an established term in education writing. Alternative: \"useful effort\".",
+      "note": "Approved 2026-11-22: keep and define (instructor accepted the recommendation). it is an established term in education writing. ",
       "taughtWeek": 1,
       "firstSeenDraft2": 1
     },
@@ -596,10 +596,10 @@
       "patterns": [
         "apparent authority"
       ],
-      "status": "decide",
+      "status": "keep",
       "plain": "seeming to speak for you",
       "definition": "When an agent appears to act for you, so others treat what it does as yours.",
-      "note": "A real legal term. Recommend keep and define, since the Week 11 liability question uses it.",
+      "note": "Approved 2026-11-22: keep and define (instructor accepted the recommendation). A real legal term. since the Week 11 liability question uses it.",
       "taughtWeek": 5,
       "firstSeenDraft2": 5
     },
@@ -971,10 +971,10 @@
       "patterns": [
         "provenance"
       ],
-      "status": "decide",
+      "status": "keep",
       "plain": "where it came from",
       "definition": "The record of where a claim or item came from.",
-      "note": "Recommend keep and define: humanities students meet it in archives and art history. Alternative: \"source record\".",
+      "note": "Approved 2026-11-22: keep and define (instructor accepted the recommendation). humanities students meet it in archives and art history. ",
       "taughtWeek": 10,
       "firstSeenDraft2": 3
     },
@@ -1295,5 +1295,6 @@
       "Each student examines two classmates; the quality of their questions counts toward participation. Rubric: explain the workflow, justify the choices, answer a challenge, name its limits. [PLACEHOLDER: accommodations and alternative format.]"
     ]
   },
-  "weekFields": "taughtWeek = the week that teaches the term (Draft 3 numbering). firstSeenDraft2 = earliest week where Draft 2 already uses it, mapped to Draft 3 numbering."
+  "weekFields": "taughtWeek = the week that teaches the term (Draft 3 numbering). firstSeenDraft2 = earliest week where Draft 2 already uses it, mapped to Draft 3 numbering.",
+  "approved": "2026-11-22 (instructor: \"This is excellent... Proceed with the rewrite.\")"
 }

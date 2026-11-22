@@ -1,5 +1,5 @@
 {
-  "note": "Target session specifications used to fill the generation prompt. Focus and goals come from the instructor's revised syllabus (source-materials/syllabus-revision-gemini.pdf), with the 2026-draft-1 adjustments noted in 'adjusted'.",
+  "note": "Target session specifications used to fill the generation prompt. Focus and goals come from the instructor's revised syllabus (source-materials/syllabus-revision-gemini.pdf), with the 2026-draft-1 adjustments noted in 'adjusted'. Draft 3 (2026-11-22): renumbered for 15 weeks; Draft 2 Weeks 9-12 are now 10-13; titles from content/lexicon/lexicon.json draft3Plan.",
   "weeks": {
     "3": {
       "title": "Week 3: Interface Design: From Prompt Engineering to System Harnesses",
@@ -8,7 +8,8 @@
         "Build system prompts using tagged sections (XML/JSON-style) to control model output structures.",
         "Implement guardrails that force models to show intermediate validation before returning final outputs."
       ],
-      "boundary": "Do not require open-weights or local models (Week 4), agents, tool calling or background execution (Weeks 5-6), or energy accounting (Week 7). Students write instructions by hand; no code required."
+      "boundary": "Do not require open-weights or local models (Week 4), agents, tool calling or background execution (Weeks 5-6), or energy accounting (Week 7). Students write instructions by hand; no code required.",
+      "draft2Week": 3
     },
     "4": {
       "title": "Week 4: The Open-Weights Revolution & Local Infrastructure",
@@ -17,7 +18,8 @@
         "Evaluate latency, token costs, security/privacy, and hardware constraints of running models locally vs. cloud endpoints.",
         "Understand model distillation: how small open models replicate frontier reasoning for domain-specific deployment."
       ],
-      "boundary": "Do not require persistent agents (Week 5), self-correcting loops (Week 6), energy or carbon accounting (Week 7), or national strategy comparisons (Week 8). Cost may be discussed in money and time only."
+      "boundary": "Do not require persistent agents (Week 5), self-correcting loops (Week 6), energy or carbon accounting (Week 7), or national strategy comparisons (Week 8). Cost may be discussed in money and time only.",
+      "draft2Week": 4
     },
     "5": {
       "title": "Week 5: Always-On Agents: Muse, Dots, and Grok Bot",
@@ -27,7 +29,8 @@
         "Analyze permission models: autonomous execution vs. mandatory human-in-the-loop approvals."
       ],
       "adjusted": "Grok Bot described per xAI's positioning (teammate agents mostly for non-engineers, learning tasks by demonstration), not as a developer codebase tool.",
-      "boundary": "Do not require the internals of self-critique loops (Week 6), multi-agent trace auditing (Week 9), or identity verification and liability policy (Week 10)."
+      "boundary": "Do not require the internals of self-critique loops (Week 6), multi-agent trace auditing (Week 9), or identity verification and liability policy (Week 10).",
+      "draft2Week": 5
     },
     "6": {
       "title": "Week 6: Self-Improving Feedback Loops & Agentic Orchestration",
@@ -37,7 +40,8 @@
         "Identify points where self-improving loops stall, circle, or compound an initial error."
       ],
       "adjusted": "Scoped to a single agent; auditing full multi-agent traces and containment moved to Week 9.",
-      "boundary": "Do not require multi-agent containment (Week 9), energy accounting (Week 7), or governance (Week 10)."
+      "boundary": "Do not require multi-agent containment (Week 9), energy accounting (Week 7), or governance (Week 10).",
+      "draft2Week": 6
     },
     "7": {
       "title": "Week 7: Compute Proportionality & \"Green AI\"",
@@ -46,7 +50,8 @@
         "Contrast \"Red AI\" (brute-force scaling) with \"Green AI\" (compact, efficient models).",
         "Estimate token-level energy and carbon trade-offs, including continuous background agent loops."
       ],
-      "boundary": "Do not require national strategy comparisons (Week 8) or governance and labor analysis (Week 10). Reconcile explicitly with Week 1 cognitive proportionality and Week 2 answer-time reasoning."
+      "boundary": "Do not require national strategy comparisons (Week 8) or governance and labor analysis (Week 10). Reconcile explicitly with Week 1 cognitive proportionality and Week 2 answer-time reasoning.",
+      "draft2Week": 7
     },
     "8": {
       "title": "Week 8: Right-Sizing the Model: Evaluations for Proportional Choice",
@@ -57,36 +62,40 @@
         "In about five minutes, place model origin in context: how US and Chinese political, economic and policy settings shape which models are offered, and why institutions may restrict by origin or data jurisdiction."
       ],
       "adjusted": "2026-draft-2: replaces the geopolitics-centered Week 8 (retired v1-v2) by instructor decision of 2026-11-22; keeps about five minutes of geopolitics framed as a practical selection constraint.",
-      "boundary": "Do not require multi-agent pipelines or trace auditing (Week 9), identity or liability (Week 10), or full workflow design (Week 11). Reuse Week 4 deployment options and Week 7 cost measures without re-teaching them."
+      "boundary": "Do not require multi-agent pipelines or trace auditing (Week 9), identity or liability (Week 10), or full workflow design (Week 11). Reuse Week 4 deployment options and Week 7 cost measures without re-teaching them.",
+      "draft2Week": 8
     },
-    "9": {
+    "10": {
       "title": "Week 9: Agentic Failure Modes, Drift & Compounding Vulnerabilities",
       "focus": "Hallucinations, stochastic drift, and cascading failure states in multi-step and multi-agent autonomous workflows.",
       "goals": [
         "Audit execution traces of multi-step autonomous workflows to isolate root-cause errors.",
         "Design containment strategies for drift and error propagation when agents communicate in multi-agent environments."
       ],
-      "boundary": "Do not require identity verification, liability or labor analysis (Week 10), or full personal workflow design (Week 11)."
+      "boundary": "Do not require identity verification, liability or labor analysis (Week 10), or full personal workflow design (Week 11).",
+      "draft2Week": 9
     },
-    "10": {
+    "11": {
       "title": "Week 10: Governance, Agent Identity & Societal Implications",
       "focus": "Data sovereignty, training consent, labor disruption, and agent verification.",
       "goals": [
         "Analyze identity verification challenges for autonomous agents (proof of human, agent attribution on the open web).",
         "Evaluate the macroeconomic impact of agentic automation across knowledge sectors, examining the Jevons paradox in cognitive work."
       ],
-      "boundary": "Do not require students to design their capstone workflow (Week 11)."
+      "boundary": "Do not require students to design their capstone workflow (Week 11).",
+      "draft2Week": 10
     },
-    "11": {
+    "12": {
       "title": "Week 11: Designing a Deliberate Cognitive Engineering Workflow",
       "focus": "Synthesizing tool selection, privacy safeguards, and proportional compute into a unified workflow.",
       "goals": [
         "Construct an end-to-end research or analytical workflow that balances local vs. cloud tools, autonomous agents, and human checkpoints.",
         "Document failure modes and establish an auditing rubric for personal AI systems."
       ],
-      "boundary": "All prior weeks are available. Do not preview capstone defense logistics beyond the bridge."
+      "boundary": "All prior weeks are available. Do not preview capstone defense logistics beyond the bridge.",
+      "draft2Week": 11
     },
-    "12": {
+    "13": {
       "title": "Week 12: Capstone Portfolio Defense & Future Horizons",
       "focus": "Evaluating student-engineered AI toolkits and forecasting capability timelines.",
       "goals": [
@@ -94,7 +103,8 @@
         "Assess emerging capability horizons (5- to 10-year timelines) and outline strategies for maintaining human cognitive agency."
       ],
       "adjusted": "Planned exception to the four-block arc: gallery defense (three 13-minute rotations of four presenters) plus a horizons discussion, for 12 students.",
-      "boundary": "Capstone session; draws on all prior weeks."
+      "boundary": "Capstone session; draws on all prior weeks.",
+      "draft2Week": 12
     }
   }
 }

@@ -4,11 +4,11 @@
   "shortTitle": "Cognitive Engineering I",
   "institution": "Wilmington College Honors Program",
   "instructor": "Tom Silver",
-  "edition": "2026-draft-2",
+  "edition": "2026-draft-3",
   "editionStatus": "draft",
   "asOf": "2026-11-22",
   "format": {
-    "weeks": 12,
+    "weeks": 15,
     "sessionMinutes": 60,
     "assumedEnrollment": 12,
     "blockStructure": [
@@ -17,35 +17,39 @@
         "start": "0:00",
         "end": "0:10",
         "minutes": 10,
-        "name": "Continuity, Framing & Norms"
+        "name": "Recap and Today's Question",
+        "short": "Recap"
       },
       {
         "block": 2,
         "start": "0:10",
         "end": "0:25",
         "minutes": 15,
-        "name": "Conceptual Framing & Analytical Distinctions"
+        "name": "New Ideas",
+        "short": "New Ideas"
       },
       {
         "block": 3,
         "start": "0:25",
         "end": "0:50",
         "minutes": 25,
-        "name": "Subtle Applied Lab & Criteria Synthesis"
+        "name": "Lab: Try It, Then Build a Checklist",
+        "short": "Lab"
       },
       {
         "block": 4,
         "start": "0:50",
         "end": "1:00",
         "minutes": 10,
-        "name": "Applied Exit Ticket & Next-Week Bridge"
+        "name": "Exit Ticket and Next Week",
+        "short": "Exit Ticket"
       }
     ]
   },
   "modules": [
     {
       "id": 1,
-      "title": "Foundations of Cognitive Engineering & Model Mechanics",
+      "title": "How AI Models Work",
       "weeks": [
         1,
         2,
@@ -54,7 +58,7 @@
     },
     {
       "id": 2,
-      "title": "Architectures of Autonomy & Self-Correction",
+      "title": "Agents and Self-Checking",
       "weeks": [
         4,
         5,
@@ -63,26 +67,29 @@
     },
     {
       "id": 3,
-      "title": "Proportionality & Model Selection",
+      "title": "Right-Sizing and Choosing a Model",
       "weeks": [
         7,
-        8
+        8,
+        9
       ]
     },
     {
       "id": 4,
-      "title": "Governance, Auditing & Agentic Responsibility",
+      "title": "Failure, Rules and Responsibility",
       "weeks": [
-        9,
-        10
+        10,
+        11
       ]
     },
     {
       "id": 5,
-      "title": "Applied Synthesis & Evaluation",
+      "title": "Your Workflow and Its Defense",
       "weeks": [
-        11,
-        12
+        12,
+        13,
+        14,
+        15
       ]
     }
   ],
@@ -91,109 +98,151 @@
       "week": 1,
       "module": 1,
       "slug": "week-01",
-      "title": "Beyond the Oracle: Foundations of Cognitive Engineering",
-      "status": "pilot-review",
-      "version": "v3",
-      "shortTitle": "Beyond the Oracle"
+      "title": "Beyond the Oracle: What Cognitive Engineering Is",
+      "shortTitle": "Beyond the Oracle",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 1
     },
     {
       "week": 2,
       "module": 1,
       "slug": "week-02",
-      "title": "Under the Hood: Tokens, Context Economics & Inference Scaling",
-      "status": "pilot-review",
-      "version": "v2",
-      "shortTitle": "Under the Hood"
+      "title": "How a Model Writes: Tokens, Memory Limits and Thinking Time",
+      "shortTitle": "How a Model Writes",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 2
     },
     {
       "week": 3,
       "module": 1,
       "slug": "week-03",
-      "title": "Interface Design: From Prompt Engineering to System Harnesses",
-      "status": "pilot-review",
-      "shortTitle": "Interface Design",
-      "version": "v2"
+      "title": "Writing Instructions You Can Check",
+      "shortTitle": "Instructions You Can Check",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 3
     },
     {
       "week": 4,
       "module": 2,
       "slug": "week-04",
-      "title": "The Open-Weights Revolution & Local Infrastructure",
-      "status": "pilot-review",
-      "shortTitle": "Open Weights",
-      "version": "v3"
+      "title": "Models You Can Run Yourself",
+      "shortTitle": "Models You Can Run",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 4
     },
     {
       "week": 5,
       "module": 2,
       "slug": "week-05",
-      "title": "Always-On Agents: Muse, Dots, and Grok Bot",
-      "status": "pilot-review",
-      "shortTitle": "Always-On Agents",
-      "version": "v2"
+      "title": "Agents That Keep Working: Muse, Dots and Grok Bot",
+      "shortTitle": "Agents That Keep Working",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 5
     },
     {
       "week": 6,
       "module": 2,
       "slug": "week-06",
-      "title": "Self-Improving Feedback Loops & Agentic Orchestration",
-      "status": "pilot-review",
-      "shortTitle": "Feedback Loops",
-      "version": "v2"
+      "title": "When AI Checks Its Own Work",
+      "shortTitle": "AI Checking Its Own Work",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 6
     },
     {
       "week": 7,
       "module": 3,
       "slug": "week-07",
-      "title": "Compute Proportionality & \"Green AI\"",
-      "status": "pilot-review",
-      "shortTitle": "Compute Proportionality",
-      "version": "v3"
+      "title": "Using Only as Much AI as the Job Needs",
+      "shortTitle": "Only as Much AI as Needed",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 7
     },
     {
       "week": 8,
       "module": 3,
       "slug": "week-08",
-      "title": "Right-Sizing the Model: Evaluations for Proportional Choice",
-      "status": "pilot-review",
-      "shortTitle": "Right-Sizing the Model",
-      "version": "v4"
+      "title": "Right-Sizing the Model: Test Before You Choose",
+      "shortTitle": "Test Before You Choose",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 8
     },
     {
       "week": 9,
-      "module": 4,
+      "module": 3,
       "slug": "week-09",
-      "title": "Agentic Failure Modes, Drift & Compounding Vulnerabilities",
-      "status": "pilot-review",
-      "shortTitle": "Failure Modes",
-      "version": "v3"
+      "title": "Run Your Evaluation",
+      "shortTitle": "Run Your Evaluation",
+      "status": "planned",
+      "version": null,
+      "draft2Week": null
     },
     {
       "week": 10,
       "module": 4,
       "slug": "week-10",
-      "title": "Governance, Agent Identity & Societal Implications",
-      "status": "pilot-review",
-      "shortTitle": "Governance & Identity",
-      "version": "v2"
+      "title": "How Agents Fail and How Errors Spread",
+      "shortTitle": "How Agents Fail",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 9
     },
     {
       "week": 11,
-      "module": 5,
+      "module": 4,
       "slug": "week-11",
-      "title": "Designing a Deliberate Cognitive Engineering Workflow",
-      "status": "pilot-review",
-      "shortTitle": "Deliberate Workflow",
-      "version": "v3"
+      "title": "Rules, Identity and Effects on Society",
+      "shortTitle": "Rules and Identity",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 10
     },
     {
       "week": 12,
       "module": 5,
       "slug": "week-12",
-      "title": "Capstone Portfolio Defense & Future Horizons",
-      "status": "pilot-review",
-      "shortTitle": "Capstone Defense",
-      "version": "v3"
+      "title": "Designing Your Own AI Workflow",
+      "shortTitle": "Your Own AI Workflow",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 11
+    },
+    {
+      "week": 13,
+      "module": 5,
+      "slug": "week-13",
+      "title": "Workshop: Peer Review, Practice Questions, Looking Ahead",
+      "shortTitle": "Workshop",
+      "status": "planned",
+      "version": null,
+      "draft2Week": 12
+    },
+    {
+      "week": 14,
+      "module": 5,
+      "slug": "week-14",
+      "title": "Oral Defenses I",
+      "shortTitle": "Oral Defenses I",
+      "status": "planned",
+      "version": null,
+      "draft2Week": null
+    },
+    {
+      "week": 15,
+      "module": 5,
+      "slug": "week-15",
+      "title": "Oral Defenses II",
+      "shortTitle": "Oral Defenses II",
+      "status": "planned",
+      "version": null,
+      "draft2Week": null
     }
   ],
   "statusLegend": {
@@ -202,5 +251,6 @@
     "pilot-review": "Audited draft awaiting instructor review",
     "published": "Approved for teaching in this edition",
     "revised": "Updated after student/instructor feedback"
-  }
+  },
+  "track": "honors-15wk"
 }

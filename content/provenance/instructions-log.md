@@ -74,3 +74,18 @@ AI review (summary): Weeks 4 and 7 already cover deployment options and the smal
 - Course word list proposed as data (content/lexicon/lexicon.json, 87 terms: 51 replace, 33 keep and define, 3 for the instructor to decide), with scripts/lint_lexicon.py to flag replaced terms and report reading level, and scripts/build_lexicon_doc.py to generate the review doc. No lesson is rewritten until the list is approved.
 - Reading-level scores are a secondary check only: Draft 2 lessons already score about grade 9-10, so vocabulary is the main measure.
 - Oral defenses run inside the 60-minute meeting (no overrun assumed): 3 minutes presenting, 5 of questions, 1 scoring, 1 changeover.
+
+## 2026-11-22, 16:13 ET
+
+> This is excellent. Please create a Lexicon document that is a separate document that can be provided to the students as a separate addendum to the course.  We will evolve and add terms to this document through the delivery of the course.  This is a combination of Frequently Asked Questions and help me understand this.  Note that this is an AI augmented exploration which means providing insightful prompt suggestions for further drill down and exploration will help bootstrap students on their learning and discovery journey.
+>
+> Proceed with the rewrite.
+>
+> Noting the historical log, assemble a single document at the top level folder containing a high level description of the steps involved in creating the course.  This needs to be sufficiently addressible to assemble a "how I built this" in alignment with the Cognitive Engineering goals of having a thorough and complete record in alignment with the AI Use Policy that we are enforcing for the course.  The creation of the course will follow the same policy "AI tools are neither banned nor treated as autopilots in this course. You may use them on any assignment, provided you document how you used them: what you asked, what constraints you set, what you rejected, and how you checked the output against sources. Undocumented use is treated as a gap in the work, the same way an uncited quotation would be. The goal of the documentation is to make your reasoning visible, not to police you."
+
+## Decisions taken in response
+
+- Read as sign-off on the word list, including the three recommendations: keep and define "productive friction", "apparent authority" and "provenance". Lexicon status set to "approved".
+- Student Lexicon built as a separate, versioned addendum generated from content/lexicon/ (student entries kept in their own file so terms can be added during the term without touching lessons).
+- Draft 3 rewrite: Draft 2 Weeks 9-12 moved to 10-13 (git mv, history kept); new Weeks 9, 14 and 15; Week 13 rebuilt as the workshop. Each rewritten week keeps the two-step record: filled rewrite prompt, draft, audit (the instructor's audit prompt verbatim plus a plain-language criterion), final.
+- "How I Built This" assembled as one document at the top level of the Drive course folder, organized by the four questions in the course AI use policy, with stable section IDs so parts can be cited.

@@ -1,5 +1,5 @@
 ---
-week: 11
+week: 10
 turn: 2
 prompt: prompts/02-audit-prompt.md
 reviewed: versions/v1-draft.md
@@ -7,30 +7,33 @@ produced: lesson.md (v2)
 date: 2026-11-16
 ---
 
-# Week 11 stress-test audit of draft v1
+# Week 10 stress-test audit of draft v1
 
-## Accuracy and consistency
+## Sourcing and accuracy
 
-1. **"Writing: Human" contradicts the course AI policy.** The policy permits documented AI use on any assignment. Writing should be human-led, with bounded compute for mechanical tasks (formatting, citation checking), not AI-free by rule. **Fix:** revise the row.
-2. **The allocation map omits Week 8.** Every checklist from the term should appear somewhere, since this is the synthesis week. Week 8's checklist applies to gathering and weighing sources. **Fix:** map all ten checklists.
+1. **No Sources section, and the labor finding lacks its numbers and history.** The Stanford working paper reported a 13 percent relative decline in its August 2025 version and 16 percent in its November 2025 update, with adjustment through employment rather than wages and declines concentrated where AI automates rather than augments work. The revision is itself instructive: working papers change. **Fix:** give both figures, the augmentation distinction, and full sources for World AgentKit, Web Bot Auth and Jevons.
+
+## Balance
+
+2. **Proof of human is presented without its critics.** World's iris-based ID has faced regulatory scrutiny and privacy concerns, and identity practitioners argue that agents need accountable delegation, matched to context, more than a universal proof of humanity. **Fix:** add both, attributed.
+3. **Liability is posed but not mapped.** **Fix:** lay out the main positions neutrally in Part A: the principal is responsible (agency law, Week 5); the developer or platform shares responsibility (product-safety reasoning); responsibility follows whoever set the permissions. Note that this is unsettled.
 
 ## Pacing realism
 
-3. **Blocks lack objectives; the synthesis lacks the debrief split; the rubric is four bare labels.** An audit rubric needs descriptors to be usable next week. **Fix:** add objectives, the split, and a one-line "strong evidence" descriptor per criterion.
+4. **Block 1 lacks an objective; Block 3 lacks the debrief split; the key is thin.** **Fix:** add them.
 
 ## Prerequisite leaks
 
-4. None. All prior weeks are available by design; Week 12 appears only in the bridge.
+5. None. Students do not design workflows until Week 11.
 
 ## Liberal arts depth
 
-5. **Disclosure is treated as compliance.** The methods section is a scholarly genre with a history: it exists so that others can evaluate and reproduce work. **Fix:** frame disclosure that way, and note that this course discloses its own construction (prompts, drafts and audits are published with the materials), so students can apply their rubric to the course itself.
-6. **Case 2 needs the learning-goal distinction.** In a paleography course, transcribing by hand would be the point (productive friction, Week 1). In her public-health history project, the question is about the letters' content. Proportionality depends on the learning goal, not on the tool. **Fix:** add to the key, and make the alternative concrete: transcribe a sample by hand to learn the hands, then use a local handwriting-recognition model with human verification.
+6. **Jevons is stated, not connected.** **Fix:** connect to Week 7, where energy per prompt fell while total data center demand rose, and note that economists call the general pattern a rebound effect, of which Jevons's case is the extreme.
 
 ## Overly obvious examples
 
-7. **Case 1's flaw is announced.** "A reasoning model proposes the thesis argument" is a red flag on first reading. **Fix:** make it the Week 1 pattern at thesis scale: the model offers three candidate arguments after the overnight search, and she chooses the most promising. Everything else is excellent.
+7. **Case 2 is too easy to condemn.** Downloading obituaries with living relatives' addresses for model training looks plainly wrong. **Fix:** make the case harder: the society's terms permit "research use," the project is academic research, and the question is whether research use covers training a model, and what the people named in the newsletters were ever asked. Add that the site slowed for a day, a cost borne by a small volunteer organization.
 
 ## Bridge
 
-8. **The bridge gives no preparation.** **Fix:** give the defense question students must be ready for ("Why is this proportional?") and assign the two short readings for the horizons discussion: the opening section of "AI as Normal Technology" and the summary of "AI 2027," plus their joint "common ground" article.
+8. **The bridge is generic.** **Fix:** extend Case 3: impressed by her memo, the supervisor asks the intern to design the office's AI-assisted reporting workflow. Where would she put the human checkpoints? That is Week 11's task.

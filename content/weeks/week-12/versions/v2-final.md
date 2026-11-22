@@ -1,5 +1,5 @@
 ---
-week: 12
+week: 11
 module: 5
 version: v2
 status: pilot-review
@@ -7,110 +7,118 @@ generatedBy: Claude Opus 5.5 (v1 from prompts/01-generation-prompt.md, revised p
 date: 2026-11-16
 ---
 
-# Week 12: Capstone Portfolio Defense & Future Horizons
+# Week 11: Designing a Deliberate Cognitive Engineering Workflow
 
 ## Session title options
 
-**Primary (syllabus):** Capstone Portfolio Defense & Future Horizons
+**Primary (syllabus):** Designing a Deliberate Cognitive Engineering Workflow
 
 **Alternatives:**
 
-- Seminar: Defend the Allocation
-- LMS module: Week 12: Toolkit Defense and Capability Horizons
-- Discussion-led: Why Is This Proportional?
-- Short form: Agency, Five Years Out
+- Seminar: Putting It All Together
+- LMS module: Week 11: Workflow Design and Audit Rubrics
+- Discussion-led: Too Much, Too Little, Just Enough
+- Short form: The Allocation Map
 
 ## Session overview (60 minutes)
 
-This session is the planned exception to the four-block arc: twelve defenses cannot be heard one after another in an hour, so the class uses a gallery format.
-
 | Time | Duration | Block | Core activity and pedagogical focus |
 |---|---|---|---|
-| 0:00–0:03 | 3 min | 1. Setup & Norms | Stations, roles, the rubric and the timer |
-| 0:03–0:42 | 39 min | 2. Gallery Defense | Three 13-minute rotations; four presenters per rotation, visitors in pairs |
-| 0:42–0:57 | 15 min | 3. Future Horizons | A capability trend with its caveats; two forecasts and their common ground; a class-built list of Cognitive Agency Commitments |
-| 0:57–1:00 | 3 min | 4. Closing | Final reflection, a return to Week 1's question, and course feedback |
+| 0:00–0:10 | 10 min | 1. Continuity, Framing & Norms | The housing office workflow from Week 10; open Module 5 |
+| 0:10–0:25 | 15 min | 2. Conceptual Framing | The allocation map; how the term's checklists fit a workflow; writing an audit rubric |
+| 0:25–0:50 | 25 min | 3. Subtle Applied Lab & Synthesis | Pair critique of three capstone workflow drafts (15 min), then a Deliberate Workflow Rubric (10 min) |
+| 0:50–1:00 | 10 min | 4. Exit Ticket & Bridge | One revision to your own capstone; Week 12 logistics |
 
 ## Detailed instructor guide
 
-### Before class
+### Block 1. Continuity, Framing & Norms (10 minutes)
 
-- Toolkits were submitted in Week 11. Grading basis **[PLACEHOLDER]**: the submitted toolkit carries most of the weight, informed by the peer scoring sheets and the instructor's partial observation. With four stations running at once, the instructor sees about three minutes of each defense. If you want to observe every defense in full, schedule 10-minute recorded or office-hour defenses instead and use this session for the horizons discussion and a shorter showcase.
-- Print a scoring sheet for every visitor and a station card for each of the four stations (below). Set up a visible timer.
+**Objective:** Turn the term's ten checklists into one design task, and open Module 5.
 
-### Block 1. Setup & Norms (3 minutes)
+- Read the bridge: if you had to design the workflow, where would the human checkpoints go? Take answers (4 min).
+- Open Module 5: everything from the term now applies at once (3 min).
+- Capstone reminder: toolkits are due this week; next week is the defense (3 min).
 
-**Objective:** Make the format run itself.
+### Block 2. Conceptual Framing: The Allocation Map (15 minutes)
 
-- Post the rotation plan: rotation 1 presenters are students 1–4, rotation 2 students 5–8, rotation 3 students 9–12. In each rotation the eight non-presenters visit in pairs, two per station, and move to a new station each rotation.
-- Each rotation: 5 minutes of defense, 5 minutes of questions, 2 minutes of scoring, 1 minute to move.
-- Norm: visitors ask the three station questions in every defense; the point is to test the reasoning, not to catch anyone out.
+**Objective:** Give students a single tool (the allocation map) that places every checklist from the term in a workflow, and show how to turn it into an audit rubric.
 
-### Block 2. Gallery Defense (39 minutes)
+**Part A. The allocation map (6 min)**
 
-**Objective:** Each student defends the allocation in their Deliberate AI Toolkit against the rubric the class built in Week 11.
+A workflow is a sequence of phases. Each phase is assigned to human judgment, engineered computation, an agent or an audit step, and each assignment has a reason.
 
-#### Station card (print one per station)
+| Phase | Allocation options | Checklists that apply |
+|---|---|---|
+| Framing the question | Human | Week 1 Computation vs. Human Judgment |
+| Gathering and weighing sources | Human, engineered compute, agent | Week 2 Context Economy; Week 5 Delegation Boundaries; Week 8 Strategy Claims; Week 10 Agent Accountability |
+| Processing material | Engineered compute, local or cloud | Week 3 Harness Design; Week 4 Deployment Fit; Week 7 Compute Proportionality |
+| Analysis and interpretation | Human, with compute support | Week 1; Week 6 Feedback Loop Design |
+| Writing | Human-led, with bounded compute for mechanical tasks (formatting, citation checks) | Week 1; course AI policy |
+| Verification | Human plus external checks | Week 6; Week 9 Trace Audit & Containment |
+| Disclosure | Human | Course AI policy; Week 7 (report costs) |
 
-> **Every visitor asks:**
->
-> 1. Why is this proportional? Where did you choose *not* to use AI, and where did you choose to?
-> 2. Where could this workflow fail, and how would you know?
-> 3. Who else is affected by it, and were they asked?
+**Part B. From map to audit rubric (5 min)**
 
-#### Scoring sheet (print one per visitor per defense)
+An audit rubric states, for each phase, what evidence would show the workflow did what it claims: a sample checked against sources with an error rate, a log of corrections, an energy estimate with its boundary, a record of who was asked for consent. The methods section of a scholarly paper exists for the same reason: so that others can evaluate and reproduce the work. Point out that this course discloses its own construction: its prompts, drafts, audits and sources are published with the materials, so students can apply their rubric to the course itself.
 
-| Criterion (from Week 11) | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| **Allocation with reasons:** each phase assigned; reasons fit the learning goal; guards against over- and under-delegation | Phases unassigned or unexplained | Assigned; reasons generic | Reasons fit the goal | Can name the thinking each human-only phase protects and why each delegation is safe |
-| **Boundaries:** where tools run, what they may do, consent | Not stated | Partly stated | Stated for each tool | Includes host terms, permissions and the people affected |
-| **Evidence:** harness, provenance, external checks | None | Described, not shown | Sample checked against sources | Error rate, correction log and an external check |
-| **Audit and disclosure:** methods note, failures, costs | None | AI use listed | Failures and AI use reported | Costs reported with their boundary and assumptions |
+**Part C. Two failure directions (4 min)**
 
-One sentence: the strongest part of this toolkit, and one question you still have.
+Proportionality fails in both directions. Delegate too much, and judgment is quietly dispossessed (Week 1). Delegate too little, and scarce human judgment is spent on mechanical work while the thinking the project needs is squeezed out. Which direction is the failure depends on the learning goal: the same task can be the point of one project and a distraction in another.
 
-**Instructor during rotations:** circulate, spending about three minutes at each station per rotation. Note one strength and one question for each presenter to include in written feedback.
+### Block 3. Subtle Applied Lab & Criteria Synthesis (25 minutes)
 
-### Block 3. Future Horizons (15 minutes)
+**Objective:** Apply the allocation map to three capstone drafts, finding failures in both directions, and co-construct the rubric that will be used in the Week 12 defense.
 
-**Objective:** Weigh evidence and forecasts about where AI capability is heading, and commit to practices that keep human judgment in use as it changes.
+**Setup (2 min).** Pairs. "These are three capstone drafts (constructed for teaching). Each student worked hard. Decide whether the allocation is proportional, in either direction."
 
-**Part A. A capability trend, with its caveats (5 min)**
+#### Lab handout (constructed for teaching)
 
-- The research organization METR measures a "time horizon": the length of task, measured in the working time of skilled people, that AI agents complete with 50 percent success. In March 2025 it reported that this horizon had doubled about every seven months since 2019, possibly faster in 2024.
-- Updates in 2026, using a larger task suite, put the doubling at roughly four months since 2023, with a leading model at about 14.5 hours on METR's tasks in early 2026.
-- Caveats to state plainly: the tasks are software, machine-learning and cybersecurity work, not the reading, interpreting and arguing this course has studied; 50 percent success is not dependable performance; and estimates above about 16 hours are unreliable because the task suite saturates. Ask: what would a time horizon for humanities work even measure?
+**Case 1. The Complete Pipeline**
 
-**Part B. Two forecasts and their common ground (5 min)**
+> A history student's thesis on Reconstruction-era newspapers in Ohio. An always-on agent with read-only access searches digitized newspapers nightly; a local model extracts relevant articles; after the search, a reasoning model offers three candidate arguments with supporting articles, and she chooses the most promising; a writer agent drafts chapters from her outline; a critic agent checks every citation against the archive's records; she reviews and revises the final draft. Provenance travels with every claim, her sample covers the whole run, and energy is estimated per chapter.
 
-- **"AI 2027"** (Kokotajlo, Alexander, Larsen, Lifland and Dean, April 2025) is written as a scenario: a detailed story of very rapid progress toward superhuman AI within a few years. Its authors present it as one plausible path, not a certainty.
-- **"AI as Normal Technology"** (Narayanan and Kapoor, April 2025) argues that AI will spread the way earlier general-purpose technologies such as electricity and the internet did: transformative, but over decades, slowed by the time institutions take to adopt it. The authors stress that "normal" does not mean minor.
-- **Common ground.** In November 2025 the two sets of authors published a joint article noting that they agree AI behaves as a normal technology at least until what they call strong AGI, and that many near-term policy priorities overlap.
-- **Genre (1 question for the room).** A scenario persuades through narrative detail; a forecast through probabilities and base rates; an essay through historical analogy. How does each form shape what readers come away believing?
+**Case 2. The Clean Hands**
 
-**Part C. Cognitive Agency Commitments (5 min)**
+> A public health history student is studying how families described illness and care in 300 pages of handwritten letters from the 1918 influenza epidemic, held in a county archive. Worried about everything the course has shown can go wrong, she bans all AI use except spellcheck and transcribes every page by hand. By week 10 she has finished transcription and has two weeks left for analysis and writing.
 
-Build the course's final four-point list with the class, drawing on the term's checklists:
+**Case 3. The Heritage Language Toolkit**
 
-1. **Keep the framing:** The question, the interpretation and the argument stay human, whatever the tools can do (Weeks 1 and 11).
-2. **Engineer the middle:** Delegate bounded, checkable work through harnesses, with the smallest adequate tool, where it is allowed to run (Weeks 2–4, 7).
-3. **Audit what comes back:** Evidence before verdict, provenance on every claim, and someone accountable for every action taken in your name (Weeks 5, 6, 9, 10).
-4. **Revisit the allocation:** Capabilities and costs will change; re-examine what you delegate at least once a year, and ask each time what thinking it would replace (Weeks 8, 12).
+> A linguistics student documenting Pennsylvania Dutch with speakers in an Ohio community. Her community agreement says recordings may not leave her encrypted laptop. Elicitation sessions and interpretation are human only. A local model produces first-pass transcriptions, which she corrects. A cloud model is used only for published, public-domain grammars. A read-only agent watches a public dictionary project for updates. Her audit rubric checks transcription error rates on a sample, logs every correction, and estimates energy. The rubric has no step in which community members review entries.
 
-### Block 4. Closing (3 minutes)
+**Instructor key (not on the handout)**
 
-**Final reflection (2 min).** On paper or in the LMS, three lines:
+- **Case 1. Excellent engineering, dispossessed judgment.** Every safeguard from Weeks 3–9 is present. But choosing among three model-generated arguments is Week 1's Case 1 at thesis scale: the interpretive work of forming an argument from the sources happened before she read them closely. Listen for students who say the workflow is "fine because she chose"; ask what work choosing replaced.
+- **Case 2. Disproportion in the other direction.** In a paleography course, hand transcription would be the point (productive friction). Her question is about what the letters say, so most of her judgment went to mechanical work. A proportionate design: transcribe a sample by hand to learn the hands, run a local handwriting-recognition model (the letters are archival, so Week 4 applies), and verify its output against the images. Proportionality depends on the learning goal, not on the tool.
+- **Case 3. Strong design, missing people.** Deployment, harness, sampling, logging and energy are all addressed. But the rubric checks her process and never asks the community whose language it is to review entries. Week 10's checklist (consent and the people affected) belongs in the audit, not only in the agreement.
 
-1. **Keep:** One allocation from your toolkit you are confident you will keep.
-2. **Revisit:** One you expect to change as capabilities change, and what would trigger the change.
-3. **Return to Week 1:** Twelve weeks ago we asked whether AI is an oracle or a partner. What is your answer now?
+#### Pair discussion (13 min)
 
-**Course feedback (1 min).** This course is published as a draft edition, with its prompts, drafts, audits and sources visible. Ask students to complete the end-of-course survey, including the question "Which week should change most, and how?", and invite them to apply their own audit rubric to the course's development record. Feedback that changes the next edition will be credited in that edition's changelog.
+1. **Case 1:** Every safeguard is present. What work did choosing among three arguments replace?
+2. **Case 2:** What did avoiding AI cost her project? Would your answer change if this were a paleography course?
+3. **Case 3:** Who is missing from the audit rubric, and what would including them look like?
+
+#### Whole-class synthesis: Deliberate Workflow Rubric (10 min)
+
+Debrief each case for about a minute and a half (5 min), then build the rubric with the class (5 min). This rubric is used for the Week 12 defense.
+
+1. **Allocation with reasons:** Every phase is assigned, and the reason fits the learning goal, guarding against both over- and under-delegation. *Strong evidence:* the student can say what thinking each human-only phase protects.
+2. **Boundaries:** Where each tool runs and what it may do are stated, including consent from people affected. *Strong evidence:* data obligations, host terms and permissions are named for each tool.
+3. **Evidence:** Harnesses, provenance and external checks make the work inspectable. *Strong evidence:* a sample checked against sources, with an error rate and a correction log.
+4. **Audit and disclosure:** The workflow reports what it did and what it cost. *Strong evidence:* a methods note with AI use, failures found, and an energy estimate with its boundary.
+
+### Block 4. Exit Ticket & Week 12 Bridge (10 minutes)
+
+**Exit ticket: One Revision (7 min).** For your own capstone toolkit, write three lines:
+
+1. **Weakest phase:** Where is your allocation hardest to defend, and in which direction might it fail?
+2. **Revision:** One change you will make before submitting.
+3. **Evidence:** What will you show next week to demonstrate that the workflow is proportional?
+
+**Bridge to Week 12 (3 min).** Next week each student defends a toolkit in a gallery format, using the rubric the class just built. Prepare for one question above all: *why is this proportional?* For the second half of the session, read two short pieces with opposite forecasts: the opening section of Narayanan and Kapoor's "AI as Normal Technology" and the summary of "AI 2027" by Kokotajlo and colleagues, then their jointly written "Common Ground" article. Come ready to say which assumptions separate them.
+
+**Closing bridge question:** Why is your workflow proportional, and what would change your answer in five years?
 
 ## Sources
 
-- METR. "Measuring AI Ability to Complete Long Tasks." March 19, 2025 (Time Horizon 1.1 page, updated 2026). https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/ (accessed 2026-11-16).
-- 2026 time-horizon figures (about 14.5 hours for a leading model; roughly 123–129-day doubling since 2023; caution above about 16 hours) as summarized by OfficeChai, Dror Poleg's dashboard and the AI 2027 tracker. Secondary; confirm against METR's current page before teaching.
-- Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E., and Dean, R. "AI 2027." April 2025. https://ai-2027.com/ (accessed 2026-11-16).
-- Narayanan, A., and Kapoor, S. "AI as Normal Technology." Knight First Amendment Institute, April 15, 2025. https://knightcolumbia.org/content/ai-as-normal-technology (accessed 2026-11-16).
-- Kapoor, S., Narayanan, A., Kokotajlo, D., Lifland, E., et al. "Common Ground between AI 2027 & AI as Normal Technology." *Asterisk Magazine*, November 12, 2025.
+- Course checklists from Weeks 1–10 (see the continuity log).
+- Readings assigned for Week 12 are listed in the Week 12 lesson.

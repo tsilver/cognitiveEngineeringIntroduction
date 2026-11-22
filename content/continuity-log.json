@@ -1,6 +1,6 @@
 {
-  "edition": "2026-draft-1",
-  "updated": "2026-11-16",
+  "edition": "2026-draft-3",
+  "updated": "2026-11-22",
   "entries": [
     {
       "week": 1,
@@ -217,7 +217,7 @@
       ]
     },
     {
-      "week": 9,
+      "week": 10,
       "checklist": "Trace Audit & Containment: Find the first divergence; Provenance travels with claims; Content is data, not instructions; Check across the whole run",
       "domainsUsed": [
         "Annual report of a community history nonprofit (public history)",
@@ -249,7 +249,7 @@
       ]
     },
     {
-      "week": 10,
+      "week": 11,
       "checklist": "Agent Accountability: Identity is not permission; A human behind it is not a human deciding; Consent travels with data; Count total effects",
       "domainsUsed": [
         "Class trip tickets with proof-of-human limits (theater studies)",
@@ -279,7 +279,7 @@
       ]
     },
     {
-      "week": 11,
+      "week": 12,
       "checklist": "Deliberate Workflow Rubric: Allocation with reasons; Boundaries; Evidence; Audit and disclosure",
       "domainsUsed": [
         "Reconstruction-era Ohio newspapers for a thesis (history)",
@@ -301,7 +301,7 @@
       ]
     },
     {
-      "week": 12,
+      "week": 13,
       "checklist": "Cognitive Agency Commitments: Keep the framing; Engineer the middle; Audit what comes back; Revisit the allocation",
       "domainsUsed": [
         "Students' own capstone toolkits",
@@ -332,7 +332,7 @@
     },
     {
       "week": 6,
-      "note": "Single-agent generator-critic-refiner loops only; leave multi-agent trace auditing to Week 9."
+      "note": "Single-agent generator-critic-refiner loops only; leave multi-agent trace auditing to Week 10."
     },
     {
       "week": 7,

@@ -1,50 +1,64 @@
 {
   "week": 11,
-  "module": 5,
+  "module": 4,
   "slug": "week-11",
-  "title": "Designing a Deliberate Cognitive Engineering Workflow",
+  "title": "Governance, Agent Identity & Societal Implications",
   "status": "pilot-review",
-  "currentVersion": "v3",
+  "currentVersion": "v2",
   "checklist": {
-    "name": "Deliberate Workflow Rubric",
+    "name": "Agent Accountability Checklist",
     "items": [
       {
-        "name": "Allocation with reasons",
-        "question": "Is every phase assigned, with a reason that fits the learning goal and guards against over- and under-delegation?"
+        "name": "Identity is not permission",
+        "question": "Beyond knowing which agent this is, should it be doing this, at this scale?"
       },
       {
-        "name": "Boundaries",
-        "question": "Are data obligations, host terms, permissions and consent stated for each tool?"
+        "name": "A human behind it is not a human deciding",
+        "question": "Does each delegated action trace back to a person's actual decision?"
       },
       {
-        "name": "Evidence",
-        "question": "Do harnesses, provenance and external checks make the work inspectable, with a sampled error rate and correction log?"
+        "name": "Consent travels with data",
+        "question": "Does permission for one use extend to this one, and were the people affected asked?"
       },
       {
-        "name": "Audit and disclosure",
-        "question": "Does a methods note report AI use, failures found, and costs with their boundary?"
+        "name": "Count total effects",
+        "question": "Does efficiency per task raise total demand, and who bears the costs of the change?"
       }
     ]
   },
   "domainsUsed": [
-    "Reconstruction-era Ohio newspapers for a thesis (history)",
-    "Handwritten letters from the 1918 influenza epidemic (public health history)",
-    "Pennsylvania Dutch heritage-language documentation (linguistics)"
+    "Class trip tickets with proof-of-human limits (theater studies)",
+    "Downloading a county historical society's newsletters for model training (digital humanities)",
+    "AI drafting in a city housing office (sociology of work, public administration)"
   ],
   "keyTerms": [
-    "allocation map",
-    "workflow phase",
-    "audit rubric",
-    "over-delegation and under-delegation",
-    "learning goal",
-    "methods section as disclosure"
+    "agent identity",
+    "Web Bot Auth",
+    "proof of human",
+    "World ID / AgentKit",
+    "accountable delegation",
+    "authorization",
+    "liability positions",
+    "consent for a specific use",
+    "early-career employment effects",
+    "automation vs. augmentation",
+    "Jevons paradox",
+    "rebound effect",
+    "confound"
   ],
   "reconciles": [
-    "Maps all ten prior checklists to workflow phases",
-    "Corrects 'writing is human-only' to human-led with bounded compute, per the course AI policy"
+    "Week 4 consent attaches to a specific use",
+    "Week 5 agency law and permissions",
+    "Week 7 energy rebound, named here as Jevons"
   ],
-  "closingBridge": "Why is your workflow proportional, and what would change your answer in five years?",
-  "sources": [],
+  "closingBridge": "If you had to design the workflow, where would the human checkpoints go?",
+  "sources": [
+    "brynjolfsson-2025-canaries",
+    "jevons-1865",
+    "world-2026-agentkit",
+    "webbotauth-2026",
+    "dock-2026-world-id"
+  ],
   "versions": [
     {
       "version": "v1",
@@ -62,20 +76,8 @@
       "author": "Claude Opus 5.5",
       "prompt": "prompts/02-audit-prompt.md",
       "audit": "audit.md",
-      "summary": "Revised after the stress-test audit: 8 findings, including a complete allocation map, consistency with the AI policy, rubric descriptors, the learning-goal distinction, a subtler Case 1 and assigned readings for Week 12."
-    },
-    {
-      "version": "v3",
-      "file": "lesson.md",
-      "snapshot": "versions/v3-final.md",
-      "date": "2026-11-22",
-      "author": "Claude Opus 5.5 at instructor's direction",
-      "summary": "Allocation map and rubric updated for the redesigned Week 8.",
-      "changes": [
-        "Allocation map: Week 8's checklist moves from gathering sources to choosing and processing with models.",
-        "Rubric 'Evidence' criterion now names a task evaluation as strong evidence."
-      ],
-      "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
+      "summary": "Revised after the stress-test audit: 8 findings, including sourced figures with the working paper's revision, critics of proof of human, neutral liability positions, a harder Case 2 and a bridge into workflow design."
     }
-  ]
+  ],
+  "draft2Week": 10
 }

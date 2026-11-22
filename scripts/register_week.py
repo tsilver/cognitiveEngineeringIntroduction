@@ -35,7 +35,7 @@ for w in course["weeks"]:
         w["title"] = meta["title"]
 course_p.write_text(json.dumps(course, indent=2, ensure_ascii=False) + "\n")
 
-ed_p = C / "editions" / "2026-draft-1.json"
+ed_p = C / "editions" / f"{course['edition']}.json"
 ed = json.loads(ed_p.read_text())
 ed["weeks"][str(week)] = meta["currentVersion"]
 ed_p.write_text(json.dumps(ed, indent=2, ensure_ascii=False) + "\n")

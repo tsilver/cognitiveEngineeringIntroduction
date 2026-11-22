@@ -1,200 +1,210 @@
 {
-  "week": 12,
+  "week": 11,
   "version": "v3",
   "sourceLesson": "lesson.md",
-  "blocks": [
-    {
-      "block": 1,
-      "start": "0:00",
-      "end": "0:03",
-      "name": "Setup & Norms",
-      "short": "Setup & Norms"
-    },
-    {
-      "block": 2,
-      "start": "0:03",
-      "end": "0:42",
-      "name": "Gallery Defense",
-      "short": "Gallery Defense"
-    },
-    {
-      "block": 3,
-      "start": "0:42",
-      "end": "0:57",
-      "name": "Future Horizons",
-      "short": "Future Horizons"
-    },
-    {
-      "block": 4,
-      "start": "0:57",
-      "end": "1:00",
-      "name": "Closing",
-      "short": "Closing"
-    }
-  ],
   "slides": [
     {
       "type": "title",
-      "kicker": "Week 12 · Module 5: Synthesis",
-      "title": "Defend the Allocation",
-      "subtitle": "Capstone Portfolio Defense & Future Horizons",
-      "notes": "Planned exception to the four-block arc. Toolkits were submitted in Week 11."
+      "kicker": "Week 11 · Module 5: Synthesis",
+      "title": "The Allocation Map",
+      "subtitle": "Designing a Deliberate Cognitive Engineering Workflow",
+      "notes": "Opens Module 5. Capstone toolkits due this week."
     },
     {
-      "type": "terms",
+      "type": "bridge",
       "block": 1,
-      "heading": "How the gallery runs",
-      "items": [
-        {
-          "term": "Rotations",
-          "def": "Rotation 1: students 1–4 present. Rotation 2: 5–8. Rotation 3: 9–12. Visitors go in pairs, two per station, and move each rotation."
-        },
-        {
-          "term": "Each 13 minutes",
-          "def": "5 min defense, 5 min questions, 2 min scoring, 1 min to move. Watch the timer."
-        },
-        {
-          "term": "Norm",
-          "def": "Test the reasoning; don't try to catch anyone out."
-        }
-      ],
-      "notes": "0:00–0:03. Grading basis: submitted toolkit, informed by peer sheets and partial observation (placeholder decision)."
+      "label": "Last week we asked",
+      "text": "If you had to design the workflow, where would the human checkpoints go?",
+      "notes": "0:00–0:04. The housing office's reporting workflow."
     },
     {
-      "type": "prompts",
-      "block": 2,
-      "heading": "Every visitor asks",
-      "items": [
-        "Why is this proportional? Where did you choose not to use AI, and where did you choose to?",
-        "Where could this workflow fail, and how would you know?",
-        "Who else is affected by it, and were they asked?"
-      ],
-      "notes": "0:03–0:42. Leave up during all rotations. Instructor spends about three minutes at each station per rotation."
+      "type": "arc",
+      "block": 1,
+      "heading": "Opening Module 5",
+      "notes": "0:04–0:10. Ten checklists, one design task. Next week: the defense."
     },
     {
       "type": "table",
       "block": 2,
-      "heading": "Scoring: the Week 11 rubric",
+      "heading": "The allocation map",
       "columns": [
-        "Criterion",
-        "1–2",
-        "3",
-        "4"
+        "Phase",
+        "Allocation",
+        "Checklists"
       ],
       "rows": [
         [
-          "Allocation with reasons",
-          "Unassigned or generic reasons",
-          "Reasons fit the learning goal",
-          "Names the thinking each human phase protects"
+          "Frame the question",
+          "Human",
+          "W1"
         ],
         [
-          "Boundaries",
-          "Not or partly stated",
-          "Stated for each tool",
-          "Host terms, permissions, people affected"
+          "Gather and weigh sources",
+          "Human, compute, agent",
+          "W2, W5, W10"
         ],
         [
-          "Evidence",
-          "None or described only",
-          "Sample checked against sources",
-          "Task evaluation, error rate, log, external check"
+          "Choose and process with models",
+          "Smallest model shown adequate",
+          "W3, W4, W7, W8"
         ],
         [
-          "Audit and disclosure",
-          "None or AI use listed",
-          "Failures and AI use reported",
-          "Costs with boundary and assumptions"
+          "Analyze and interpret",
+          "Human, with compute support",
+          "W1, W6"
+        ],
+        [
+          "Write",
+          "Human-led; bounded compute for mechanics",
+          "W1, AI policy"
+        ],
+        [
+          "Verify and disclose",
+          "Human plus external checks",
+          "W6, W9, W7, AI policy"
         ]
       ],
-      "notes": "Printed sheets carry the full descriptors. One sentence: strongest part, one remaining question."
+      "notes": "0:10–0:16 (Part A). Every assignment has a reason."
     },
     {
       "type": "statement",
-      "block": 3,
-      "heading": "A capability trend, with caveats",
-      "text": "The length of tasks agents complete has doubled every 4–7 months.",
-      "caption": "METR, 50% success: about 7 months (2019–2025), about 4 months since 2023. Early 2026: a leading model at about 14.5 hours on METR's tasks. Caveats: software, ML and cyber tasks only; 50% is not dependable; above ~16 hours the suite saturates.",
-      "notes": "0:42–0:47 (Part A). 2026 figures from secondary summaries. Ask: what would a time horizon for humanities work measure?"
+      "block": 2,
+      "heading": "From map to audit rubric",
+      "text": "For each phase: what evidence would show it worked?",
+      "caption": "Samples and error rates, correction logs, energy with its boundary, a record of consent. The methods section exists so others can evaluate the work. This course publishes its own prompts, drafts and audits: audit it too.",
+      "notes": "0:16–0:21 (Part B)."
     },
     {
-      "type": "table",
+      "type": "statement",
+      "block": 2,
+      "heading": "Two failure directions",
+      "text": "Delegate too much, and judgment is dispossessed. Delegate too little, and judgment is spent on mechanics.",
+      "caption": "Which is the failure depends on the learning goal.",
+      "notes": "0:21–0:25 (Part C)."
+    },
+    {
+      "type": "lab-setup",
       "block": 3,
-      "heading": "Two forecasts, common ground",
-      "columns": [
-        "",
-        "AI 2027",
-        "AI as Normal Technology"
+      "heading": "Lab: proportional either way?",
+      "quote": "Three capstone drafts. Each student worked hard. Decide whether the allocation is proportional, in either direction.",
+      "steps": [
+        "Work in pairs",
+        "Read the three drafts",
+        "Answer the three questions",
+        "13 minutes"
       ],
-      "rows": [
-        [
-          "Authors",
-          "Kokotajlo, Alexander, Larsen, Lifland, Dean (Apr 2025)",
-          "Narayanan and Kapoor (Apr 2025)"
-        ],
-        [
-          "Form",
-          "A scenario: a detailed story of one plausible path",
-          "An essay arguing from historical analogy"
-        ],
-        [
-          "Claim",
-          "Very rapid progress toward superhuman AI within a few years",
-          "Transformative like electricity, but diffusing over decades"
-        ],
-        [
-          "Common ground (Nov 2025)",
-          "Agree AI behaves as a normal technology until strong AGI",
-          "Overlapping near-term policy priorities"
-        ]
+      "notes": "0:25–0:27. Constructed for teaching."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 1",
+      "title": "The Complete Pipeline",
+      "context": "History thesis on Reconstruction-era Ohio newspapers.",
+      "turns": [
+        {
+          "who": "Design",
+          "text": "Read-only nightly search agent; local extraction model; a reasoning model offers three candidate arguments and she chooses one; writer agent drafts from her outline; critic agent checks every citation; she revises."
+        },
+        {
+          "who": "Safeguards",
+          "text": "Provenance on every claim; sampling across the run; energy per chapter."
+        }
       ],
-      "notes": "0:47–0:52 (Part B). Genre question: how does a scenario, a forecast or an essay shape what readers believe?"
+      "notes": "Key: excellent engineering, dispossessed judgment. Week 1 Case 1 at thesis scale. What work did choosing replace?"
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 2",
+      "title": "The Clean Hands",
+      "context": "Public health history. How families described illness and care in 300 handwritten pages from the 1918 influenza epidemic.",
+      "turns": [
+        {
+          "who": "Design",
+          "text": "No AI except spellcheck; every page transcribed by hand."
+        },
+        {
+          "who": "Result",
+          "text": "Week 10: transcription done; two weeks left for analysis and writing."
+        }
+      ],
+      "notes": "Key: disproportion in the other direction. In paleography, transcription is the point; here it isn't. Sample by hand, local handwriting model, verify against images."
+    },
+    {
+      "type": "case",
+      "block": 3,
+      "label": "Case 3",
+      "title": "The Heritage Language Toolkit",
+      "context": "Linguistics. Pennsylvania Dutch with speakers in an Ohio community; recordings may not leave her encrypted laptop.",
+      "turns": [
+        {
+          "who": "Design",
+          "text": "Human-only elicitation and interpretation; local transcription she corrects; cloud model only for public-domain grammars; read-only agent on a public dictionary feed."
+        },
+        {
+          "who": "Rubric",
+          "text": "Sampled error rates, correction log, energy estimate. No step where community members review entries."
+        }
+      ],
+      "notes": "Key: strong design, missing people. Week 10 belongs in the audit, not only the agreement."
+    },
+    {
+      "type": "prompts",
+      "block": 3,
+      "heading": "Pair questions",
+      "items": [
+        "Case 1: Every safeguard is present. What work did choosing among three arguments replace?",
+        "Case 2: What did avoiding AI cost? Would your answer change in a paleography course?",
+        "Case 3: Who is missing from the audit rubric, and what would including them look like?"
+      ],
+      "notes": "0:27–0:40."
     },
     {
       "type": "checklist",
       "block": 3,
       "blank": true,
-      "heading": "Cognitive Agency Commitments",
+      "heading": "Deliberate Workflow Rubric",
       "items": [
         {
-          "name": "Keep the framing",
-          "question": "Question, interpretation and argument stay human."
+          "name": "Allocation with reasons",
+          "question": "Fits the learning goal; guards both directions."
         },
         {
-          "name": "Engineer the middle",
-          "question": "Bounded, harnessed; smallest tool your evaluation shows adequate."
+          "name": "Boundaries",
+          "question": "Data obligations, host terms, permissions, consent."
         },
         {
-          "name": "Audit what comes back",
-          "question": "Evidence first, provenance, someone accountable."
+          "name": "Evidence",
+          "question": "Harness, provenance, external checks; a task evaluation, error rate and log."
         },
         {
-          "name": "Revisit the allocation",
-          "question": "Re-run your evaluations yearly: what thinking would it replace?"
+          "name": "Audit and disclosure",
+          "question": "Methods note: AI use, failures, costs with boundary."
         }
       ],
-      "notes": "0:52–0:57 (Part C). Build the course's final list from the term's checklists."
+      "notes": "0:40–0:45 debrief; 0:45–0:50 build. Used for the Week 12 defense."
     },
     {
       "type": "checklist",
       "block": 3,
-      "heading": "Cognitive Agency Commitments",
+      "heading": "Deliberate Workflow Rubric",
       "items": [
         {
-          "name": "Keep the framing",
-          "question": "Question, interpretation and argument stay human."
+          "name": "Allocation with reasons",
+          "question": "Fits the learning goal; guards both directions."
         },
         {
-          "name": "Engineer the middle",
-          "question": "Bounded, harnessed; smallest tool your evaluation shows adequate."
+          "name": "Boundaries",
+          "question": "Data obligations, host terms, permissions, consent."
         },
         {
-          "name": "Audit what comes back",
-          "question": "Evidence first, provenance, someone accountable."
+          "name": "Evidence",
+          "question": "Harness, provenance, external checks; a task evaluation, error rate and log."
         },
         {
-          "name": "Revisit the allocation",
-          "question": "Re-run your evaluations yearly: what thinking would it replace?"
+          "name": "Audit and disclosure",
+          "question": "Methods note: AI use, failures, costs with boundary."
         }
       ],
       "notes": "Reveal after the class version."
@@ -202,42 +212,31 @@
     {
       "type": "exit",
       "block": 4,
-      "heading": "Final reflection",
-      "intro": "Three lines, on paper or in the LMS.",
+      "heading": "Exit ticket",
+      "intro": "One Revision. For your own capstone toolkit.",
       "items": [
         {
-          "label": "Keep",
-          "prompt": "One allocation you are confident you will keep."
+          "label": "Weakest phase",
+          "prompt": "Where is your allocation hardest to defend, and in which direction?"
         },
         {
-          "label": "Revisit",
-          "prompt": "One you expect to change, and what would trigger it."
+          "label": "Revision",
+          "prompt": "One change before you submit."
         },
         {
-          "label": "Week 1",
-          "prompt": "Oracle or partner? What is your answer now?"
+          "label": "Evidence",
+          "prompt": "What will you show next week to demonstrate proportionality?"
         }
       ],
-      "notes": "0:57–0:59."
+      "notes": "0:50–0:57."
     },
     {
       "type": "bridge",
       "block": 4,
-      "label": "This course is a draft too",
-      "text": "Which week should change most, and how?",
-      "next": "End-of-course survey; audit the course's own development record",
-      "notes": "0:59–1:00. Feedback that changes the next edition is credited in its changelog."
-    },
-    {
-      "type": "sources",
-      "heading": "Sources",
-      "items": [
-        "METR. \"Measuring AI Ability to Complete Long Tasks.\" 2025; Time Horizon 1.1 updates, 2026 (secondary summaries).",
-        "Kokotajlo et al. \"AI 2027.\" April 2025.",
-        "Narayanan and Kapoor. \"AI as Normal Technology.\" Knight First Amendment Institute, April 2025.",
-        "Kapoor, Narayanan, Kokotajlo, Lifland et al. \"Common Ground.\" Asterisk, November 2025."
-      ],
-      "notes": "Reference slide."
+      "label": "Next week",
+      "text": "Why is your workflow proportional, and what would change your answer in five years?",
+      "next": "Week 12: Capstone Portfolio Defense & Future Horizons",
+      "notes": "0:57–1:00. Assign: opening of 'AI as Normal Technology', summary of 'AI 2027', and their joint 'Common Ground' article."
     }
   ]
 }

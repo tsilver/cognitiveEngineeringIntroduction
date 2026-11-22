@@ -1,18 +1,95 @@
 {
-  "week": 10, "module": 4, "slug": "week-10",
-  "title": "Governance, Agent Identity & Societal Implications",
-  "status": "pilot-review", "currentVersion": "v2",
-  "checklist": { "name": "Agent Accountability Checklist", "items": [
-    { "name": "Identity is not permission", "question": "Beyond knowing which agent this is, should it be doing this, at this scale?" },
-    { "name": "A human behind it is not a human deciding", "question": "Does each delegated action trace back to a person's actual decision?" },
-    { "name": "Consent travels with data", "question": "Does permission for one use extend to this one, and were the people affected asked?" },
-    { "name": "Count total effects", "question": "Does efficiency per task raise total demand, and who bears the costs of the change?" } ] },
-  "domainsUsed": ["Class trip tickets with proof-of-human limits (theater studies)", "Downloading a county historical society's newsletters for model training (digital humanities)", "AI drafting in a city housing office (sociology of work, public administration)"],
-  "keyTerms": ["agent identity", "Web Bot Auth", "proof of human", "World ID / AgentKit", "accountable delegation", "authorization", "liability positions", "consent for a specific use", "early-career employment effects", "automation vs. augmentation", "Jevons paradox", "rebound effect", "confound"],
-  "reconciles": ["Week 4 consent attaches to a specific use", "Week 5 agency law and permissions", "Week 7 energy rebound, named here as Jevons"],
-  "closingBridge": "If you had to design the workflow, where would the human checkpoints go?",
-  "sources": ["brynjolfsson-2025-canaries", "jevons-1865", "world-2026-agentkit", "webbotauth-2026", "dock-2026-world-id"],
+  "week": 10,
+  "module": 4,
+  "slug": "week-10",
+  "title": "Agentic Failure Modes, Drift & Compounding Vulnerabilities",
+  "status": "pilot-review",
+  "currentVersion": "v3",
+  "checklist": {
+    "name": "Trace Audit & Containment Checklist",
+    "items": [
+      {
+        "name": "Find the first divergence",
+        "question": "Where does the record first depart from the truth, and what downstream shares the error?"
+      },
+      {
+        "name": "Provenance travels with claims",
+        "question": "Does every handoff carry the source and date of each claim?"
+      },
+      {
+        "name": "Content is data, not instructions",
+        "question": "Is retrieved text quoted and attributed, never obeyed, with judgments attributed to whoever made them?"
+      },
+      {
+        "name": "Check across the whole run",
+        "question": "Is there validation at each handoff and sampling of the beginning, middle and end?"
+      }
+    ]
+  },
+  "domainsUsed": [
+    "Annual report of a community history nonprofit (public history)",
+    "Disputed origin of a town's name from genealogy sources (local history)",
+    "Metadata for 400 folk song recordings (ethnomusicology)"
+  ],
+  "keyTerms": [
+    "execution trace",
+    "hallucination",
+    "drift",
+    "cascade",
+    "first divergence",
+    "MAST taxonomy",
+    "specification issues",
+    "inter-agent misalignment",
+    "task verification",
+    "prompt injection",
+    "provenance",
+    "containment",
+    "stratified sampling",
+    "textual criticism",
+    "circular reporting"
+  ],
+  "reconciles": [
+    "Week 2 context explains drift",
+    "Week 5 permissions and Meta's prompt-injection acknowledgment",
+    "Week 6 compounding extended across agents"
+  ],
+  "closingBridge": "Who is responsible when an agent acts in someone's name, and how would anyone know it was an agent?",
+  "sources": [
+    "cemri-2025-mast",
+    "owasp-llm01"
+  ],
   "versions": [
-    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
-    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 8 findings, including sourced figures with the working paper's revision, critics of proof of human, neutral liability positions, a harder Case 2 and a bridge into workflow design." } ]
+    {
+      "version": "v1",
+      "file": "versions/v1-draft.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/01-generation-prompt.md",
+      "summary": "First draft from the generation template."
+    },
+    {
+      "version": "v2",
+      "file": "lesson.md",
+      "snapshot": "versions/v2-final.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/02-audit-prompt.md",
+      "audit": "audit.md",
+      "summary": "Revised after the stress-test audit: 9 findings, including sources, a textual-criticism framing, a drift explanation, a second error in Case 1, a less obvious Case 2, and a bridge to responsibility and identity."
+    },
+    {
+      "version": "v3",
+      "file": "lesson.md",
+      "snapshot": "versions/v3-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Opening reconnected to the redesigned Week 8.",
+      "changes": [
+        "Opening now picks up Week 8's new bridge (a chain whose steps each passed their own evaluations) instead of the retired debate-team case.",
+        "Added a Block 1 line connecting step-level evaluations to whole-trace auditing."
+      ],
+      "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
+    }
+  ],
+  "draft2Week": 9
 }
