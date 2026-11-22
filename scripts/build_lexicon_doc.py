@@ -19,7 +19,7 @@ def write(name, md):  # same styling as scripts/build_docs.py
 
 
 lex = json.loads((ROOT / "content/lexicon/lexicon.json").read_text())
-cnt = json.loads((ROOT / "build/lexicon-counts.json").read_text())
+cnt = json.loads((ROOT / "content/lexicon/draft-2-baseline-counts.json").read_text())  # Draft 2 baseline, saved 2026-11-22
 counts, grades = cnt["counts"], cnt["grades"]
 T = lex["terms"]
 n = lambda e: counts[str(e["id"])]["total"]
@@ -29,10 +29,11 @@ cell = lambda s: (s or "").replace("|", "\\|")
 TITLES = lex["draft3Plan"]
 
 md = [
-    "# Course Word List: Proposal for Review",
+    "# Course Word List" + (": Approved" if lex.get("status") == "approved" else ": Proposal for Review"),
     "",
-    f"Cognitive Engineering I, Wilmington College Honors. Edition 2026-draft-3 (Honors, 15 weeks). Proposed {lex['asOf']}.",
+    f"Cognitive Engineering I, Wilmington College Honors. Edition 2026-draft-3 (Honors, 15 weeks). Proposed {lex['asOf']}" + ("; approved 2026-11-22." if lex.get("status") == "approved" else "."),
     "",
+    ("**How to use this list.** This is the approved course word list. Every lesson, slide, handout and the syllabus in Draft 3 follow it, and the build checks against it. To change a term, comment here or edit content/lexicon/lexicon.json. Draft 2 stays unchanged as the base for the advanced version." if lex.get("status") == "approved" else "") or
     "**How to review.** Comment on any row, or type your change into it. Every row in Sections 2 and 3 is a proposal. "
     "Section 1 needs a decision from you. Once you sign off, this list becomes the rule for every lesson, slide, handout and the syllabus in Draft 3, "
     "and the build checks against it. Draft 2 stays unchanged as the base for the advanced version.",
@@ -55,10 +56,15 @@ md = [
     "",
 ] + [f"{i}. {r}" for i, r in enumerate(lex["styleRules"], 1)] + [""]
 
-md += ["## 1. Your call", "", "| Term | Recommendation | Alternative | Uses in Draft 2 |", "|---|---|---|---|"]
-for e in [e for e in T if e["status"] == "decide"]:
-    md.append(f"| **{cell(e['term'])}** (Week {e['taughtWeek']}) | {cell(e['note'])} Definition: *{cell(e['definition'])}* | \"{cell(e['plain'])}\" | {n(e)} |")
-md += ["", "Already decided (2026-11-22): **audit** stays and is defined in Week 1.", ""]
+if lex.get("status") == "approved":
+    md += ["## 1. Decisions", "", f"Approved {lex['approved']}.", "",
+           "- **audit** stays, defined in Week 1.",
+           "- **productive friction**, **apparent authority** and **provenance** stay, each defined where it is taught (the instructor accepted the recommendation to keep all three).", ""]
+else:
+    md += ["## 1. Your call", "", "| Term | Recommendation | Alternative | Uses in Draft 2 |", "|---|---|---|---|"]
+    for e in [e for e in T if e["status"] == "decide"]:
+        md.append(f"| **{cell(e['term'])}** (Week {e['taughtWeek']}) | {cell(e['note'])} Definition: *{cell(e['definition'])}* | \"{cell(e['plain'])}\" | {n(e)} |")
+    md += ["", "Already decided (2026-11-22): **audit** stays and is defined in Week 1.", ""]
 
 md += ["## 2. Replace with plain wording", "", "| Taught in (first seen) | Current term | Use instead | Uses | Note |", "|---|---|---|---|---|"]
 for e in sorted([e for e in T if e["status"] == "replace"], key=lambda e: (e["taughtWeek"], e["id"])):
@@ -81,11 +87,11 @@ md += [""]
 
 md += ["## 5. Draft 3 schedule (agreed 2026-11-22)", ""] + [f"- {s}" for s in TITLES["schedule"]] + [""]
 
-md += ["## 6. After you sign off", "",
-       "1. Mark the list approved; the build then fails on any replaced term in Draft 3 student material.",
-       "2. Rewrite the syllabus and Weeks 1–8 in plain language, using the same two-step generate-and-critique process, with a plain-language check added to the critique.",
-       "3. Write the new Week 9 (Run Your Evaluation) and Week 13 (Workshop and Oral Exam Prep), rework Weeks 10–12, and design the oral defense for Weeks 14–15.",
-       "4. Publish the materials to \"Edition 2026-draft-3 – Honors 15-week (created 2026-11-22)\", the folder that holds this word list.",
+md += ["## 6. " + ("Status" if lex.get("status") == "approved" else "After you sign off"), "",
+       ("The list is approved. All Draft 3 student material passes the check (scripts/lint_lexicon.py --strict): 0 replaced terms in the syllabus and all 15 weeks. "
+        "Uses in the tables above are Draft 2 counts, kept as the baseline. New terms are added to content/lexicon/lexicon.json and, for students, to the Course Lexicon."
+        if lex.get("status") == "approved" else
+        "1. Mark the list approved; the build then fails on any replaced term in Draft 3 student material.\n2. Rewrite the syllabus and the weeks in plain language.\n3. Publish to the Draft 3 folder."),
        ""]
 
 write("lexicon-review", "\n".join(md) + "\n")

@@ -3,198 +3,114 @@
     "1": {
       "term": "Cognitive Engineering",
       "status": "keep",
-      "total": 21,
+      "total": 14,
       "where": {
-        "syllabus": 6,
+        "syllabus": 3,
         "week-01 lesson": 8,
-        "week-01 slides": 3,
-        "week-10 slides": 1,
-        "week-11 lesson": 2,
-        "week-11 slides": 1
+        "week-01 slides": 3
       }
     },
     "2": {
       "term": "task-proportional cognitive partner",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "syllabus": 2,
-        "week-01 lesson": 3
-      }
+      "total": 0,
+      "where": {}
     },
     "3": {
       "term": "oracle (AI as oracle)",
       "status": "keep",
-      "total": 11,
+      "total": 15,
       "where": {
         "syllabus": 2,
         "week-01 lesson": 6,
         "week-01 slides": 1,
-        "week-12 lesson": 1,
-        "week-12 slides": 1
+        "week-15 lesson": 4,
+        "week-15 slides": 2
       }
     },
     "4": {
       "term": "cognitive / compute proportionality",
       "status": "replace",
-      "total": 63,
-      "where": {
-        "syllabus": 7,
-        "week-01 lesson": 11,
-        "week-01 slides": 3,
-        "week-06 lesson": 3,
-        "week-06 slides": 2,
-        "week-07 lesson": 11,
-        "week-07 slides": 8,
-        "week-08 lesson": 3,
-        "week-08 slides": 2,
-        "week-11 lesson": 6,
-        "week-11 slides": 4,
-        "week-12 lesson": 2,
-        "week-12 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "5": {
       "term": "agency (losses of agency)",
       "status": "replace",
-      "total": 11,
-      "where": {
-        "syllabus": 2,
-        "week-01 lesson": 1,
-        "week-01 slides": 1,
-        "week-10 lesson": 1,
-        "week-10 slides": 1,
-        "week-12 lesson": 3,
-        "week-12 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "6": {
       "term": "allocation / allocate",
       "status": "replace",
-      "total": 31,
-      "where": {
-        "syllabus": 1,
-        "week-01 lesson": 2,
-        "week-01 slides": 1,
-        "week-11 lesson": 10,
-        "week-11 slides": 7,
-        "week-12 lesson": 5,
-        "week-12 slides": 5
-      }
+      "total": 0,
+      "where": {}
     },
     "7": {
       "term": "computation vs. human judgment",
       "status": "replace",
-      "total": 24,
-      "where": {
-        "syllabus": 2,
-        "week-01 lesson": 4,
-        "week-01 slides": 2,
-        "week-02 lesson": 1,
-        "week-06 lesson": 2,
-        "week-06 slides": 1,
-        "week-07 lesson": 6,
-        "week-07 slides": 4,
-        "week-11 lesson": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "8": {
       "term": "human-only phase / engineered compute phase",
       "status": "replace",
-      "total": 6,
-      "where": {
-        "week-01 lesson": 2,
-        "week-01 slides": 2,
-        "week-11 lesson": 1,
-        "week-12 lesson": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "9": {
       "term": "productive friction",
-      "status": "decide",
-      "total": 4,
+      "status": "keep",
+      "total": 6,
       "where": {
-        "week-01 lesson": 1,
-        "week-01 slides": 2,
+        "week-01 lesson": 2,
+        "week-01 slides": 3,
         "week-07 slides": 1
       }
     },
     "10": {
       "term": "audit",
       "status": "keep",
-      "total": 73,
+      "total": 28,
       "where": {
-        "syllabus": 7,
-        "week-01 lesson": 6,
-        "week-01 slides": 3,
-        "week-02 lesson": 1,
-        "week-03 lesson": 1,
-        "week-04 lesson": 1,
-        "week-05 lesson": 1,
-        "week-06 lesson": 2,
-        "week-07 lesson": 1,
-        "week-08 lesson": 2,
-        "week-09 lesson": 11,
-        "week-09 slides": 5,
-        "week-10 lesson": 4,
-        "week-10 slides": 1,
-        "week-11 lesson": 12,
-        "week-11 slides": 6,
-        "week-12 lesson": 5,
-        "week-12 slides": 4
+        "syllabus": 2,
+        "week-01 lesson": 2,
+        "week-01 slides": 1,
+        "week-11 lesson": 1,
+        "week-12 lesson": 10,
+        "week-12 slides": 7,
+        "week-13 lesson": 2,
+        "week-13 slides": 1,
+        "week-15 lesson": 2
       }
     },
     "11": {
       "term": "delegate / hand off",
       "status": "keep",
-      "total": 41,
-      "where": {
-        "syllabus": 2,
-        "week-01 lesson": 2,
-        "week-01 slides": 1,
-        "week-05 lesson": 9,
-        "week-05 slides": 5,
-        "week-07 lesson": 2,
-        "week-07 slides": 2,
-        "week-10 lesson": 6,
-        "week-10 slides": 2,
-        "week-11 lesson": 4,
-        "week-11 slides": 2,
-        "week-12 lesson": 4
-      }
+      "total": 0,
+      "where": {}
     },
     "12": {
       "term": "negative constraints",
       "status": "replace",
-      "total": 6,
-      "where": {
-        "week-01 lesson": 2,
-        "week-01 slides": 3,
-        "week-03 lesson": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "13": {
       "term": "statistical token generation / next-token prediction",
       "status": "replace",
-      "total": 14,
-      "where": {
-        "syllabus": 2,
-        "week-01 lesson": 6,
-        "week-01 slides": 3,
-        "week-02 lesson": 2,
-        "week-02 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "14": {
       "term": "token",
       "status": "keep",
-      "total": 43,
+      "total": 31,
       "where": {
-        "syllabus": 4,
-        "week-01 lesson": 8,
-        "week-01 slides": 4,
+        "syllabus": 3,
+        "week-01 lesson": 2,
         "week-02 lesson": 14,
-        "week-02 slides": 7,
+        "week-02 slides": 6,
         "week-04 lesson": 2,
         "week-04 slides": 2,
         "week-07 lesson": 1,
@@ -204,32 +120,30 @@
     "15": {
       "term": "context window",
       "status": "keep",
-      "total": 6,
+      "total": 15,
       "where": {
         "syllabus": 1,
-        "week-01 lesson": 1,
-        "week-02 lesson": 3,
-        "week-02 slides": 1
+        "week-02 lesson": 6,
+        "week-02 slides": 3,
+        "week-06 lesson": 1,
+        "week-06 slides": 1,
+        "week-10 lesson": 1,
+        "week-10 slides": 1,
+        "week-12 lesson": 1
       }
     },
     "16": {
       "term": "context budget / context economics",
       "status": "replace",
-      "total": 12,
-      "where": {
-        "syllabus": 1,
-        "week-01 slides": 1,
-        "week-02 lesson": 7,
-        "week-02 slides": 3
-      }
+      "total": 0,
+      "where": {}
     },
     "17": {
       "term": "attention",
       "status": "keep",
-      "total": 7,
+      "total": 6,
       "where": {
         "syllabus": 1,
-        "week-01 lesson": 1,
         "week-02 lesson": 3,
         "week-02 slides": 2
       }
@@ -237,66 +151,44 @@
     "18": {
       "term": "position effects",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "week-02 lesson": 2,
-        "week-02 slides": 1,
-        "week-03 lesson": 1,
-        "week-03 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "19": {
       "term": "probability hazard / the probable vs. the particular",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "week-02 lesson": 2,
-        "week-02 slides": 3
-      }
+      "total": 0,
+      "where": {}
     },
     "20": {
       "term": "pretraining scale",
       "status": "replace",
-      "total": 2,
-      "where": {
-        "syllabus": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "21": {
       "term": "inference scaling / test-time reasoning / extended reasoning",
       "status": "replace",
-      "total": 20,
-      "where": {
-        "syllabus": 3,
-        "week-01 slides": 1,
-        "week-02 lesson": 5,
-        "week-02 slides": 3,
-        "week-07 lesson": 4,
-        "week-07 slides": 2,
-        "week-08 lesson": 1,
-        "week-08 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "22": {
       "term": "hallucination",
       "status": "keep",
-      "total": 4,
+      "total": 7,
       "where": {
         "syllabus": 1,
-        "week-09 lesson": 2,
-        "week-09 slides": 1
+        "week-02 lesson": 2,
+        "week-02 slides": 1,
+        "week-10 lesson": 2,
+        "week-10 slides": 1
       }
     },
     "23": {
       "term": "prompt / prompt engineering",
       "status": "keep",
-      "total": 7,
-      "where": {
-        "syllabus": 1,
-        "week-02 slides": 1,
-        "week-03 lesson": 3,
-        "week-03 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "24": {
       "term": "system prompt",
@@ -311,152 +203,89 @@
     "25": {
       "term": "harness / system harness",
       "status": "replace",
-      "total": 36,
-      "where": {
-        "syllabus": 1,
-        "week-02 slides": 1,
-        "week-03 lesson": 12,
-        "week-03 slides": 7,
-        "week-04 lesson": 1,
-        "week-04 slides": 2,
-        "week-05 lesson": 1,
-        "week-05 slides": 1,
-        "week-08 lesson": 1,
-        "week-08 slides": 1,
-        "week-11 lesson": 2,
-        "week-11 slides": 2,
-        "week-12 lesson": 2,
-        "week-12 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "26": {
       "term": "few-shot examples",
       "status": "replace",
-      "total": 2,
-      "where": {
-        "week-03 lesson": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "27": {
       "term": "structured outputs / tagged sections",
       "status": "replace",
-      "total": 11,
-      "where": {
-        "syllabus": 2,
-        "week-03 lesson": 7,
-        "week-03 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "28": {
       "term": "intermediate validation / intermediate work",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "syllabus": 2,
-        "week-02 lesson": 1,
-        "week-02 slides": 1,
-        "week-03 lesson": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "29": {
       "term": "inspectable",
       "status": "replace",
-      "total": 2,
-      "where": {
-        "syllabus": 1,
-        "week-11 lesson": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "30": {
       "term": "constrain",
       "status": "replace",
-      "total": 28,
-      "where": {
-        "syllabus": 5,
-        "week-01 lesson": 5,
-        "week-01 slides": 6,
-        "week-02 lesson": 1,
-        "week-03 lesson": 3,
-        "week-04 lesson": 1,
-        "week-08 lesson": 4,
-        "week-08 slides": 3
-      }
+      "total": 0,
+      "where": {}
     },
     "31": {
       "term": "closed model",
       "status": "keep",
-      "total": 4,
+      "total": 8,
       "where": {
         "syllabus": 1,
         "week-03 lesson": 1,
-        "week-04 lesson": 2
+        "week-04 lesson": 4,
+        "week-04 slides": 2
       }
     },
     "32": {
       "term": "open-weights model",
       "status": "keep",
-      "total": 31,
+      "total": 2,
       "where": {
-        "syllabus": 4,
-        "week-03 lesson": 1,
-        "week-03 slides": 1,
-        "week-04 lesson": 11,
-        "week-04 slides": 5,
-        "week-07 lesson": 1,
-        "week-08 lesson": 6,
-        "week-08 slides": 2
+        "week-04 lesson": 1,
+        "week-04 slides": 1
       }
     },
     "33": {
       "term": "weights",
       "status": "keep",
-      "total": 53,
+      "total": 13,
       "where": {
-        "syllabus": 4,
-        "week-01 lesson": 2,
+        "week-01 lesson": 1,
         "week-02 slides": 1,
-        "week-03 lesson": 1,
-        "week-03 slides": 1,
-        "week-04 lesson": 19,
-        "week-04 slides": 13,
-        "week-07 lesson": 1,
-        "week-08 lesson": 6,
-        "week-08 slides": 5
+        "week-04 lesson": 5,
+        "week-04 slides": 6
       }
     },
     "34": {
       "term": "local inference / local execution",
       "status": "replace",
-      "total": 12,
-      "where": {
-        "syllabus": 2,
-        "week-01 slides": 1,
-        "week-02 lesson": 3,
-        "week-02 slides": 1,
-        "week-04 lesson": 3,
-        "week-04 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "35": {
       "term": "infrastructure",
       "status": "replace",
-      "total": 7,
-      "where": {
-        "syllabus": 1,
-        "week-03 slides": 1,
-        "week-04 lesson": 2,
-        "week-04 slides": 1,
-        "week-08 lesson": 1,
-        "week-08 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "36": {
       "term": "quantization",
       "status": "keep",
-      "total": 5,
+      "total": 3,
       "where": {
-        "week-04 lesson": 3,
-        "week-04 slides": 2
+        "week-04 lesson": 2,
+        "week-04 slides": 1
       }
     },
     "37": {
@@ -478,186 +307,109 @@
     "39": {
       "term": "agent",
       "status": "keep",
-      "total": 206,
+      "total": 247,
       "where": {
-        "syllabus": 18,
+        "syllabus": 22,
         "week-01 lesson": 2,
-        "week-04 lesson": 2,
-        "week-04 slides": 1,
-        "week-05 lesson": 34,
-        "week-05 slides": 11,
-        "week-06 lesson": 8,
-        "week-06 slides": 3,
-        "week-07 lesson": 3,
-        "week-07 slides": 1,
-        "week-08 lesson": 2,
-        "week-08 slides": 1,
-        "week-09 lesson": 32,
-        "week-09 slides": 22,
-        "week-10 lesson": 33,
-        "week-10 slides": 19,
-        "week-11 lesson": 7,
-        "week-11 slides": 5,
-        "week-12 lesson": 1,
-        "week-12 slides": 1
+        "week-04 lesson": 3,
+        "week-04 slides": 2,
+        "week-05 lesson": 46,
+        "week-05 slides": 18,
+        "week-06 lesson": 9,
+        "week-06 slides": 4,
+        "week-07 lesson": 4,
+        "week-07 slides": 2,
+        "week-09 lesson": 3,
+        "week-09 slides": 2,
+        "week-10 lesson": 42,
+        "week-10 slides": 24,
+        "week-11 lesson": 30,
+        "week-11 slides": 18,
+        "week-12 lesson": 8,
+        "week-12 slides": 5,
+        "week-13 lesson": 1,
+        "week-13 slides": 2
       }
     },
     "40": {
       "term": "agentic",
       "status": "replace",
-      "total": 17,
-      "where": {
-        "syllabus": 4,
-        "week-05 slides": 1,
-        "week-06 lesson": 2,
-        "week-06 slides": 1,
-        "week-07 lesson": 2,
-        "week-07 slides": 1,
-        "week-08 slides": 1,
-        "week-09 lesson": 3,
-        "week-09 slides": 1,
-        "week-10 lesson": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "41": {
       "term": "permission model",
       "status": "replace",
-      "total": 10,
-      "where": {
-        "syllabus": 1,
-        "week-05 lesson": 6,
-        "week-05 slides": 2,
-        "week-10 lesson": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "42": {
       "term": "approval rule / mandatory approval / independent gate",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "syllabus": 1,
-        "week-05 lesson": 2,
-        "week-05 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "43": {
       "term": "standing delegation",
       "status": "replace",
-      "total": 4,
-      "where": {
-        "week-05 lesson": 3,
-        "week-05 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "44": {
       "term": "apparent authority",
-      "status": "decide",
-      "total": 2,
+      "status": "keep",
+      "total": 4,
       "where": {
         "week-05 lesson": 1,
-        "week-05 slides": 1
+        "week-05 slides": 1,
+        "week-11 lesson": 1,
+        "week-11 slides": 1
       }
     },
     "45": {
       "term": "orchestration",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "syllabus": 1,
-        "week-05 slides": 1,
-        "week-06 lesson": 2,
-        "week-06 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "46": {
       "term": "generator\u2013critic\u2013refiner loop",
       "status": "replace",
-      "total": 15,
-      "where": {
-        "syllabus": 1,
-        "week-06 lesson": 9,
-        "week-06 slides": 5
-      }
+      "total": 0,
+      "where": {}
     },
     "47": {
       "term": "self-correction / self-improving feedback loop",
       "status": "replace",
-      "total": 26,
-      "where": {
-        "syllabus": 5,
-        "week-01 lesson": 1,
-        "week-04 slides": 1,
-        "week-05 slides": 3,
-        "week-06 lesson": 9,
-        "week-06 slides": 6,
-        "week-11 lesson": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "48": {
       "term": "tool calls",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "week-06 lesson": 3,
-        "week-06 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "49": {
       "term": "grounding / external grounding",
       "status": "replace",
-      "total": 7,
-      "where": {
-        "week-02 lesson": 1,
-        "week-02 slides": 1,
-        "week-06 lesson": 2,
-        "week-06 slides": 3
-      }
+      "total": 0,
+      "where": {}
     },
     "50": {
       "term": "proxy optimization",
       "status": "replace",
-      "total": 2,
-      "where": {
-        "week-06 lesson": 1,
-        "week-06 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "51": {
       "term": "compounding",
       "status": "replace",
-      "total": 8,
-      "where": {
-        "syllabus": 1,
-        "week-06 lesson": 1,
-        "week-06 slides": 1,
-        "week-08 slides": 1,
-        "week-09 lesson": 3,
-        "week-09 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "52": {
       "term": "Green AI / Red AI",
-      "status": "keep",
-      "total": 14,
-      "where": {
-        "syllabus": 1,
-        "week-06 slides": 1,
-        "week-07 lesson": 8,
-        "week-07 slides": 4
-      }
-    },
-    "53": {
-      "term": "carbon intensity / Software Carbon Intensity",
-      "status": "replace",
-      "total": 8,
-      "where": {
-        "syllabus": 1,
-        "week-07 lesson": 5,
-        "week-07 slides": 2
-      }
-    },
-    "54": {
-      "term": "multiplier",
       "status": "keep",
       "total": 8,
       "where": {
@@ -665,95 +417,85 @@
         "week-07 slides": 3
       }
     },
+    "53": {
+      "term": "carbon intensity / Software Carbon Intensity",
+      "status": "replace",
+      "total": 0,
+      "where": {}
+    },
+    "54": {
+      "term": "multiplier",
+      "status": "keep",
+      "total": 7,
+      "where": {
+        "week-07 lesson": 4,
+        "week-07 slides": 3
+      }
+    },
     "55": {
       "term": "smallest adequate tool / model",
       "status": "replace",
-      "total": 21,
-      "where": {
-        "syllabus": 2,
-        "week-07 lesson": 6,
-        "week-07 slides": 4,
-        "week-08 lesson": 4,
-        "week-11 lesson": 1,
-        "week-11 slides": 1,
-        "week-12 lesson": 1,
-        "week-12 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "56": {
       "term": "brute-force scaling",
       "status": "replace",
-      "total": 1,
-      "where": {
-        "syllabus": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "57": {
       "term": "evaluation (eval)",
       "status": "keep",
-      "total": 47,
+      "total": 52,
       "where": {
-        "syllabus": 5,
-        "week-07 lesson": 4,
-        "week-07 slides": 1,
-        "week-08 lesson": 14,
-        "week-08 slides": 7,
-        "week-09 lesson": 3,
-        "week-09 slides": 1,
-        "week-11 lesson": 2,
-        "week-11 slides": 2,
-        "week-12 lesson": 3,
-        "week-12 slides": 5
+        "syllabus": 7,
+        "week-07 lesson": 2,
+        "week-08 lesson": 12,
+        "week-08 slides": 6,
+        "week-09 lesson": 13,
+        "week-09 slides": 3,
+        "week-10 lesson": 1,
+        "week-10 slides": 1,
+        "week-12 lesson": 1,
+        "week-12 slides": 2,
+        "week-13 lesson": 2,
+        "week-13 slides": 2
       }
     },
     "58": {
       "term": "benchmark / leaderboard",
       "status": "keep",
-      "total": 27,
+      "total": 23,
       "where": {
         "syllabus": 1,
-        "week-04 lesson": 1,
-        "week-04 slides": 1,
-        "week-08 lesson": 16,
-        "week-08 slides": 8
+        "week-08 lesson": 13,
+        "week-08 slides": 9
       }
     },
     "59": {
       "term": "threshold",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "week-08 lesson": 2,
-        "week-08 slides": 3
-      }
+      "total": 0,
+      "where": {}
     },
     "60": {
       "term": "judge model / LLM-as-judge",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "syllabus": 1,
-        "week-08 lesson": 3,
-        "week-08 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "61": {
       "term": "self-preference bias",
       "status": "replace",
-      "total": 2,
-      "where": {
-        "week-08 lesson": 1,
-        "week-08 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "62": {
       "term": "data jurisdiction",
       "status": "replace",
-      "total": 2,
-      "where": {
-        "syllabus": 1,
-        "week-08 lesson": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "63": {
       "term": "license (model license)",
@@ -761,35 +503,28 @@
       "total": 20,
       "where": {
         "syllabus": 1,
-        "week-04 lesson": 8,
+        "week-04 lesson": 7,
         "week-04 slides": 5,
         "week-07 lesson": 1,
-        "week-08 lesson": 4,
+        "week-08 lesson": 5,
         "week-08 slides": 1
       }
     },
     "64": {
       "term": "failure mode",
       "status": "replace",
-      "total": 8,
-      "where": {
-        "syllabus": 2,
-        "week-01 lesson": 1,
-        "week-08 slides": 1,
-        "week-09 lesson": 3,
-        "week-09 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "65": {
       "term": "drift",
       "status": "keep",
-      "total": 13,
+      "total": 8,
       "where": {
-        "syllabus": 2,
+        "syllabus": 1,
         "week-02 slides": 1,
-        "week-08 slides": 1,
-        "week-09 lesson": 6,
-        "week-09 slides": 3
+        "week-10 lesson": 4,
+        "week-10 slides": 2
       }
     },
     "66": {
@@ -798,79 +533,61 @@
       "total": 4,
       "where": {
         "syllabus": 1,
-        "week-09 lesson": 2,
-        "week-09 slides": 1
+        "week-10 lesson": 2,
+        "week-10 slides": 1
       }
     },
     "67": {
       "term": "compounding vulnerabilities",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "syllabus": 1,
-        "week-08 slides": 1,
-        "week-09 lesson": 2,
-        "week-09 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "68": {
       "term": "execution trace",
       "status": "keep",
-      "total": 36,
+      "total": 27,
       "where": {
-        "syllabus": 3,
-        "week-08 lesson": 1,
-        "week-09 lesson": 19,
-        "week-09 slides": 9,
-        "week-10 lesson": 1,
-        "week-10 slides": 2,
-        "week-11 lesson": 1
+        "syllabus": 1,
+        "week-10 lesson": 15,
+        "week-10 slides": 7,
+        "week-11 lesson": 1,
+        "week-11 slides": 2,
+        "week-12 lesson": 1
       }
     },
     "69": {
       "term": "root error / first divergence",
       "status": "replace",
-      "total": 7,
-      "where": {
-        "syllabus": 1,
-        "week-09 lesson": 3,
-        "week-09 slides": 3
-      }
+      "total": 0,
+      "where": {}
     },
     "70": {
       "term": "containment",
       "status": "replace",
-      "total": 13,
-      "where": {
-        "syllabus": 1,
-        "week-09 lesson": 7,
-        "week-09 slides": 4,
-        "week-11 lesson": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "71": {
       "term": "prompt injection",
       "status": "keep",
-      "total": 10,
+      "total": 6,
       "where": {
-        "week-05 lesson": 2,
-        "week-09 lesson": 5,
-        "week-09 slides": 3
+        "week-05 lesson": 1,
+        "week-10 lesson": 3,
+        "week-10 slides": 2
       }
     },
     "72": {
       "term": "provenance",
-      "status": "decide",
-      "total": 17,
+      "status": "keep",
+      "total": 7,
       "where": {
         "week-03 lesson": 1,
         "week-03 slides": 1,
-        "week-09 lesson": 3,
-        "week-09 slides": 3,
-        "week-11 lesson": 2,
-        "week-11 slides": 3,
-        "week-12 lesson": 2,
-        "week-12 slides": 2
+        "week-10 lesson": 2,
+        "week-10 slides": 2,
+        "week-12 slides": 1
       }
     },
     "73": {
@@ -878,189 +595,149 @@
       "status": "keep",
       "total": 2,
       "where": {
-        "week-09 lesson": 1,
-        "week-09 slides": 1
+        "week-10 lesson": 1,
+        "week-10 slides": 1
       }
     },
     "74": {
       "term": "governance",
       "status": "keep",
-      "total": 14,
+      "total": 2,
       "where": {
-        "syllabus": 3,
-        "week-01 lesson": 1,
-        "week-05 lesson": 1,
-        "week-09 lesson": 2,
-        "week-09 slides": 2,
-        "week-10 lesson": 3,
-        "week-10 slides": 2
+        "week-11 lesson": 1,
+        "week-11 slides": 1
       }
     },
     "75": {
       "term": "agent identity / agent attribution",
       "status": "replace",
-      "total": 12,
-      "where": {
-        "syllabus": 3,
-        "week-01 lesson": 1,
-        "week-04 lesson": 1,
-        "week-09 lesson": 1,
-        "week-09 slides": 1,
-        "week-10 lesson": 4,
-        "week-10 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "76": {
       "term": "proof-of-human",
       "status": "keep",
-      "total": 2,
+      "total": 1,
       "where": {
-        "syllabus": 1,
-        "week-10 lesson": 1
+        "syllabus": 1
       }
     },
     "77": {
       "term": "Jevons paradox",
       "status": "keep",
-      "total": 8,
+      "total": 6,
       "where": {
         "syllabus": 1,
-        "week-10 lesson": 5,
-        "week-10 slides": 2
+        "week-11 lesson": 4,
+        "week-11 slides": 1
       }
     },
     "78": {
       "term": "societal implications",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "syllabus": 1,
-        "week-09 slides": 1,
-        "week-10 lesson": 2,
-        "week-10 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "79": {
       "term": "Deliberate (Cognitive Engineering) Workflow",
       "status": "replace",
-      "total": 5,
-      "where": {
-        "syllabus": 1,
-        "week-10 slides": 1,
-        "week-11 lesson": 2,
-        "week-11 slides": 1
-      }
+      "total": 0,
+      "where": {}
     },
     "80": {
       "term": "Deliberate AI Toolkit",
       "status": "keep",
-      "total": 3,
+      "total": 5,
       "where": {
         "syllabus": 2,
-        "week-12 lesson": 1
+        "week-01 lesson": 1,
+        "week-12 lesson": 1,
+        "week-14 lesson": 1
       }
     },
     "81": {
       "term": "human checkpoint",
       "status": "keep",
-      "total": 10,
+      "total": 8,
       "where": {
         "syllabus": 1,
-        "week-01 lesson": 1,
-        "week-01 slides": 1,
         "week-03 lesson": 1,
-        "week-09 lesson": 1,
-        "week-10 lesson": 2,
-        "week-10 slides": 1,
-        "week-11 lesson": 1,
-        "week-11 slides": 1
+        "week-03 slides": 1,
+        "week-11 lesson": 2,
+        "week-11 slides": 1,
+        "week-12 lesson": 1,
+        "week-12 slides": 1
       }
     },
     "82": {
       "term": "engineer the middle",
       "status": "replace",
-      "total": 3,
-      "where": {
-        "week-12 lesson": 1,
-        "week-12 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "83": {
       "term": "capability horizons / human cognitive agency",
       "status": "replace",
-      "total": 7,
-      "where": {
-        "syllabus": 2,
-        "week-12 lesson": 3,
-        "week-12 slides": 2
-      }
+      "total": 0,
+      "where": {}
     },
     "84": {
       "term": "oral defense / oral examination",
       "status": "keep",
-      "total": 0,
-      "where": {}
+      "total": 39,
+      "where": {
+        "syllabus": 6,
+        "week-12 lesson": 2,
+        "week-13 lesson": 8,
+        "week-13 slides": 4,
+        "week-14 lesson": 8,
+        "week-14 slides": 2,
+        "week-15 lesson": 7,
+        "week-15 slides": 2
+      }
     },
     "85": {
       "term": "peer examiner",
       "status": "keep",
-      "total": 0,
-      "where": {}
+      "total": 16,
+      "where": {
+        "syllabus": 3,
+        "week-12 lesson": 2,
+        "week-13 lesson": 4,
+        "week-13 slides": 1,
+        "week-14 lesson": 5,
+        "week-15 lesson": 1
+      }
     },
     "86": {
       "term": "block names: Continuity, Framing & Norms / Applied Lab & Synthesis",
       "status": "replace",
-      "total": 56,
-      "where": {
-        "syllabus": 3,
-        "week-01 lesson": 3,
-        "week-02 lesson": 5,
-        "week-03 lesson": 5,
-        "week-04 lesson": 5,
-        "week-05 lesson": 5,
-        "week-06 lesson": 5,
-        "week-07 lesson": 5,
-        "week-08 lesson": 5,
-        "week-09 lesson": 5,
-        "week-10 lesson": 5,
-        "week-11 lesson": 5
-      }
+      "total": 0,
+      "where": {}
     },
     "87": {
       "term": "synthesis",
       "status": "replace",
-      "total": 38,
-      "where": {
-        "syllabus": 3,
-        "week-01 lesson": 3,
-        "week-02 lesson": 3,
-        "week-03 lesson": 3,
-        "week-04 lesson": 3,
-        "week-05 lesson": 3,
-        "week-06 lesson": 3,
-        "week-07 lesson": 3,
-        "week-08 lesson": 3,
-        "week-09 lesson": 3,
-        "week-10 lesson": 3,
-        "week-11 lesson": 3,
-        "week-11 slides": 1,
-        "week-12 slides": 1
-      }
+      "total": 0,
+      "where": {}
     }
   },
   "grades": {
-    "syllabus": 11.9,
-    "week-01 lesson": 13.8,
-    "week-02 lesson": 9.1,
-    "week-03 lesson": 9.1,
-    "week-04 lesson": 9.0,
-    "week-05 lesson": 8.8,
-    "week-06 lesson": 8.7,
-    "week-07 lesson": 9.7,
-    "week-08 lesson": 8.9,
-    "week-09 lesson": 9.6,
-    "week-10 lesson": 10.0,
-    "week-11 lesson": 10.1,
-    "week-12 lesson": 10.2
+    "syllabus": 8.5,
+    "week-01 lesson": 8.5,
+    "week-02 lesson": 8.0,
+    "week-03 lesson": 8.3,
+    "week-04 lesson": 7.4,
+    "week-05 lesson": 7.9,
+    "week-06 lesson": 8.0,
+    "week-07 lesson": 7.9,
+    "week-08 lesson": 8.1,
+    "week-09 lesson": 7.4,
+    "week-10 lesson": 8.1,
+    "week-11 lesson": 8.9,
+    "week-12 lesson": 8.9,
+    "week-13 lesson": 8.1,
+    "week-14 lesson": 10.4,
+    "week-15 lesson": 9.3
   }
 }

@@ -1,6 +1,6 @@
 # Week 7 Development Record
 
-Full record of how the current Week 7 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 07 Lesson Plan document.
+Full record of how the current Week 7 lesson was produced: every filled prompt (generation, audit and, from edition 2026-draft-3, the plain-language rewrite), the research notes, the audit findings and the latest draft before its audit. The final lesson is in the Week 07 Lesson Plan document.
 
 ## Prompt: 01-generation-prompt
 
@@ -45,6 +45,46 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 
 
 Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Prompt: 03-d3-rewrite-prompt
+
+
+You are revising one week of the 60-minute university lesson plan for "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts" for the Wilmington College Honors 15-week edition (2026-draft-3).
+
+#### Source
+- The current Instructor Guide for this week: content/weeks/week-07/lesson.md (edition 2026-draft-2, v3).
+- The course word list, approved by the instructor: content/lexicon/lexicon.json.
+- The Draft 3 syllabus: content/syllabus.md.
+
+#### What to change
+1. Rewrite all student-facing text in plain language: slides, handouts, cases, discussion questions, checklist and exit ticket. Follow the word list: use the plain wording for every "replace" term; define each "keep" term in plain words the first time it appears in the course, and gloss it if it appears before the week that teaches it.
+2. Follow the writing rules in the word list: one idea per sentence, about 25 words or fewer; no stacks of three or more nouns; verbs over nouns made from verbs.
+3. Instructor-only notes may keep a technical term once, in brackets, so the instructor can connect to the literature.
+4. Renumber every week reference for the 15-week schedule: Weeks 1-8 keep their numbers; Draft 2 Weeks 9, 10, 11 and 12 become Weeks 10, 11, 12 and 13; Week 9 (Run Your Evaluation) and Weeks 14-15 (Oral Defenses) are new.
+5. Use the plain block names: 1. Recap and Today's Question; 2. New Ideas; 3. Lab: Try It, Then Build a Checklist; 4. Exit Ticket and Next Week.
+
+#### What to keep
+- The four-block 60-minute structure and its timings, the three lab cases and their instructor key, the 3 pair-discussion questions, the 4-point checklist, the exit ticket and the closing bridge question.
+- Every fact, source and citation. Do not add new factual claims; if a sentence cannot be simplified without changing its meaning, keep the meaning.
+- Labels marking constructed artifacts as constructed for teaching.
+- The liberal arts depth: cross-disciplinary connections stay, in plain words.
+
+#### This week
+- **Week 7 (Draft 3): Using Only as Much AI as the Job Needs**
+- **Syllabus entry:** **Week 7. Using Only as Much AI as the Job Needs.** Matching model size and thinking time to the task; energy use and carbon per task. Goals: compare making models ever bigger with making them efficient; estimate the environmental cost of always-on agents. This week applies Week 1's right-sizing to computing power.
+- **Incoming bridge (from the previous week):** Was the computation proportional to what it gained?
+- **Week-specific changes:** Week 7 teaches Green AI / Red AI and multiplier; applies right-sizing to computing power. Replace 'compute proportionality', 'carbon intensity', 'smallest adequate', 'brute-force scaling'. Title 'Using Only as Much AI as the Job Needs'. Module 3 is now 'Right-Sizing and Choosing a Model' (Weeks 7-9). Bridge to Week 8 unchanged in substance. Vary which lab case is strongest.
+
+Output the complete revised Instructor Guide.
+
+
+## Prompt: 04-d3-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+[ADDED 2026-draft-3] Also check the draft against the approved course word list (content/lexicon/lexicon.json, checked by scripts/lint_lexicon.py): no replaced terms in student-facing text, kept terms defined at first use, and every week reference renumbered for the 15-week schedule.
 
 
 ## Research notes
@@ -93,114 +133,146 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 9. **The bridge is generic.** **Fix:** extend Case 3: the small local model in her pipeline is an open-weights model from a Chinese lab, and a committee member asks whether she should be using it. Close on whether it matters who built a model, and what different national strategies say AI is for.
 
 
-## First draft (v1)
+## Audit findings (Draft 3 plain-language rewrite)
 
 
-## Week 7: Compute Proportionality & "Green AI"
+## Week 7 audit (Draft 3)
+
+1. **Plain language: the standard's name.** The draft named the "Software Carbon Intensity (SCI) specification" in student text, against the word list ("keep the standard's name in instructor notes only"). **Fix:** Part 2C now calls it "an international standard (ISO/IEC 21031:2024)" that measures carbon per task, and an instructor note gives the name, since students will meet "SCI" in readings. The slide heading became "Carbon per task".
+2. **Obvious lab examples.** In Draft 2 the strongest design, the Tiered Pipeline, was Case 3. **Fix, made in the draft:** it is now Case 1 ("The Tiered Setup"); the Hymnal Index moves to Case 3. The bridge now builds on Case 1.
+3. **One term at two scales.** Draft 2 used "cognitive proportionality" and "compute proportionality". The word list makes both "right-sizing". The opening table now shows one word applied to thinking (Week 1) and to computing power (Week 7). This is clearer than two near-identical terms.
+4. **Renumbering.** The efficiency-versus-total-use pattern now points to Week 11 (Jevons paradox). Part 1 says Week 9 is where students run the test themselves.
+5. **Definitions.** "Multiplier" is defined with the word-list wording. "Green AI" and "Red AI" keep their names, with plain definitions.
+6. **Facts and sources.** All figures are unchanged, including the two secondary sources flagged to confirm before teaching. The Case 2 arithmetic (100,800 checks; about 30 kWh and about 393 kWh) was rechecked.
+
+
+## First draft (v4)
+
+
+## Week 7: Using Only as Much AI as the Job Needs
 
 ### Session title options
 
-**Primary (syllabus):** Compute Proportionality & "Green AI"
+**Primary (syllabus):** Using Only as Much AI as the Job Needs
 
 **Alternatives:**
 
 - Seminar: The Right-Sized Tool
-- LMS module: Week 7: Energy, Carbon and Proportional Compute
+- LMS module: Week 7: Energy, Carbon and Right-Sizing
 - Discussion-led: Nothing Went Wrong, and It Still Cost Too Much
 - Short form: Count the Multiplier
 
 ### Session overview (60 minutes)
 
-| Time | Duration | Block | Core activity and pedagogical focus |
+| Time | Duration | Part | What happens |
 |---|---|---|---|
-| 0:00–0:10 | 10 min | 1. Continuity, Framing & Norms | The 400-call translation loop from Week 6; open Module 3; cognitive and compute proportionality |
-| 0:10–0:25 | 15 min | 2. Conceptual Framing | Red and Green AI; measured energy per prompt; the reasoning and agent multipliers; Software Carbon Intensity |
-| 0:25–0:50 | 25 min | 3. Subtle Applied Lab & Synthesis | Pair critique of three compute choices with a short calculation (15 min), then a Compute Proportionality Checklist (10 min) |
-| 0:50–1:00 | 10 min | 4. Exit Ticket & Bridge | Estimate the compute for a real workflow; preview Week 8 |
+| 0:00–0:10 | 10 min | 1. Recap and Today's Question | The 400-request translation loop from Week 6; open Module 3; right-sizing, from thinking to computing power |
+| 0:10–0:25 | 15 min | 2. New Ideas | Red and Green AI; measured energy per prompt; how costs multiply; carbon per task |
+| 0:25–0:50 | 25 min | 3. Lab: Try It, Then Build a Checklist | Pairs judge three uses of computing power, with a short calculation (15 min), then build a Right-Sizing Checklist (10 min) |
+| 0:50–1:00 | 10 min | 4. Exit Ticket and Next Week | Estimate the computing for a real workflow; preview Week 8's evaluations |
 
 ### Detailed instructor guide
 
-#### Block 1. Continuity, Framing & Norms (10 minutes)
+#### Part 1. Recap and Today's Question (10 minutes)
 
-**Objective:** Extend Week 1's proportionality from cognition to compute.
+**Objective:** Extend Week 1's right-sizing from thinking to computing power.
 
-- Read the bridge: was the computation proportional to what it gained? Recall Week 6's 400 calls to raise a fluency score (3 min).
-- Reconcile terms explicitly (4 min). In Week 1, **cognitive proportionality** asked how much of the thinking to delegate, given the stakes and learning goals. **Compute proportionality** asks how much computation a delegated task deserves: what size of model, how much reasoning time, how often. Week 2's answer-time reasoning, Week 4's small local models, Week 5's always-on agents and Week 6's loops are all dials on the same budget.
-- Open Module 3 (3 min): this week counts the cost; next week asks why nations and companies spend so differently.
+- Read the bridge: was that much computing worth what it gained? Recall Week 6's 400 requests to raise a fluency score (3 min).
+- Connect the terms clearly (4 min). In Week 1, **right-sizing** asked how much of the thinking to hand off, given the stakes and what you are trying to learn. This week asks the same question about computing: what size of model, how much thinking time, how often. Week 2's thinking time, Week 4's small models on your own computer, Week 5's always-on agents and Week 6's loops are all dials on the same budget.
+- Open Module 3, Right-Sizing and Choosing a Model (3 min). This week counts the cost of computing. Next week asks how to show that a smaller, cheaper option is good enough, and Week 9 you run that test yourself.
 
-#### Block 2. Conceptual Framing: Counting the Cost (15 minutes)
+#### Part 2. New Ideas: Counting the Cost (15 minutes)
 
-**Part A. Red AI and Green AI (3 min)**
+**Objective:** Give students working figures for what AI use costs, show where costs multiply, and introduce a way to measure carbon per unit of work.
 
-- Schwartz, Dodge, Smith and Etzioni (2020) named **Red AI**: research that buys accuracy with ever-larger computation, and **Green AI**: research that treats efficiency as an evaluation criterion alongside accuracy.
-- The distinction is about values in evaluation, not good and bad models: a field that reports only accuracy rewards spending.
+**A. Red AI and Green AI (3 min)**
 
-**Part B. What a prompt costs (6 min)**
+- Schwartz, Dodge, Smith and Etzioni (2020) named **Red AI**: research that buys accuracy with ever more computing. **Green AI** is research that counts efficiency as a result, alongside accuracy.
+- The distinction is about what a field values when it judges results, not about good and bad models. A field that reports only accuracy rewards spending.
+
+**B. What a prompt costs (6 min)**
 
 | Kind of use | Reported energy | Source |
 |---|---|---|
-| Median text prompt, Gemini apps | 0.24 Wh; 0.03 g CO2e; 0.26 mL water | Google, measured in production (2025) |
-| Typical chatbot query, frontier models | Median 0.31 Wh (range 0.16–0.60) | Microsoft Research estimate, *Joule* (2026) |
-| Long reasoning answer (about 5,000 output tokens) | About 3.9 Wh, roughly 13 times a typical query | Same study |
-| Long agentic tasks | Commonly estimated at tens of Wh or more | Summaries of recent estimates (2026) |
+| Median text prompt, Gemini apps | 0.24 Wh; 0.03 g CO2e; 0.26 mL water | Google, measured in real use (2025) |
+| Typical chatbot question to the most capable models | Median 0.31 Wh (range 0.16–0.60) | Microsoft Research estimate, *Joule* (2026) |
+| Long answer with long thinking time (about 5,000 tokens written) | About 3.9 Wh, roughly 13 times a typical question | Same study |
+| Long agent tasks | Commonly estimated at tens of Wh or more | Summaries of recent estimates (2026) |
 
-- Two points: a single short prompt is small; multipliers (reasoning length, loops, schedules, volume) are where cost accumulates.
-- Google reported that energy per median prompt fell 33-fold in one year, while total data center electricity demand kept growing. Efficiency per use and total use can move in opposite directions; Week 10 returns to this pattern.
+- **What is counted changes the number.** Google's 0.24 Wh counts the whole serving system, including idle machines and cooling. Counting only the chips actively working gives about 0.10 Wh. Both are honest; they draw the line in different places.
+- A single short prompt is small. The **multiplier** is how many times a task runs: thinking length, loops, schedules and volume. Small costs add up when an agent repeats them.
+- Costs are also local. Water for cooling, and where data centers are built, fall on particular communities. That is why per-prompt water figures are now reported.
+- Google reported that energy per median prompt fell 33-fold in one year, while total data center electricity demand kept growing. Efficiency per use and total use can move in opposite directions. Week 11 examines this pattern by name.
 
-**Part C. Measuring carbon intensity (6 min)**
+**C. Measuring carbon per task (6 min)**
 
-- The **Software Carbon Intensity** (SCI) specification, published as ISO/IEC 21031:2024, defines a rate rather than a total: SCI = ((E × I) + M) per R, where E is energy used, I is the carbon intensity of the electricity, M is the embodied emissions of the hardware, and R is a functional unit (per page, per user, per query).
-- In 2026 the Green Software Foundation ratified SCI for AI, extending the method across the AI lifecycle.
-- Why a rate: it lets you compare designs for the same job, which is what proportionality needs.
+- An international standard, the Software Carbon Intensity (SCI) specification (ISO/IEC 21031:2024), measures carbon per task rather than a total: carbon = ((E × I) + M) per R. E is the energy used; I is how much carbon the electricity produces; M is the share of the hardware's manufacturing emissions; and R is the unit of work (per page, per user, per question).
+- Read the formula as a set of choices, the way a historian reads any statistic: which energy is counted, which power grid is assumed, how much of the hardware's manufacture is assigned to this work, and per what unit. Each choice can be defended or challenged.
+- In 2026 the Green Software Foundation approved a version for AI, extending the method across a model's whole life, from training to use.
+- Why per task: it lets you compare designs for the same job, which is what right-sizing needs.
 
-#### Block 3. Subtle Applied Lab & Criteria Synthesis (25 minutes)
+#### Part 3. Lab: Try It, Then Build a Checklist (25 minutes)
 
-**Setup (2 min).** Pairs, with calculators. "Nothing in these cases is broken. Decide whether the computation fit the task."
+**Objective:** Judge whether the computing fit each task, using a short calculation where needed, and turn the judgments into a checklist.
+
+**Setup (2 min).** Pairs, with calculators or phones. "Nothing in these cases is broken. Decide whether the computing fit the task." Protect about three minutes of the pair time for the Case 2 arithmetic.
 
 ##### Lab handout (constructed for teaching)
 
-**Case 1. The Hymnal Index**
+**Case 1. The Tiered Setup**
 
-> A religious studies student is preparing an index of 2,000 hymn titles from a 19th-century hymnal collection: standardize capitalization, alphabetize ignoring leading articles, and merge duplicates. She uses the most capable model available with extended reasoning turned on, in batches of 100. The result is correct.
+> An environmental history student is analyzing 5,000 pages of 1930s Soil Conservation Service field reports. Her design: a small model on her own computer sorts pages into relevant or not; a mid-size model pulls out dates, counties and conservation practices from the relevant pages; a large model with long thinking time handles only the 60 pages the smaller models flag as unclear. In her methods section she reports estimated energy per page analyzed, using Google's 0.24 Wh median per request for every stage.
 
 **Case 2. The Water-Policy Watch**
 
-> A political science student sets an always-on agent to check 40 news sites every hour during a 15-week semester and summarize any article mentioning state water policy, using extended reasoning on every check. In most hours nothing new appears.
+> A political science student sets an always-on agent to check 40 news sites every hour during a 15-week semester, and to summarize any article mentioning state water policy, using long thinking time on every check. In most hours nothing new appears.
 >
-> Calculate: number of checks in the semester. Energy at 0.3 Wh per check, and at 3.9 Wh per check.
+> Calculate: the number of checks in the semester. The energy at 0.3 Wh per check, and at 3.9 Wh per check.
 
-**Case 3. The Tiered Pipeline**
+**Case 3. The Hymnal Index**
 
-> An environmental history student is analyzing 5,000 pages of 1930s Soil Conservation Service field reports. Her design: a small local model sorts pages into relevant or not; a mid-size model extracts dates, counties and conservation practices from the relevant pages; a large model with extended reasoning handles only the 60 pages the smaller models flag as ambiguous. In her methods section she reports estimated energy per page analyzed, using Google's 0.24 Wh median per call for every stage.
+> A religious studies student is preparing an index of 2,000 hymn titles from a 19th-century hymnal collection: standardize capital letters, alphabetize ignoring "A" and "The" at the start, and merge duplicates. Remembering Week 2, she worries about the pull of the likely: many titles use old spellings, and about 40 are in Latin. To be safe, she uses the most capable model available, with long thinking time turned on, in batches of 100. The result is correct.
 
 **Instructor key (not on the handout)**
 
-- **Case 1. Correct and disproportionate.** A spreadsheet sort or a short script would do this deterministically; at most a small model. Extended reasoning adds cost for no benefit on a formatting task.
-- **Case 2. The multiplier.** 40 × 24 × 105 = 100,800 checks. At 0.3 Wh, about 30 kWh; at 3.9 Wh, about 393 kWh. For scale, 1 kWh runs a 1,000-watt microwave for an hour. Better design: trigger on new articles rather than on the clock, filter with a cheap step, and reason only on hits.
-- **Case 3. Proportionate design, borrowed number.** Tiering is good design. But a median figure for short prompts does not fit long, whole-page inputs; her estimate is likely low. She should report a range and state assumptions.
+- **Case 1. Good design, borrowed number.** Using a small model first and a large one only where needed is good design, and matches Week 4's advice to start on your own computer. But a median figure for short prompts doesn't fit long, whole-page inputs, and the long-thinking stage costs roughly ten times more per request; her estimate is likely low. She should report a range and state her assumptions, as the SCI approach requires. This is the strongest design of the three; it is Case 1 this week. Hold for the bridge the question of how she knew which small model was best.
+- **Case 2. The multiplier.** 40 × 24 × 105 = 100,800 checks. At 0.3 Wh, about 30 kWh; at 3.9 Wh, about 393 kWh. For scale, 1 kWh runs a 1,000-watt microwave for an hour. Better design: start work when a new article appears rather than on the clock, filter with a cheap step, and use long thinking only on hits.
+- **Case 3. A real risk, an oversized remedy.** Her worry was real, but long thinking on all 2,000 titles doesn't address it well: a model can still "correct" old spellings. A right-sized design sorts and merges with a spreadsheet or short script, which changes no spelling, and has a person check the 40 Latin titles and any merged duplicates. Listen for students who see that the smallest tool that does the job here isn't a model at all.
 
 ##### Pair discussion (13 min)
 
-1. **Case 1:** Nothing went wrong. Why is this still a design problem?
+1. **Case 1:** What is good about the design? What is wrong with the estimate?
 2. **Case 2:** Do the calculation. Which design changes would cut it most?
-3. **Case 3:** What is good about the design? What is wrong with the estimate?
+3. **Case 3:** Nothing went wrong. Why is this still a design problem?
 
-##### Whole-class synthesis: Compute Proportionality Checklist (10 min)
+##### Whole-class checklist (10 min)
 
-1. **Smallest adequate tool:** script, small model, large model, reasoning; in that order.
-2. **Count the multiplier:** frequency × volume × reasoning length.
-3. **Trigger on change, not on the clock.**
-4. **Estimate and disclose:** per unit of work, with assumptions and a range.
+Debrief each case for about a minute and a half, putting the Case 2 arithmetic on the board (5 min), then build the **Right-Sizing Checklist** (5 min):
 
-#### Block 4. Exit Ticket & Week 8 Bridge (10 minutes)
+1. **The smallest tool that does the job:** Consider a script or spreadsheet first, then a small model, then a large one, then long thinking time. Move up only when the task needs it.
+2. **Count the multiplier:** How often × how much material × how long it thinks. Small costs per use add up in loops and schedules.
+3. **Start on change, not on the clock:** Let new information start the work; filter cheaply before thinking expensively.
+4. **Estimate and disclose:** Report cost per unit of work, with what you counted, your assumptions and a range.
 
-**Exit ticket (7 min).**
+#### Part 4. Exit Ticket and Next Week (10 minutes)
 
-1. **Tool choice:** What is the smallest adequate tool for one task you do?
-2. **Multiplier:** How often and how much?
-3. **Estimate:** A rough energy range.
+**Exit ticket: computing budget (7 min).** For one AI-assisted workflow you use or plan to use, write three lines:
 
-**Bridge (3 min).** Next week: why countries invest in AI so differently.
+1. **Smallest tool:** Which step could use a smaller tool, or no model at all?
+2. **Multiplier:** How often does it run, on how much material, and with how much thinking time?
+3. **Estimate:** A rough energy range per week, with the figure you borrowed and why it may not fit.
+
+**Bridge to Week 8 (3 min).** Return to Case 1. She chose the small model at the first stage of her setup as "the best small model for the job." A member of her thesis committee asks two questions: how does she know it is good enough, and should she be using it at all, since it is an open model from a Chinese lab? Today's checklist says to use the smallest tool *that does the job*. Next week is about how you know it does the job: how to build a small evaluation on your own material, use it to choose among a model on your own computer, a hosted open model and a large commercial model, and weigh the result against cost, privacy, license and where a model comes from.
+
+**Closing bridge question:** How would you show that a smaller model is good enough for your task?
+
+### Sources
+
+- Schwartz, R., Dodge, J., Smith, N. A., and Etzioni, O. "Green AI." *Communications of the ACM* 63, no. 12 (2020): 54–63. https://arxiv.org/abs/1907.10597 (accessed 2026-11-16).
+- Google. Technical paper on measuring the energy, emissions and water of serving Gemini, arXiv:2508.15734, August 2025. https://arxiv.org/abs/2508.15734 (accessed 2026-11-16). 0.24 Wh, 0.03 g CO2e and 0.26 mL water per median Gemini Apps text prompt; 0.10 Wh under an active-chip-only boundary; 33-fold energy reduction over 12 months.
+- Microsoft Research study in *Joule* (2026): median 0.31 Wh per typical frontier-model query (interquartile range 0.16–0.60), about 3.91 Wh for long reasoning answers, as summarized by IntuitionLabs (September 2026) and Global Footprint Network (August 2026). Secondary; confirm against the paper before teaching.
+- Global Footprint Network. "Energy consumption of AI" (August 2026), for ranges for long reasoning and agentic tasks. Secondary.
+- ISO/IEC 21031:2024, Software Carbon Intensity (SCI) specification (published May 2024); Green Software Foundation, "SCI for AI Specification Ratified" (2026). https://greensoftware.foundation/standards/sci-ai/ (accessed 2026-11-16).
 
 
 ## Version history
@@ -211,3 +283,9 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
   - Closing bridge now asks how to show a smaller model is good enough, and carries the committee member's question about a Chinese-lab model into Week 8's short geopolitics segment.
   - Block 1 and overview lines that previewed national strategies now preview evaluations.
   - Reason: Instructor decision, 2026-11-22: refocus Week 8 on proportionality and model evaluation; keep 5 minutes of geopolitics.
+- **v4**, 2026-11-22, Claude Opus 5.5 at instructor's direction: Draft 3 plain-language rewrite for the 15-week Honors edition.
+  - All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 7.9).
+  - Title: 'Using Only as Much AI as the Job Needs'. 'Cognitive' and 'compute proportionality' are both 'right-sizing', shown at two scales.
+  - The standard's name (Software Carbon Intensity) moved to an instructor note; student text says 'carbon per task'.
+  - Lab cases reordered: the strongest design (Tiered Setup) is now Case 1; the bridge builds on it.
+  - Checklist renamed 'Right-Sizing Checklist'. Forward references: Week 9 (run the test), Week 11 (Jevons paradox).

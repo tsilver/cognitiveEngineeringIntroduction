@@ -58,7 +58,7 @@
     {
       "type": "statement",
       "block": 2,
-      "heading": "Leaderboards vs. your own evaluation",
+      "heading": "Leaderboards vs. your test",
       "text": "A leaderboard is someone else's exam.",
       "caption": "A benchmark is a public test; a leaderboard ranks models on it. Useful for a shortlist. Known problems: test questions leak into training data, results are reported selectively, and a measure that becomes a target stops measuring well (Week 6).",
       "notes": "0:10–0:14 (Part A)."

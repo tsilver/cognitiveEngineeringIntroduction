@@ -53,11 +53,12 @@ def sources_md() -> str:
 
 def dev_record(n: int) -> str:
     w = C / "weeks" / f"week-{n:02d}"
-    parts = [f"# Week {n} Development Record", "", f"Full record of how the current Week {n} lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week {n:02d} Lesson Plan document.", ""]
+    parts = [f"# Week {n} Development Record", "", f"Full record of how the current Week {n} lesson was produced: every filled prompt (generation, audit and, from edition 2026-draft-3, the plain-language rewrite), the research notes, the audit findings and the latest draft before its audit. The final lesson is in the Week {n:02d} Lesson Plan document.", ""]
     prompts = sorted((w / "prompts").glob("*.md"))
     drafts = sorted((w / "versions").glob("v*-draft.md"), key=lambda p: int(p.name[1:].split("-")[0]))
     items = [(f"Prompt: {p.stem}", p) for p in prompts if p.name != "README.md"]
-    items += [("Research notes", w / "research-notes.md"), ("Audit findings", w / "audit.md")]
+    items += [("Research notes", w / "research-notes.md"), ("Audit findings", w / "audit.md"),
+              ("Audit findings (Draft 3 plain-language rewrite)", w / "audit-d3.md")]
     if drafts:
         items.append((f"First draft ({drafts[-1].stem.split('-')[0]})", drafts[-1]))
     for title, f in items:

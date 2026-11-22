@@ -1,7 +1,8 @@
 <html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-11-development-record">Week 11 Development Record</h1>
-<p>Full record of how the current Week 11 lesson was produced: the
-filled generation and audit prompts, the research notes, the audit
-findings and the first draft. The final lesson is in the Week 11 Lesson
+<p>Full record of how the current Week 11 lesson was produced: every
+filled prompt (generation, audit and, from edition 2026-draft-3, the
+plain-language rewrite), the research notes, the audit findings and the
+latest draft before its audit. The final lesson is in the Week 11 Lesson
 Plan document.</p>
 <h2 id="prompt-01-generation-prompt">Prompt: 01-generation-prompt</h2>
 <p>You are designing a 60-minute university lesson plan for the liberal
@@ -55,8 +56,9 @@ letters, documents) must be labeled as constructed for teaching.</li>
 </ul>
 <h4 id="continuity-log-prior-weeks">Continuity Log (Prior Weeks)</h4>
 <ul>
-<li><strong>Incoming Bridge from Last Week:</strong> If you had to
-design the workflow, where would the human checkpoints go?</li>
+<li><strong>Incoming Bridge from Last Week:</strong> Who is responsible
+when an agent acts in someone's name, and how would anyone know it was
+an agent?</li>
 <li><strong>Prior Checklists Established:</strong> Week 1: Computation
 vs. Human Judgment: Accountability; Productive Friction; Conflict vs.
 Structure; Negative Constraints | Week 2: Context Economy: Relevance
@@ -73,9 +75,7 @@ the clock; Estimate and disclose | Week 8: Strategy Claims: Primary
 documents first; Vantage points; Translation; Indicators | Week 9: Trace
 Audit &amp; Containment: Find the first divergence; Provenance travels
 with claims; Content is data, not instructions; Check across the whole
-run | Week 10: Agent Accountability: Identity is not permission; A human
-behind it is not a human deciding; Consent travels with data; Count
-total effects</li>
+run</li>
 <li><strong>Case Topics Already Used (Do Not Repeat):</strong>
 Sophocles, Antigone; Causes of the 1848 revolutions; Definitions of
 liberty in primary sources; Factory-closure oral-history interviews;
@@ -102,26 +102,21 @@ Chinese policy document (translation, political science); Debate
 preparation on measures of technological leadership (rhetoric,
 economics); Annual report of a community history nonprofit (public
 history); Disputed origin of a town's name from genealogy sources (local
-history); Metadata for 400 folk song recordings (ethnomusicology); Class
-trip tickets with proof-of-human limits (theater studies); Downloading a
-county historical society's newsletters for model training (digital
-humanities); AI drafting in a city housing office (sociology of work,
-public administration)</li>
+history); Metadata for 400 folk song recordings (ethnomusicology)</li>
 </ul>
 <h4 id="target-session-specification">Target Session Specification</h4>
 <ul>
-<li><p><strong>Week &amp; Title:</strong> Week 11: Designing a
-Deliberate Cognitive Engineering Workflow</p></li>
-<li><p><strong>Syllabus Focus:</strong> Synthesizing tool selection,
-privacy safeguards, and proportional compute into a unified
-workflow.</p></li>
-<li><p><strong>Session Goals:</strong> (1) Construct an end-to-end
-research or analytical workflow that balances local vs. cloud tools,
-autonomous agents, and human checkpoints. (2) Document failure modes and
-establish an auditing rubric for personal AI systems.</p></li>
-<li><p><strong>Prerequisite boundary:</strong> All prior weeks are
-available. Do not preview capstone defense logistics beyond the
-bridge.</p></li>
+<li><p><strong>Week &amp; Title:</strong> Week 10: Governance, Agent
+Identity &amp; Societal Implications</p></li>
+<li><p><strong>Syllabus Focus:</strong> Data sovereignty, training
+consent, labor disruption, and agent verification.</p></li>
+<li><p><strong>Session Goals:</strong> (1) Analyze identity verification
+challenges for autonomous agents (proof of human, agent attribution on
+the open web). (2) Evaluate the macroeconomic impact of agentic
+automation across knowledge sectors, examining the Jevons paradox in
+cognitive work.</p></li>
+<li><p><strong>Prerequisite boundary:</strong> Do not require students
+to design their capstone workflow (Week 11).</p></li>
 </ul>
 <p>Generate the complete Session Title Options, 4-Row Overview Table,
 and Detailed Instructor Guide.</p>
@@ -129,90 +124,223 @@ and Detailed Instructor Guide.</p>
 <p>Critique this draft for 60-minute pacing realism, prerequisite leaks
 from future weeks, liberal arts depth, and any overly obvious lab
 examples. Then output the revised, final Instructor Guide.</p>
-<h2 id="research-notes">Research notes</h2>
-<h2 id="week-11-research-notes">Week 11 research notes</h2>
-<p>Synthesis week; no new external claims. The allocation map draws on
-the ten checklists in content/continuity-log.json. Week 12 readings
-verified 2026-11-16: Narayanan and Kapoor, "AI as Normal Technology,"
-Knight First Amendment Institute, April 15, 2025; Kokotajlo, Alexander,
-Larsen, Lifland and Dean, "AI 2027," April 2025; Kapoor, Narayanan,
-Kokotajlo, Lifland et al., "Common Ground between AI 2027 &amp; AI as
-Normal Technology," Asterisk Magazine, November 12, 2025.</p>
-<h2 id="audit-findings">Audit findings</h2>
-<h2 id="week-11-stress-test-audit-of-draft-v1">Week 11 stress-test audit
-of draft v1</h2>
-<h3 id="accuracy-and-consistency">Accuracy and consistency</h3>
+<h2 id="prompt-03-d3-rewrite-prompt">Prompt: 03-d3-rewrite-prompt</h2>
+<p>You are revising one week of the 60-minute university lesson plan for
+"Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the
+Liberal Arts" for the Wilmington College Honors 15-week edition
+(2026-draft-3).</p>
+<h4 id="source">Source</h4>
+<ul>
+<li>The current Instructor Guide for this week:
+content/weeks/week-11/lesson.md (edition 2026-draft-2, v2).</li>
+<li>The course word list, approved by the instructor:
+content/lexicon/lexicon.json.</li>
+<li>The Draft 3 syllabus: content/syllabus.md.</li>
+</ul>
+<h4 id="what-to-change">What to change</h4>
 <ol type="1">
-<li><strong>"Writing: Human" contradicts the course AI policy.</strong>
-The policy permits documented AI use on any assignment. Writing should
-be human-led, with bounded compute for mechanical tasks (formatting,
-citation checking), not AI-free by rule. <strong>Fix:</strong> revise
-the row.</li>
-<li><strong>The allocation map omits Week 8.</strong> Every checklist
-from the term should appear somewhere, since this is the synthesis week.
-Week 8's checklist applies to gathering and weighing sources.
-<strong>Fix:</strong> map all ten checklists.</li>
+<li>Rewrite all student-facing text in plain language: slides, handouts,
+cases, discussion questions, checklist and exit ticket. Follow the word
+list: use the plain wording for every "replace" term; define each "keep"
+term in plain words the first time it appears in the course, and gloss
+it if it appears before the week that teaches it.</li>
+<li>Follow the writing rules in the word list: one idea per sentence,
+about 25 words or fewer; no stacks of three or more nouns; verbs over
+nouns made from verbs.</li>
+<li>Instructor-only notes may keep a technical term once, in brackets,
+so the instructor can connect to the literature.</li>
+<li>Renumber every week reference for the 15-week schedule: Weeks 1-8
+keep their numbers; Draft 2 Weeks 9, 10, 11 and 12 become Weeks 10, 11,
+12 and 13; Week 9 (Run Your Evaluation) and Weeks 14-15 (Oral Defenses)
+are new.</li>
+<li>Use the plain block names: 1. Recap and Today's Question; 2. New
+Ideas; 3. Lab: Try It, Then Build a Checklist; 4. Exit Ticket and Next
+Week.</li>
+</ol>
+<h4 id="what-to-keep">What to keep</h4>
+<ul>
+<li>The four-block 60-minute structure and its timings, the three lab
+cases and their instructor key, the 3 pair-discussion questions, the
+4-point checklist, the exit ticket and the closing bridge question.</li>
+<li>Every fact, source and citation. Do not add new factual claims; if a
+sentence cannot be simplified without changing its meaning, keep the
+meaning.</li>
+<li>Labels marking constructed artifacts as constructed for
+teaching.</li>
+<li>The liberal arts depth: cross-disciplinary connections stay, in
+plain words.</li>
+</ul>
+<h4 id="this-week">This week</h4>
+<ul>
+<li><strong>Week 11 (Draft 3): Rules, Identity and Effects on
+Society</strong></li>
+<li><strong>Syllabus entry:</strong> <strong>Week 11. Rules, Identity
+and Effects on Society.</strong> Data rights, consent to training,
+effects on work, and knowing whether a person or an agent is acting
+online. Goals: analyze proof-of-human proposals and proposals for
+labeling agents; weigh the effect of agents on knowledge work, including
+the Jevons paradox.</li>
+<li><strong>Incoming bridge (from the previous week):</strong> Who is
+responsible when an agent acts in someone's name, and how would anyone
+know it was an agent?</li>
+<li><strong>Week-specific changes:</strong> Draft 2 Week 10, renumbered
+to Week 11. Teaches governance, proof of human and the Jevons paradox;
+returns to apparent authority from Week 5. Replace 'agent
+identity/attribution', 'societal implications', 'agentic'. Title 'Rules,
+Identity and Effects on Society'. Renumber all week references.</li>
+</ul>
+<p>Output the complete revised Instructor Guide.</p>
+<h2 id="prompt-04-d3-audit-prompt">Prompt: 04-d3-audit-prompt</h2>
+<p>Critique this draft for 60-minute pacing realism, prerequisite leaks
+from future weeks, liberal arts depth, and any overly obvious lab
+examples. Then output the revised, final Instructor Guide.</p>
+<p>[ADDED 2026-draft-3] Also check the draft against the approved course
+word list (content/lexicon/lexicon.json, checked by
+scripts/lint_lexicon.py): no replaced terms in student-facing text, kept
+terms defined at first use, and every week reference renumbered for the
+15-week schedule.</p>
+<h2 id="research-notes">Research notes</h2>
+<h2 id="week-10-research-notes">Week 10 research notes</h2>
+<h3 id="agent-identity">Agent identity</h3>
+<ul>
+<li>Web Bot Auth: draft-ietf-webbotauth-httpsig-protocol (IETF
+webbotauth WG), authors Thibault Meunier (Cloudflare) and Sandor Major
+(Google), revised Sept 1, 2026; built on RFC 9421 HTTP Message
+Signatures; Cloudflare "signed agents" category; supported by Akamai;
+Google began using it in June 2026 (CHEQ, secondary). Identity, not
+intent ("answers identity, never worth" — ContextBolt).</li>
+<li>World AgentKit: beta launched March 17, 2026 (TechCrunch, Decrypt);
+integrates World ID with x402 (Coinbase/Cloudflare protocol); delegating
+a World ID to an agent; strongest World ID from Orb iris scan. Semafor
+(Oct 23, 2026): new tools linking proof of humanity to agents for
+agentic commerce. Ars Technica summary: ~18 million iris scans in 160
+countries; regulatory scrutiny and privacy concerns.</li>
+<li>Dock Labs (Feb 2026): agents need accountable delegation more than
+proof of human; match credential to context.</li>
+<li>Agentic commerce: Visa, Mastercard and American Express programs
+(Mastercard developer docs); OpenAI and Stripe Agentic Commerce Protocol
+(2025); Google and Shopify Universal Commerce Protocol (AAIF).</li>
+</ul>
+<h3 id="labor">Labor</h3>
+<ul>
+<li>Brynjolfsson, Chandar, Chen, "Canaries in the Coal Mine?" (Stanford
+Digital Economy Lab): ADP payroll data; early-career (22-25) workers in
+most AI-exposed occupations: 13% relative employment decline (Aug 2025
+version), 16% (Nov 2025 update); experienced workers stable; adjustment
+via employment, not compensation; concentrated where AI automates rather
+than augments.</li>
+</ul>
+<h3 id="jevons">Jevons</h3>
+<ul>
+<li>Jevons, The Coal Question (1865); rebound effect in energy
+economics.</li>
+</ul>
+<h2 id="audit-findings">Audit findings</h2>
+<h2 id="week-10-stress-test-audit-of-draft-v1">Week 10 stress-test audit
+of draft v1</h2>
+<h3 id="sourcing-and-accuracy">Sourcing and accuracy</h3>
+<ol type="1">
+<li><strong>No Sources section, and the labor finding lacks its numbers
+and history.</strong> The Stanford working paper reported a 13 percent
+relative decline in its August 2025 version and 16 percent in its
+November 2025 update, with adjustment through employment rather than
+wages and declines concentrated where AI automates rather than augments
+work. The revision is itself instructive: working papers change.
+<strong>Fix:</strong> give both figures, the augmentation distinction,
+and full sources for World AgentKit, Web Bot Auth and Jevons.</li>
+</ol>
+<h3 id="balance">Balance</h3>
+<ol start="2" type="1">
+<li><strong>Proof of human is presented without its critics.</strong>
+World's iris-based ID has faced regulatory scrutiny and privacy
+concerns, and identity practitioners argue that agents need accountable
+delegation, matched to context, more than a universal proof of humanity.
+<strong>Fix:</strong> add both, attributed.</li>
+<li><strong>Liability is posed but not mapped.</strong>
+<strong>Fix:</strong> lay out the main positions neutrally in Part A:
+the principal is responsible (agency law, Week 5); the developer or
+platform shares responsibility (product-safety reasoning);
+responsibility follows whoever set the permissions. Note that this is
+unsettled.</li>
 </ol>
 <h3 id="pacing-realism">Pacing realism</h3>
-<ol start="3" type="1">
-<li><strong>Blocks lack objectives; the synthesis lacks the debrief
-split; the rubric is four bare labels.</strong> An audit rubric needs
-descriptors to be usable next week. <strong>Fix:</strong> add
-objectives, the split, and a one-line "strong evidence" descriptor per
-criterion.</li>
+<ol start="4" type="1">
+<li><strong>Block 1 lacks an objective; Block 3 lacks the debrief split;
+the key is thin.</strong> <strong>Fix:</strong> add them.</li>
 </ol>
 <h3 id="prerequisite-leaks">Prerequisite leaks</h3>
-<ol start="4" type="1">
-<li>None. All prior weeks are available by design; Week 12 appears only
-in the bridge.</li>
+<ol start="5" type="1">
+<li>None. Students do not design workflows until Week 11.</li>
 </ol>
 <h3 id="liberal-arts-depth">Liberal arts depth</h3>
-<ol start="5" type="1">
-<li><strong>Disclosure is treated as compliance.</strong> The methods
-section is a scholarly genre with a history: it exists so that others
-can evaluate and reproduce work. <strong>Fix:</strong> frame disclosure
-that way, and note that this course discloses its own construction
-(prompts, drafts and audits are published with the materials), so
-students can apply their rubric to the course itself.</li>
-<li><strong>Case 2 needs the learning-goal distinction.</strong> In a
-paleography course, transcribing by hand would be the point (productive
-friction, Week 1). In her public-health history project, the question is
-about the letters' content. Proportionality depends on the learning
-goal, not on the tool. <strong>Fix:</strong> add to the key, and make
-the alternative concrete: transcribe a sample by hand to learn the
-hands, then use a local handwriting-recognition model with human
-verification.</li>
+<ol start="6" type="1">
+<li><strong>Jevons is stated, not connected.</strong>
+<strong>Fix:</strong> connect to Week 7, where energy per prompt fell
+while total data center demand rose, and note that economists call the
+general pattern a rebound effect, of which Jevons's case is the
+extreme.</li>
 </ol>
 <h3 id="overly-obvious-examples">Overly obvious examples</h3>
 <ol start="7" type="1">
-<li><strong>Case 1's flaw is announced.</strong> "A reasoning model
-proposes the thesis argument" is a red flag on first reading.
-<strong>Fix:</strong> make it the Week 1 pattern at thesis scale: the
-model offers three candidate arguments after the overnight search, and
-she chooses the most promising. Everything else is excellent.</li>
+<li><strong>Case 2 is too easy to condemn.</strong> Downloading
+obituaries with living relatives' addresses for model training looks
+plainly wrong. <strong>Fix:</strong> make the case harder: the society's
+terms permit "research use," the project is academic research, and the
+question is whether research use covers training a model, and what the
+people named in the newsletters were ever asked. Add that the site
+slowed for a day, a cost borne by a small volunteer organization.</li>
 </ol>
 <h3 id="bridge">Bridge</h3>
 <ol start="8" type="1">
-<li><strong>The bridge gives no preparation.</strong>
-<strong>Fix:</strong> give the defense question students must be ready
-for ("Why is this proportional?") and assign the two short readings for
-the horizons discussion: the opening section of "AI as Normal
-Technology" and the summary of "AI 2027," plus their joint "common
-ground" article.</li>
+<li><strong>The bridge is generic.</strong> <strong>Fix:</strong> extend
+Case 3: impressed by her memo, the supervisor asks the intern to design
+the office's AI-assisted reporting workflow. Where would she put the
+human checkpoints? That is Week 11's task.</li>
 </ol>
-<h2 id="first-draft-v1">First draft (v1)</h2>
-<h2
-id="week-11-designing-a-deliberate-cognitive-engineering-workflow">Week
-11: Designing a Deliberate Cognitive Engineering Workflow</h2>
+<h2 id="audit-findings-draft-3-plain-language-rewrite">Audit findings
+(Draft 3 plain-language rewrite)</h2>
+<h2 id="week-11-audit-draft-3">Week 11 audit (Draft 3)</h2>
+<ol type="1">
+<li><strong>Lint false positive.</strong> The word list replaces
+"agency" in the sense of "loss of agency" (control over your own
+thinking). "Agency law", the legal doctrine behind apparent authority,
+is a different term. <strong>Fix:</strong> the word-list pattern now
+excludes "agency law", and a note explains why.</li>
+<li><strong>Renumbering.</strong> The draft calls itself Week 11, closes
+Module 4 (Weeks 10–11), recalls Week 5's apparent authority (the word
+list's kept term), and bridges to Week 12, where Module 5 begins.
+References to Weeks 4 and 7 are unchanged; "Week 7's proportionality"
+became "Week 7's right-sizing".</li>
+<li><strong>Obvious lab examples.</strong> In Draft 2 the well-designed
+piece of work, the Housing Office memo, was Case 3. <strong>Fix, made in
+the draft:</strong> it is now Case 1, and the bridge builds on it. The
+Group Tickets case is Case 2 and the Verified Collector Case 3.</li>
+<li><strong>Definitions.</strong> Governance is defined in Part 1. Proof
+of human and the Jevons paradox use the word-list definitions.
+"Principal" is glossed, and "rebound effect" is explained.</li>
+<li><strong>Plain language.</strong> "Agent identity/attribution",
+"agentic commerce", "societal implications", "IETF/RFC", "fine-tune" and
+"confound" were replaced or moved to the instructor key. Checklist
+renamed "Agent Responsibility Checklist".</li>
+<li><strong>Pacing.</strong> Part 2A's table is unchanged in size, and
+Part 1 gained one definition. It fits in the 3 minutes Draft 2 spent
+closing the module.</li>
+<li><strong>Facts and sources.</strong> The working-paper revision (13
+percent to 16 percent), the AgentKit date and the Web Bot Auth
+description are unchanged from Draft 2.</li>
+</ol>
+<h2 id="first-draft-v3">First draft (v3)</h2>
+<h2 id="week-11-rules-identity-and-effects-on-society">Week 11: Rules,
+Identity and Effects on Society</h2>
 <h3 id="session-title-options">Session title options</h3>
-<p><strong>Primary (syllabus):</strong> Designing a Deliberate Cognitive
-Engineering Workflow</p>
+<p><strong>Primary (syllabus):</strong> Rules, Identity and Effects on
+Society</p>
 <p><strong>Alternatives:</strong></p>
 <ul>
-<li>Seminar: Putting It All Together</li>
-<li>LMS module: Week 11: Workflow Design and Audit Rubrics</li>
-<li>Discussion-led: Too Much, Too Little, Just Enough</li>
-<li>Short form: The Allocation Map</li>
+<li>Seminar: Who Is Behind the Agent?</li>
+<li>LMS module: Week 11: Identity, Consent and Work</li>
+<li>Discussion-led: Verified, Allowed, Answerable</li>
+<li>Short form: Identity Is Not Permission</li>
 </ul>
 <h3 id="session-overview-60-minutes">Session overview (60 minutes)</h3>
 <table>
@@ -220,197 +348,298 @@ Engineering Workflow</p>
 <tr class="header">
 <th>Time</th>
 <th>Duration</th>
-<th>Block</th>
-<th>Core activity and pedagogical focus</th>
+<th>Part</th>
+<th>What happens</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>0:00–0:10</td>
 <td>10 min</td>
-<td>1. Continuity, Framing &amp; Norms</td>
-<td>The housing office workflow from Week 10; open Module 5</td>
+<td>1. Recap and Today's Question</td>
+<td>The grant report sent in the director's name; close Module 4</td>
 </tr>
 <tr class="even">
 <td>0:10–0:25</td>
 <td>15 min</td>
-<td>2. Conceptual Framing</td>
-<td>The allocation map; how the term's checklists fit a workflow;
-writing an audit rubric</td>
+<td>2. New Ideas</td>
+<td>Knowing which agent is acting, and proof of human; consent and data;
+effects on work and the Jevons paradox</td>
 </tr>
 <tr class="odd">
 <td>0:25–0:50</td>
 <td>25 min</td>
-<td>3. Subtle Applied Lab &amp; Synthesis</td>
-<td>Pair critique of three capstone workflow drafts (15 min), then a
-Deliberate Workflow Rubric (10 min)</td>
+<td>3. Lab: Try It, Then Build a Checklist</td>
+<td>Pairs examine three cases about rules and responsibility (15 min),
+then build an Agent Responsibility Checklist (10 min)</td>
 </tr>
 <tr class="even">
 <td>0:50–1:00</td>
 <td>10 min</td>
-<td>4. Exit Ticket &amp; Bridge</td>
-<td>One revision to your own capstone; Week 12 logistics</td>
+<td>4. Exit Ticket and Next Week</td>
+<td>Map who answers for one job handed to an agent; preview Week 12</td>
 </tr>
 </tbody>
 </table>
 <h3 id="detailed-instructor-guide">Detailed instructor guide</h3>
-<h4 id="block-1-continuity-framing--norms-10-minutes">Block 1.
-Continuity, Framing &amp; Norms (10 minutes)</h4>
+<h4 id="part-1-recap-and-todays-question-10-minutes">Part 1. Recap and
+Today's Question (10 minutes)</h4>
+<p><strong>Objective:</strong> Move from finding failures to asking who
+answers for them, and close Module 4.</p>
 <ul>
-<li>Read the bridge: if you had to design the workflow, where would the
-human checkpoints go? Take answers (4 min).</li>
-<li>Open Module 5: everything from the term now applies at once (3
+<li>Read the bridge: who is responsible when an agent acts in someone's
+name, and how would anyone know it was an agent? Take answers (4
 min).</li>
-<li>Capstone reminder: toolkits are due this week; next week is the
-defense (3 min).</li>
+<li>Recall Week 5's apparent authority. The law has long held a person
+(the "principal") responsible for an agent acting within the authority
+they gave it (3 min).</li>
+<li>Define <strong>governance</strong>: the rules for a technology and
+who enforces them. It includes laws, company policies, school rules and
+professional norms. Close Module 4: last week we traced failures; this
+week asks who answers for them, and what agents do to work and consent
+(3 min).</li>
 </ul>
-<h4 id="block-2-conceptual-framing-the-allocation-map-15-minutes">Block
-2. Conceptual Framing: The Allocation Map (15 minutes)</h4>
-<p><strong>Part A. The allocation map (5 min)</strong></p>
-<p>A workflow is a set of phases, each assigned to human judgment,
-engineered computation, an agent, or an audit step, with a reason.</p>
+<h4 id="part-2-new-ideas-identity-consent-and-work-15-minutes">Part 2.
+New Ideas: Identity, Consent and Work (15 minutes)</h4>
+<p><strong>Objective:</strong> Separate four questions (which agent,
+whether a person is behind it, what it may do, who is liable); connect
+agents to consent; and look at evidence about work.</p>
+<p><strong>A. Three questions about an agent online, and a fourth (6
+min)</strong></p>
 <table>
 <thead>
 <tr class="header">
-<th>Phase</th>
-<th>Allocation options</th>
-<th>Course checklist that applies</th>
+<th>Question</th>
+<th>What answers it</th>
+<th>Example in 2026</th>
+<th>What it doesn't answer</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Framing the question</td>
-<td>Human</td>
-<td>Week 1</td>
+<td>Which software is this?</td>
+<td>Signed requests that prove which agent is asking</td>
+<td>Web Bot Auth, a draft internet standard written by engineers at
+Cloudflare and Google; networks such as Cloudflare and Akamai check the
+signatures</td>
+<td>Whether it should be doing this</td>
 </tr>
 <tr class="even">
-<td>Gathering sources</td>
-<td>Human, compute, agent</td>
-<td>Weeks 2, 5, 10</td>
+<td>Is a real person behind it?</td>
+<td><strong>Proof of human</strong>: ways to show online that a real
+person is there, linked to an agent</td>
+<td>World's AgentKit, launched in beta on March 17, 2026, which lets a
+person lend an iris-verified World ID to an agent</td>
+<td>Whether that person made this decision</td>
 </tr>
 <tr class="odd">
-<td>Processing material</td>
-<td>Compute, local or cloud</td>
-<td>Weeks 3, 4, 7</td>
-</tr>
-<tr class="even">
-<td>Analysis and interpretation</td>
-<td>Human, with compute support</td>
-<td>Weeks 1, 6</td>
-</tr>
-<tr class="odd">
-<td>Writing</td>
-<td>Human</td>
-<td>Week 1</td>
-</tr>
-<tr class="even">
-<td>Verification</td>
-<td>Human and external checks</td>
-<td>Weeks 6, 9</td>
-</tr>
-<tr class="odd">
-<td>Disclosure</td>
-<td>Human</td>
-<td>Course AI policy</td>
+<td>What may it do?</td>
+<td>Permissions and payment approval</td>
+<td>Shopping-agent programs from the card networks; Week 5's
+permissions</td>
+<td>Who is liable when it goes wrong</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Part B. Writing an audit rubric (5 min)</strong></p>
-<p>An audit rubric states, for each phase, what evidence would show the
-workflow worked: samples checked, errors logged, costs estimated.</p>
-<p><strong>Part C. Two failure directions (5 min)</strong></p>
-<p>Proportionality fails in both directions: delegating too much
-(dispossession of judgment) and too little (spending human judgment on
-mechanical work).</p>
-<h4 id="block-3-subtle-applied-lab--criteria-synthesis-25-minutes">Block
-3. Subtle Applied Lab &amp; Criteria Synthesis (25 minutes)</h4>
-<p><strong>Setup (2 min).</strong> Pairs. "These are three capstone
-drafts from a previous cohort (constructed). Each student worked hard.
-Decide whether the allocation is proportional."</p>
+<ul>
+<li><strong>Critics and alternatives.</strong> World's iris-based ID has
+faced scrutiny from regulators and privacy concerns as it has grown.
+People who work on digital identity argue that agents need accountable
+permission, matched to the setting, more than one universal proof of
+being human: a ticket sale, a bank and a forum need different
+assurances.</li>
+<li><strong>The fourth question: who is liable?</strong> It is
+unsettled. Positions students will meet: the person is responsible for
+an agent acting within its authority (agency law, Week 5); the companies
+that make and run the agent share responsibility, as with other
+products; responsibility follows whoever set the permissions. Present
+these as positions, not answers.</li>
+</ul>
+<p><strong>B. Consent and data (4 min)</strong></p>
+<ul>
+<li>Agents read and collect at scale. Whether the people whose words or
+records are collected agreed to that use, especially for training
+models, is unsettled.</li>
+<li>Week 4's lesson from research ethics applies: consent is given for a
+specific use.</li>
+</ul>
+<p><strong>C. Work: efficiency and total demand (5 min)</strong></p>
+<ul>
+<li><strong>Effects on work.</strong> Using payroll data, Brynjolfsson,
+Chandar and Chen found that early-career workers (ages 22–25) in the
+jobs most exposed to AI saw a relative drop in employment after
+generative AI spread: 13 percent in the August 2025 version of their
+working paper, revised to 16 percent in November 2025. Employment for
+experienced workers in the same jobs held steady. The change came
+through jobs rather than wages, and the drops were concentrated where AI
+does the work rather than helping people do it. Note the revision:
+working papers change, and a careful reader cites the version.</li>
+<li><strong>The Jevons paradox.</strong> In <em>The Coal Question</em>
+(1865), William Stanley Jevons argued that using coal more efficiently
+would increase, not reduce, total coal use. In short: when something
+gets cheaper to do, people often do so much more of it that total use
+goes up. Economists call the general pattern a rebound effect; Jevons's
+case is the extreme one, where the rebound is bigger than the saving.
+Week 7 showed it in energy: energy per prompt fell while total demand
+rose. Applied to knowledge work: cheaper drafting can increase how much
+drafting is asked for.</li>
+</ul>
+<h4 id="part-3-lab-try-it-then-build-a-checklist-25-minutes">Part 3.
+Lab: Try It, Then Build a Checklist (25 minutes)</h4>
+<p><strong>Objective:</strong> Tell apart what checking identity, giving
+permission and gaining efficiency establish from what they leave open,
+and build a checklist for responsibility.</p>
+<p><strong>Setup (2 min).</strong> Pairs. "Each case involves a system
+that is verified, permitted or efficient. Decide who is responsible for
+what."</p>
 <h5 id="lab-handout-constructed-for-teaching">Lab handout (constructed
 for teaching)</h5>
-<p><strong>Case 1. The Complete Pipeline</strong></p>
+<p><strong>Case 1. The Housing Office</strong></p>
 <blockquote>
-<p>A history student's thesis on Reconstruction-era newspapers in Ohio.
-An always-on agent searches digitized newspapers nightly, a local model
-extracts articles, a reasoning model proposes the thesis argument and
-outline, a writer agent drafts chapters, a critic agent checks citations
-against the archive, and the student reviews the final draft. Provenance
-travels with every claim; sampling covers the whole run; energy is
-estimated per chapter.</p>
+<p>A sociology student interning at a city housing office studies the
+effect of AI drafting. Time to write an inspection report fell from 90
+to 20 minutes. The supervisor then required reports for every
+inspection, not only violations, and added two new report types. Total
+report-writing hours rose. That year the office didn't fill an
+entry-level writer position. The student's memo measures time per report
+and total hours, interviews staff, and notes that the city cut the
+department's budget the same year.</p>
 </blockquote>
-<p><strong>Case 2. The Clean Hands</strong></p>
+<p><strong>Case 2. The Group Tickets</strong></p>
 <blockquote>
-<p>A public health history student studying 300 pages of handwritten
-letters from the 1918 influenza epidemic in a county archive bans all AI
-use except spellcheck. She transcribes every page by hand. By week 10
-she has finished transcription and has two weeks for analysis.</p>
+<p>A theater studies student organizes a class trip to a popular play.
+The box office sells one ticket per verified human, to stop scalping,
+and accepts agents that carry proof of human. Eleven classmates each
+link their verified identity to her agent, which buys twelve tickets in
+four seconds when sales open. Every check passes.</p>
 </blockquote>
-<p><strong>Case 3. The Heritage Language Toolkit</strong></p>
+<p><strong>Case 3. The Verified Collector</strong></p>
 <blockquote>
-<p>A linguistics student documenting Pennsylvania Dutch with speakers in
-an Ohio community. Her community agreement says recordings may not leave
-her encrypted laptop. Elicitation sessions and interpretation are human
-only. A local model produces first-pass transcriptions, which she
-corrects. A cloud model is used only for published, public-domain
-grammars. A read-only agent watches a public dictionary project for
-updates. Her audit rubric checks transcription error rates on a sample,
-logs every correction, and estimates energy. The rubric has no step in
-which community members review entries.</p>
+<p>A digital humanities project's agent signs its requests as a verified
+agent. A small county historical society's website allows verified
+agents, and its terms permit "research use" of its digitized
+newsletters. The project, an academic study of rural community life, has
+its agent download all 40,000 pages over one night; the volunteer-run
+site is slow the next day. The newsletters include decades of obituaries
+naming surviving relatives and their towns. The team plans to train a
+model further on the collection and release it to other researchers.</p>
 </blockquote>
 <p><strong>Instructor key (not on the handout)</strong></p>
 <ul>
-<li><strong>Case 1.</strong> Technically excellent; the thesis argument
-was delegated (Week 1, productive friction).</li>
-<li><strong>Case 2.</strong> Disproportionate in the other direction: a
-local handwriting model with human verification would have freed time
-for analysis.</li>
-<li><strong>Case 3.</strong> Strong design; the rubric omits the people
-affected (Week 10).</li>
+<li><strong>Case 1. Jevons in an office, and a careful memo.</strong>
+Cheaper reports led to more reports and more total hours: the rebound
+pattern. The unfilled entry-level position fits the Stanford finding,
+but the budget cut is another possible cause [a confound]; her memo is
+right to name it rather than claim a cause. This is the case where the
+student's analysis is the well-designed piece of work, and it comes
+first this week.</li>
+<li><strong>Case 2. Twelve humans, one decision.</strong> Every proof
+was genuine, and arguably the policy's purpose (one ticket per person
+who wants to attend) was honored. But the check confirmed twelve humans
+behind one agent, not twelve decisions. Ask whether that matters for a
+class trip, and whether it would matter for a scalper with twelve
+willing friends. Listen for students who distinguish a person behind it
+from a person deciding.</li>
+<li><strong>Case 3. Verified, permitted, and still unresolved.</strong>
+Identity was verified and research use was permitted. Whether "research
+use" covers training and releasing a model is open to dispute, and the
+people named in the obituaries were never asked anything. The overnight
+download also put a cost on a small volunteer organization (Week 7's
+right-sizing). Connect to Week 4: consent is given for a specific
+use.</li>
 </ul>
 <h5 id="pair-discussion-13-min">Pair discussion (13 min)</h5>
 <ol type="1">
-<li><strong>Case 1:</strong> What is missing, despite all the
-safeguards?</li>
-<li><strong>Case 2:</strong> What did avoiding AI cost?</li>
-<li><strong>Case 3:</strong> Who is missing from the rubric?</li>
+<li><strong>Case 1:</strong> What did the efficiency gain cause, and
+what can the student conclude about the unfilled position?</li>
+<li><strong>Case 2:</strong> Every check passed. Was the box office's
+goal met?</li>
+<li><strong>Case 3:</strong> What did verification establish, and what
+did it not?</li>
 </ol>
-<h5
-id="whole-class-synthesis-deliberate-workflow-rubric-10-min">Whole-class
-synthesis: Deliberate Workflow Rubric (10 min)</h5>
+<h5 id="whole-class-checklist-10-min">Whole-class checklist (10
+min)</h5>
+<p>Debrief each case for about a minute and a half (5 min), then build
+the <strong>Agent Responsibility Checklist</strong> (5 min):</p>
 <ol type="1">
-<li><strong>Allocation with reasons.</strong></li>
-<li><strong>Boundaries.</strong></li>
-<li><strong>Evidence.</strong></li>
-<li><strong>Audit and disclosure.</strong></li>
+<li><strong>Identity is not permission:</strong> Knowing which agent
+this is doesn't settle whether it should be doing this, at this
+scale.</li>
+<li><strong>A person behind it is not a person deciding:</strong> Ask
+whether each action handed to an agent traces back to a person's actual
+decision.</li>
+<li><strong>Consent goes with the data:</strong> Permission for one use,
+such as reading for research, doesn't automatically extend to another,
+such as training and release.</li>
+<li><strong>Count total effects:</strong> Efficiency per task can raise
+total demand, and the costs of change may fall on people entering the
+field.</li>
 </ol>
-<h4 id="block-4-exit-ticket--week-12-bridge-10-minutes">Block 4. Exit
-Ticket &amp; Week 12 Bridge (10 minutes)</h4>
-<p><strong>Exit ticket (7 min).</strong> For your capstone:</p>
+<h4 id="part-4-exit-ticket-and-next-week-10-minutes">Part 4. Exit Ticket
+and Next Week (10 minutes)</h4>
+<p><strong>Exit ticket: who answers for it? (7 min).</strong> For one
+task you would hand to an agent, write three lines:</p>
 <ol type="1">
-<li><strong>Weakest phase:</strong> where is your allocation hardest to
-defend?</li>
-<li><strong>Revision:</strong> one change.</li>
-<li><strong>Evidence:</strong> what will you show?</li>
+<li><strong>The job:</strong> What exactly would it do, and in whose
+name?</li>
+<li><strong>Who answers:</strong> If it went wrong, who should answer,
+and would the people affected know an agent was involved?</li>
+<li><strong>Others affected:</strong> Whose data, time or work does it
+touch, and were they asked?</li>
 </ol>
-<p><strong>Bridge (3 min).</strong> Next week: defend your toolkit.</p>
+<p><strong>Bridge to Week 12 (3 min).</strong> Return to Case 1.
+Impressed by her memo, the supervisor asks the intern to design the
+office's AI-assisted reporting workflow for next year. Ask: where would
+you put the human checkpoints, what would run on the office's own
+computers or in the cloud, and how would you audit it? Module 5 begins
+next week with exactly that task: designing a deliberate workflow of
+your own, using every checklist from the term.</p>
+<p><strong>Closing bridge question:</strong> If you had to design the
+workflow, where would the human checkpoints go?</p>
+<h3 id="sources">Sources</h3>
+<ul>
+<li>Brynjolfsson, E., Chandar, B., and Chen, R. "Canaries in the Coal
+Mine? Six Facts about the Recent Employment Effects of Artificial
+Intelligence." Stanford Digital Economy Lab working paper, August 2025;
+updated November 2025. <a
+href="https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/">https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/</a>
+(accessed 2026-11-16).</li>
+<li>Jevons, W. S. <em>The Coal Question</em>. London: Macmillan,
+1865.</li>
+<li>TechCrunch. "World launches tool to verify humans behind AI shopping
+agents." March 17, 2026. <a
+href="https://techcrunch.com/2026/03/17/world-launches-tool-to-verify-humans-behind-ai-shopping-agents/">https://techcrunch.com/2026/03/17/world-launches-tool-to-verify-humans-behind-ai-shopping-agents/</a>
+(accessed 2026-11-16).</li>
+<li>WorkOS. "Web Bot Auth: How to identify AI agents and set policy for
+them." October 19, 2026 (draft-ietf-webbotauth-httpsig-protocol, authors
+at Cloudflare and Google). <a
+href="https://workos.com/blog/web-bot-auth-identify-ai-agents">https://workos.com/blog/web-bot-auth-identify-ai-agents</a>
+(accessed 2026-11-16).</li>
+<li>Dock Labs. "Inside World ID: How 'Proof of Human' Works." February
+23, 2026 (accountable delegation and context-matched credentials). <a
+href="https://www.dock.io/post/inside-world-id-how-proof-of-human-works-video-and-takeaways">https://www.dock.io/post/inside-world-id-how-proof-of-human-works-video-and-takeaways</a>
+(accessed 2026-11-16).</li>
+</ul>
 <h2 id="version-history">Version history</h2>
 <ul>
 <li><strong>v1</strong>, 2026-11-16, Claude Opus 5.5: First draft from
 the generation template.</li>
 <li><strong>v2</strong>, 2026-11-16, Claude Opus 5.5: Revised after the
-stress-test audit: 8 findings, including a complete allocation map,
-consistency with the AI policy, rubric descriptors, the learning-goal
-distinction, a subtler Case 1 and assigned readings for Week 12.</li>
+stress-test audit: 8 findings, including sourced figures with the
+working paper's revision, critics of proof of human, neutral liability
+positions, a harder Case 2 and a bridge into workflow design.</li>
 <li><strong>v3</strong>, 2026-11-22, Claude Opus 5.5 at instructor's
-direction: Allocation map and rubric updated for the redesigned Week 8.
+direction: Draft 3: renumbered from Draft 2 Week 10 and rewritten in
+plain language for the 15-week Honors edition.
 <ul>
-<li>Allocation map: Week 8's checklist moves from gathering sources to
-choosing and processing with models.</li>
-<li>Rubric 'Evidence' criterion now names a task evaluation as strong
-evidence.</li>
-<li>Reason: Instructor decision, 2026-11-22: Week 8 redesigned around
-evaluations for model selection (2026-draft-2).</li>
+<li>Renumbered to Week 11; closes Module 4; bridges to Week 12.</li>
+<li>All student-facing text rewritten in plain language against the
+approved word list (0 replaced terms; reading level grade 8.9).</li>
+<li>Defines governance; uses the word-list definitions of proof of human
+and the Jevons paradox; returns to apparent authority (Week 5).</li>
+<li>Lab cases reordered: the well-designed memo (Housing Office) is now
+Case 1; the bridge builds on it.</li>
+<li>Checklist renamed 'Agent Responsibility Checklist'.</li>
 </ul></li>
 </ul>
 </body></html>

@@ -3,37 +3,121 @@
   "version": "v1",
   "sourceLesson": "lesson.md",
   "blocks": [
-    {"block": 1, "start": "0:00", "end": "0:01", "name": "Start", "short": "Start"},
-    {"block": 2, "start": "0:01", "end": "0:21", "name": "Defenses 1–2", "short": "Defenses 1–2"},
-    {"block": 3, "start": "0:21", "end": "0:41", "name": "Defenses 3–4", "short": "Defenses 3–4"},
-    {"block": 4, "start": "0:41", "end": "1:00", "name": "Defenses 5–6", "short": "Defenses 5–6"}
+    {
+      "block": 1,
+      "start": "0:00",
+      "end": "0:01",
+      "name": "Start",
+      "short": "Start"
+    },
+    {
+      "block": 2,
+      "start": "0:01",
+      "end": "0:21",
+      "name": "Defenses 1–2",
+      "short": "Defenses 1–2"
+    },
+    {
+      "block": 3,
+      "start": "0:21",
+      "end": "0:41",
+      "name": "Defenses 3–4",
+      "short": "Defenses 3–4"
+    },
+    {
+      "block": 4,
+      "start": "0:41",
+      "end": "1:00",
+      "name": "Defenses 5–6",
+      "short": "Defenses 5–6"
+    }
   ],
   "slides": [
-    {"type": "title", "kicker": "Week 14 · Module 5: Your Workflow and Its Defense", "title": "Oral Defenses I", "subtitle": "Six defenses, ten minutes each",
-     "notes": "Timer visible. Order and examiners on the board."},
-    {"type": "table", "block": 1, "heading": "Each defense: 10 minutes",
-     "columns": ["Minutes", "What happens"],
-     "rows": [["0–3", "You present: your who-does-what map, key choices and reasons"],
-       ["3–8", "Questions: first examiner, second examiner, then the instructor"],
-       ["8–9", "Everyone scores in silence"],
-       ["9–10", "Changeover"]],
-     "notes": "0:00–0:01. The timer is firm for everyone. Examiners help classmates show what they understand. 'I don't know, and here's how I'd find out' is a good answer."},
-    {"type": "terms", "block": 1, "heading": "What the rubric looks for",
-     "items": [{"term": "Explain the workflow", "def": "Walk through the steps and how they connect, including where work is checked."},
-       {"term": "Justify the choices", "def": "What thinking each of your steps protects, and why each hand-off is safe enough."},
-       {"term": "Answer a challenge", "def": "Answer the question asked; adjust or defend the design with evidence."},
-       {"term": "Name the limits", "def": "What it can't guarantee, and how you'd find out or what would change it."}],
-     "notes": "Leave available to show between defenses."},
-    {"type": "prompts", "block": 2, "heading": "Everyone else: one question per defense",
-     "items": ["On a card: the presenter's name and one question you would have asked.",
-       "Ask about reasoning: why, what if, what can't it do.",
-       "Cards go to the presenter afterwards as feedback."],
-     "notes": "Show during the first changeover. Cards count toward participation."},
-    {"type": "statement", "block": 2, "heading": "Defense in progress", "text": "Why is this workflow right-sized?",
-     "caption": "Explain · Justify · Answer a challenge · Name the limits",
-     "notes": "Leave this up during defenses. Stop presentations at 3:00, questions at 8:00. Ask every student a 'limits' question."},
-    {"type": "bridge", "block": 4, "label": "After today", "text": "What did today's questions show you that the written toolkits didn't?",
-     "next": "Week 15: Oral Defenses II",
-     "notes": "After defense 6. Thank the examiners. Record scores, examiner judgments, timing and one note per defense right away."}
+    {
+      "type": "title",
+      "kicker": "Week 14 · Module 5: Your Workflow and Its Defense",
+      "title": "Oral Defenses I",
+      "subtitle": "Six defenses, ten minutes each",
+      "notes": "Timer visible. Order and examiners on the board."
+    },
+    {
+      "type": "table",
+      "block": 1,
+      "heading": "Each defense: 10 minutes",
+      "columns": [
+        "Minutes",
+        "What happens"
+      ],
+      "rows": [
+        [
+          "0–3",
+          "You present: your who-does-what map, key choices and reasons"
+        ],
+        [
+          "3–8",
+          "Questions: first examiner, second examiner, then the instructor"
+        ],
+        [
+          "8–9",
+          "Everyone scores in silence"
+        ],
+        [
+          "9–10",
+          "Changeover"
+        ]
+      ],
+      "notes": "0:00–0:01. The timer is firm for everyone. Examiners help classmates show what they understand. 'I don't know, and here's how I'd find out' is a good answer."
+    },
+    {
+      "type": "terms",
+      "block": 1,
+      "heading": "What the rubric looks for",
+      "items": [
+        {
+          "term": "Explain the workflow",
+          "def": "Walk through the steps and how they connect, including where work is checked."
+        },
+        {
+          "term": "Justify the choices",
+          "def": "What thinking each of your steps protects, and why each hand-off is safe enough."
+        },
+        {
+          "term": "Answer a challenge",
+          "def": "Answer the question asked; adjust or defend the design with evidence."
+        },
+        {
+          "term": "Name the limits",
+          "def": "What it can't guarantee, and how you'd find out or what would change it."
+        }
+      ],
+      "notes": "Leave available to show between defenses."
+    },
+    {
+      "type": "prompts",
+      "block": 2,
+      "heading": "Everyone else: one question",
+      "items": [
+        "On a card: the presenter's name and one question you would have asked.",
+        "Ask about reasoning: why, what if, what can't it do.",
+        "Cards go to the presenter afterwards as feedback."
+      ],
+      "notes": "Show during the first changeover. Cards count toward participation."
+    },
+    {
+      "type": "statement",
+      "block": 2,
+      "heading": "Defense in progress",
+      "text": "Why is this workflow right-sized?",
+      "caption": "Explain · Justify · Answer a challenge · Name the limits",
+      "notes": "Leave this up during defenses. Stop presentations at 3:00, questions at 8:00. Ask every student a 'limits' question."
+    },
+    {
+      "type": "bridge",
+      "block": 4,
+      "label": "After today",
+      "text": "What did today's questions show you that the written toolkits didn't?",
+      "next": "Week 15: Oral Defenses II",
+      "notes": "After defense 6. Thank the examiners. Record scores, examiner judgments, timing and one note per defense right away."
+    }
   ]
 }

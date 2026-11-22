@@ -1,14 +1,12 @@
-<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1
-id="week-3-interface-design-from-prompt-engineering-to-system-harnesses">Week
-3: Interface Design: From Prompt Engineering to System Harnesses</h1>
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-3-writing-instructions-you-can-check">Week 3: Writing
+Instructions You Can Check</h1>
 <h2 id="session-title-options">Session title options</h2>
-<p><strong>Primary (syllabus):</strong> Interface Design: From Prompt
-Engineering to System Harnesses</p>
+<p><strong>Primary (syllabus):</strong> Writing Instructions You Can
+Check</p>
 <p><strong>Alternatives:</strong></p>
 <ul>
 <li>Seminar: Writing the Job Description</li>
-<li>LMS module: Week 3: System Prompts, Examples and Structured
-Outputs</li>
+<li>LMS module: Week 3: System Prompts, Examples and Set Formats</li>
 <li>Discussion-led: Perfectly Formatted, Quietly Wrong</li>
 <li>Short form: Show Your Evidence First</li>
 </ul>
@@ -18,44 +16,44 @@ Outputs</li>
 <tr class="header">
 <th>Time</th>
 <th>Duration</th>
-<th>Block</th>
-<th>Core activity and pedagogical focus</th>
+<th>Part</th>
+<th>What happens</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>0:00–0:10</td>
 <td>10 min</td>
-<td>1. Continuity, Framing &amp; Norms</td>
-<td>Return to the Week 2 archive case: the student could not see what
-the model used. Frame today as designing instructions that make the work
-visible</td>
+<td>1. Recap and Today's Question</td>
+<td>Return to the Week 2 archive case: the student couldn't see what the
+model used. Today is about instructions that make the work visible</td>
 </tr>
 <tr class="even">
 <td>0:10–0:25</td>
 <td>15 min</td>
-<td>2. Conceptual Framing</td>
-<td>System prompts, tagged sections, few-shot examples, constraints,
-structured outputs and validation steps</td>
+<td>2. New Ideas</td>
+<td>System prompts, labeled sections, examples, "don't" rules, a set
+format for the answer, and an evidence step</td>
 </tr>
 <tr class="odd">
 <td>0:25–0:50</td>
 <td>25 min</td>
-<td>3. Subtle Applied Lab &amp; Synthesis</td>
-<td>Pair critique of three instruction designs (15 min), then a Harness
-Design Checklist (10 min)</td>
+<td>3. Lab: Try It, Then Build a Checklist</td>
+<td>Pairs examine three instruction designs (15 min), then build an
+Instruction Design Checklist (10 min)</td>
 </tr>
 <tr class="even">
 <td>0:50–1:00</td>
 <td>10 min</td>
-<td>4. Exit Ticket &amp; Bridge</td>
-<td>Draft a three-line harness for a real task; preview Week 4</td>
+<td>4. Exit Ticket and Next Week</td>
+<td>Draft three lines of instructions for a real task; preview Week
+4</td>
 </tr>
 </tbody>
 </table>
 <h2 id="detailed-instructor-guide">Detailed instructor guide</h2>
-<h3 id="block-1-continuity-framing--norms-10-minutes">Block 1.
-Continuity, Framing &amp; Norms (10 minutes)</h3>
+<h3 id="part-1-recap-and-todays-question-10-minutes">Part 1. Recap and
+Today's Question (10 minutes)</h3>
 <p><strong>Objective:</strong> Turn the Week 2 bridge into today's
 design problem, and close Module 1 by moving from what the model does to
 how we instruct it.</p>
@@ -65,78 +63,89 @@ model show what it used before it answers?</em> Take answers. Most will
 be single sentences a student would type into a chat box. Write two or
 three on the board.</p>
 <p><strong>Name the shift (3 min).</strong> A chat message is a request.
-Today is about designing the environment a request lands in: standing
-instructions, examples, required formats and checkpoints. Keep the
-stance from Weeks 1 and 2: when an output goes wrong, ask what in the
-design allowed it, not who was careless.</p>
-<p><strong>Place the week in the arc (3 min).</strong> This closes
-Module 1. Week 1 asked who should do the thinking; Week 2 asked what the
-model does with what it is given; Week 3 asks how to instruct it so its
-work can be checked. Module 2 then asks where models run and what
-happens when they act on their own.</p>
+Today is about designing what surrounds the request: standing
+instructions, examples, a required format and points where the work is
+checked. Keep the stance from Weeks 1 and 2: when an output goes wrong,
+ask what in the design allowed it, not who was careless.</p>
+<p><strong>Place the week (3 min).</strong> This closes Module 1. Week 1
+asked who should do the thinking; Week 2 asked what the model does with
+what it is given; Week 3 asks how to instruct it so its work can be
+checked. Module 2 then asks where models run and what happens when they
+act on their own.</p>
 <h3
-id="block-2-conceptual-framing-requests-harnesses-and-forms-15-minutes">Block
-2. Conceptual Framing: Requests, Harnesses and Forms (15 minutes)</h3>
-<p><strong>Objective:</strong> Define the components of a deliberate
-interface, and be precise about what each can and cannot guarantee.</p>
-<p><strong>Part A. Three components of a harness (5 min)</strong></p>
+id="part-2-new-ideas-requests-instructions-and-forms-15-minutes">Part 2.
+New Ideas: Requests, Instructions and Forms (15 minutes)</h3>
+<p><strong>Objective:</strong> Name the parts of well-designed
+instructions, and be precise about what each part can and can't
+guarantee.</p>
+<p><strong>A. Three parts of instructions and checks (5
+min)</strong></p>
 <ul>
-<li><strong>Standing instructions (the system prompt).</strong>
-Instructions that apply to every turn: the model's role, the scope of
-the task, and the rules, including Week 1's negative constraints. Labels
-such as <code>&lt;instructions&gt;</code>, <code>&lt;sources&gt;</code>
-and <code>&lt;question&gt;</code> (tagged sections) separate
-instructions from the material being worked on, so neither the model nor
-the reader confuses the two.</li>
-<li><strong>Examples (few-shot).</strong> One or more worked examples of
-an input and the desired output. Examples are powerful because the model
-imitates them, which is also their risk.</li>
-<li><strong>Required output and a validation step.</strong> A fixed
-format, such as a table with set columns or a JSON object with named
-fields, plus an intermediate step the model must complete before
-concluding, such as listing its evidence with locations.</li>
+<li>A <strong>prompt</strong> is the instruction you give an AI tool. A
+<strong>system prompt</strong> is a set of standing instructions the
+tool follows in every reply: the model's role, the scope of the task,
+and the rules, including Week 1's "don't" rules. Labels such as
+<code>&lt;instructions&gt;</code>, <code>&lt;sources&gt;</code> and
+<code>&lt;question&gt;</code> mark <strong>labeled sections</strong>.
+They keep the rules apart from the material being worked on, so neither
+the model nor the reader confuses the two.</li>
+<li><strong>Examples.</strong> One or more worked examples of an input
+and the answer you want. Examples are powerful because the model
+imitates them. That is also their risk.</li>
+<li><strong>A set format and an evidence step.</strong> A fixed format
+for the answer, such as a table with set columns or a form with named
+fields, plus a step the model must complete before concluding, such as
+listing its evidence with locations. That step is a
+<strong>checkpoint</strong>: a point where a person reviews the work
+before it continues.</li>
 </ul>
-<p>A <strong>harness</strong> is all three together: the designed
-environment the model works inside.</p>
-<p><strong>A correction to carry all term (1 min).</strong> You will see
-the phrase "deterministic constraints." A required format makes outputs
-more <em>consistent in shape</em>. It does not make them deterministic.
-Week 2 still applies: the content is generated by probability, so the
-same harness can produce different content on different runs, and a
-perfectly formatted answer can be wrong.</p>
-<p><strong>Part B. Live rewrite (3 min).</strong> Take Week 2's archive
+<p>Together, these make up the model's <strong>instructions and
+checks</strong>: everything around a request that shapes how the model
+works.</p>
+<p><em>Instructor note:</em> four terms land in these 5 minutes.
+"Prompt" needs only a sentence, since students already use the word;
+spend the time on the system prompt and the checkpoint. [Research term
+for the whole set: harness.]</p>
+<p><strong>A correction to carry all term (1 min).</strong> You may read
+that a required format makes a model's answers "deterministic", meaning
+always the same. It doesn't. A required format makes answers more
+consistent in shape. Week 2 still applies: the content is still
+predicted word by word, so the same instructions can give different
+content on different runs, and a perfectly formatted answer can be
+wrong.</p>
+<p><strong>B. Live rewrite (3 min).</strong> Take Week 2's archive
 request ("Which interviewees talk about the union, and what do they
-say?") and rebuild it on the board as a harness: transcripts in tagged
-sections with IDs; step one, list every transcript checked and every
-mention with its location, writing NONE where there is none; step two,
-only then summarize. Ask: what could the student now see that she could
-not see before?</p>
-<p><strong>Part C. Three kinds of instruction (4 min)</strong></p>
+say?") and rebuild it on the board: transcripts in labeled sections with
+IDs; step one, list every transcript checked and every mention with its
+location, writing NONE where there is none; step two, only then
+summarize. Ask: what could the student now see that she couldn't see
+before?</p>
+<p><strong>C. Three kinds of instruction (4 min)</strong></p>
 <table>
 <thead>
 <tr class="header">
 <th>Dimension</th>
-<th>Conversational request</th>
-<th>System harness</th>
-<th>Structured output</th>
+<th>A chat request</th>
+<th>Standing instructions (system prompt)</th>
+<th>A set format for the answer</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>What it controls</td>
-<td>The immediate task</td>
-<td>Role, scope and rules for every turn</td>
+<td>The task in front of you</td>
+<td>Role, scope and rules for every reply</td>
 <td>The shape of the answer</td>
 </tr>
 <tr class="even">
-<td>What it is good at</td>
+<td>What it does well</td>
 <td>Flexibility and speed</td>
 <td>Consistency across many similar tasks</td>
-<td>Comparison and checking at a glance</td>
+<td>Comparing and checking at a glance</td>
 </tr>
 <tr class="odd">
-<td>What it cannot guarantee</td>
-<td>Consistency between attempts</td>
+<td>What it can't guarantee</td>
+<td>The same result twice</td>
 <td>That the rules are followed</td>
 <td>That the content is true</td>
 </tr>
@@ -144,28 +153,28 @@ not see before?</p>
 <td>Analogy</td>
 <td>Asking a research assistant a question</td>
 <td>A job description</td>
-<td>A standardized form</td>
+<td>A standard form</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Part D. Connections (2 min)</strong></p>
+<p><strong>D. Connections (2 min)</strong></p>
 <ul>
 <li>Forms shape what can be recorded. Historians of the census and
 sociologists of bureaucracy have long shown that the categories on a
-form decide what counts as a fact. A schema does the same: a field with
-four allowed values cannot record a fifth possibility.</li>
-<li>Week 2's position effects reappear as design choices: tags and a
-fixed order (sources first, question last) manage context
-deliberately.</li>
+form decide what counts as a fact. A model's answer form does the same:
+a field with four allowed values can't record a fifth possibility.</li>
+<li>Week 2's lesson about placement comes back as a design choice:
+labels and a fixed order (sources first, question last) control what the
+model weighs.</li>
 </ul>
-<h3 id="block-3-subtle-applied-lab--criteria-synthesis-25-minutes">Block
-3. Subtle Applied Lab &amp; Criteria Synthesis (25 minutes)</h3>
-<p><strong>Objective:</strong> Locate where an instruction design
-caused, revealed or concealed an error, and turn those findings into
-design criteria.</p>
+<h3 id="part-3-lab-try-it-then-build-a-checklist-25-minutes">Part 3.
+Lab: Try It, Then Build a Checklist (25 minutes)</h3>
+<p><strong>Objective:</strong> Find where an instruction design caused,
+revealed or hid an error, and turn what you find into design
+criteria.</p>
 <p><strong>Setup (2 min).</strong> Pairs. Tell students: "All three
 students designed their instructions carefully. Find where the design
-itself caused a problem, exposed one, or hid one."</p>
+itself caused a problem, revealed one, or hid one."</p>
 <h4 id="lab-handout-constructed-for-teaching">Lab handout (constructed
 for teaching)</h4>
 <p><strong>Case 1. The Rubric Grader</strong></p>
@@ -182,7 +191,7 @@ followed by the ideal feedback.)</em> <code>&lt;/example&gt;</code>
 <code>&lt;rules&gt;</code> Be encouraging. Do not rewrite the student's
 sentences. <code>&lt;/rules&gt;</code></p>
 <p>She runs it on twelve essays. Feedback is consistent and well
-formatted. An essay that opens with a personal narrative and states its
+formatted. An essay that opens with a personal story and states its
 thesis in the third paragraph receives a 2 for thesis clarity and
 organization, with the comment "Consider stating your thesis in the
 first paragraph, as strong essays do." Her instructor considers it one
@@ -190,24 +199,24 @@ of the strongest essays in the set.</p>
 </blockquote>
 <p><strong>Case 2. The Speech Coder</strong></p>
 <blockquote>
-<p>A political science student is classifying 30 legislative floor
-speeches on a farm bill by how they frame the issue. Her system prompt
-defines four frames (economic, moral, security, local identity) and
-requires this output for each speech:</p>
+<p>A political science student is classifying ("coding") 30 speeches on
+a farm bill from the floor of a legislature, by how each frames the
+issue. Her system prompt defines four frames (economic, moral, security,
+local identity) and requires this form for each speech:</p>
 <p><code>{"speech_id": "", "frame": "economic | moral | security | local identity", "supporting_quote": ""}</code></p>
-<p>All 30 outputs are valid and complete. Spot-checking, she finds that
-two "supporting quotes" are paraphrases presented as quotations, and
-that a procedural speech about amendment timing has been coded
+<p>All 30 answers fill in the form correctly. Spot-checking, she finds
+that two "supporting quotes" are paraphrases presented as quotations,
+and that a procedural speech about amendment timing has been coded
 "economic."</p>
 </blockquote>
-<p><strong>Case 3. The Provenance Gate</strong></p>
+<p><strong>Case 3. The Ownership Record</strong></p>
 <blockquote>
-<p>An art history student is reconstructing the ownership history of a
-19th-century landscape painting for a museum internship. Her sources are
-scanned auction catalogs, dealer stock books and two letters from a
-private family archive that the family shared with her under a
-confidentiality agreement. She pastes all of them into a commercial
-chatbot with this system prompt:</p>
+<p>An art history student is reconstructing the provenance of a
+19th-century landscape painting (the record of who owned it, and when)
+for a museum internship. Her sources are scanned auction catalogs,
+dealer stock books, and two letters from a private family archive that
+the family shared with her under a confidentiality agreement. She pastes
+all of them into a commercial chatbot with this system prompt:</p>
 <p><code>&lt;sources&gt;</code> <em>(each excerpt labeled with an ID and
 page)</em> <code>&lt;/sources&gt;</code> <code>&lt;step_1&gt;</code> For
 each change of ownership, list the source ID and page that supports it.
@@ -224,77 +233,79 @@ stock book where the entry is on page 41.</p>
 <p><strong>Instructor key (not on the handout)</strong></p>
 <ul>
 <li><strong>Case 1. The example became the rubric.</strong> The single
-example was a conventional, thesis-first essay, so "strong" came to mean
-"resembles the example." The rubric words did not change; the standard
-did. Listen for students who propose adding a second, unconventional
-strong example and a rule saying what not to copy from examples (topic,
-structure, length).</li>
-<li><strong>Case 2. A form that cannot say "none."</strong> Two design
+example was a conventional essay with the thesis first, so "strong" came
+to mean "resembles the example." The rubric words didn't change; the
+standard did. Listen for students who propose adding a second,
+unconventional strong example, and a rule saying what not to copy from
+examples (topic, structure, length). [few-shot examples]</li>
+<li><strong>Case 2. A form that can't say "none."</strong> Two design
 causes. The frame field allowed only four values, so a procedural speech
-had to be forced into one: the schema had no exit. The quote field asked
-for a "supporting_quote" but did not require verbatim text with a
-location, so anything quote-shaped satisfied it. The output was valid
-and wrong. Connect to Part D: the form decided what could be
-recorded.</li>
+had to be forced into one: the form had no way out. The quote field
+asked for a "supporting_quote" but didn't require exact text with a
+location, so anything that looked like a quote satisfied it. The answer
+was correctly formatted and wrong. Connect to Part 2D: the form decided
+what could be recorded. [structured output; schema]</li>
 <li><strong>Case 3. Evidence first, and still checked.</strong> The
 design made the most important finding visible: a 1938–1946 gap is the
-central problem in Nazi-era provenance research, and museums investigate
-such gaps under the 1998 Washington Conference Principles on
-Nazi-Confiscated Art. A design that let the model fill the gap with a
-plausible owner would have hidden it. But the evidence list is also
-model output, and one citation was wrong; only her spot check caught it.
-Hold the confidentiality detail for the bridge.</li>
+central problem in research on art taken during the Nazi era, and
+museums investigate such gaps under the 1998 Washington Conference
+Principles on Nazi-Confiscated Art. A design that let the model fill the
+gap with a likely owner would have hidden it. But the evidence list is
+also model output, and one citation was wrong; only her spot check
+caught it. Hold the confidentiality detail for the bridge.</li>
 </ul>
 <h4 id="pair-discussion-13-min">Pair discussion (13 min)</h4>
 <ol type="1">
-<li><strong>Case 1:</strong> The rubric never mentions where a thesis
-should appear. Where did the scoring standard actually come from, and
-what two changes to the prompt would you make?</li>
-<li><strong>Case 2:</strong> Every output passed the format check. What
-did the format fail to guarantee, and what in the schema pushed the
+<li><strong>Case 1:</strong> The rubric never says where a thesis should
+appear. Where did the scoring standard actually come from, and what two
+changes to the prompt would you make?</li>
+<li><strong>Case 2:</strong> Every answer filled in the form correctly.
+What did the form fail to guarantee, and what in the form pushed the
 model to code a procedural speech as "economic"?</li>
 <li><strong>Case 3:</strong> Why might the GAP row be the most valuable
-line in the output? The design required evidence before conclusions; why
+line in the answer? The design required evidence before conclusions; why
 was her spot check still necessary?</li>
 </ol>
-<h4
-id="whole-class-synthesis-harness-design-checklist-10-min">Whole-class
-synthesis: Harness Design Checklist (10 min)</h4>
+<h4 id="whole-class-checklist-10-min">Whole-class checklist (10
+min)</h4>
 <p>Debrief each case for about a minute and a half (5 min) using the
-key, then build the checklist with the class (5 min):</p>
+key, then build the <strong>Instruction Design Checklist</strong> with
+the class (5 min):</p>
 <ol type="1">
-<li><strong>Separate rules from material:</strong> Tag what is
+<li><strong>Separate rules from material:</strong> Label what is
 instruction and what is source, and give every source an ID.</li>
-<li><strong>Examples illustrate; they do not define:</strong> Use more
+<li><strong>Examples illustrate; they don't define:</strong> Use more
 than one example where variety matters, and say what not to copy from
 them.</li>
-<li><strong>Every schema needs an exit:</strong> Include "none,"
-"unclear" or "not found," and require verbatim text with a location
+<li><strong>Every form needs a way out:</strong> Include "none,"
+"unclear" or "not found," and require exact text with a location
 wherever a field claims to quote.</li>
-<li><strong>Evidence before verdict, then a human check:</strong>
-Require the evidence step first, and spot-check it yourself; a
-validation step is still model output.</li>
+<li><strong>Evidence before verdict, then your own check:</strong>
+Require the evidence step first, and spot-check it yourself. The
+evidence step is still model output.</li>
 </ol>
-<h3 id="block-4-exit-ticket--week-4-bridge-10-minutes">Block 4. Exit
-Ticket &amp; Week 4 Bridge (10 minutes)</h3>
-<p><strong>Exit ticket: Three-Line Harness (7 min).</strong> For a real
-task in any course this week, write three lines (no code required):</p>
+<h3 id="part-4-exit-ticket-and-next-week-10-minutes">Part 4. Exit Ticket
+and Next Week (10 minutes)</h3>
+<p><strong>Exit ticket: three lines of instructions (7 min).</strong>
+For a real task in any course this week, write three lines (no code
+needed):</p>
 <ol type="1">
-<li><strong>Role and boundaries:</strong> What is the model doing, and
-what is it explicitly not doing?</li>
-<li><strong>Output format with an exit:</strong> What fields or columns
-will you require, including a "not found" or "unclear" option?</li>
+<li><strong>Role and limits:</strong> What is the model doing, and what
+is it clearly not doing?</li>
+<li><strong>Answer format with a way out:</strong> What fields or
+columns will you require, including a "not found" or "unclear"
+option?</li>
 <li><strong>Evidence step and your check:</strong> What must it show
-before concluding, and which items will you verify yourself?</li>
+before concluding, and which items will you check yourself?</li>
 </ol>
 <p><strong>Bridge to Week 4 (3 min).</strong> Return to Case 3. The
 design worked, but the student pasted two letters from a family archive,
 shared with her under a confidentiality agreement, into a commercial
-chatbot running on a company's servers. Ask: where did those letters go,
-who can see them, and under what terms? Next week opens Module 2 with a
-question students rarely ask: does the model have to run on someone
-else's computer? We will compare closed commercial models with
-open-weights models that can run locally.</p>
+chatbot running on a company's computers. Ask: where did those letters
+go, who can see them, and under what terms? Next week opens Module 2
+with a question students rarely ask: does the model have to run on
+someone else's computer? We will compare closed commercial models with
+open models that can run on your own machine.</p>
 <p><strong>Closing bridge question:</strong> Where did the confidential
 letters go, and does a model have to run on someone else's computer?</p>
 <h2 id="sources">Sources</h2>

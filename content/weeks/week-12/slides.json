@@ -109,7 +109,7 @@
       "turns": [
         {
           "who": "Design",
-          "text": "Human-only elicitation and interpretation; local transcription she corrects; cloud model only for public-domain grammars; read-only agent on a public dictionary feed."
+          "text": "Interviews and interpretation are hers alone; a small model on her laptop transcribes and she corrects; a cloud model only for public-domain grammars; an agent that may only read watches a public dictionary."
         },
         {
           "who": "Rubric",
@@ -127,11 +127,11 @@
       "turns": [
         {
           "who": "Design",
-          "text": "Read-only nightly search agent; local extraction model; a model with long thinking time offers three candidate arguments and she chooses one; writer agent drafts from her outline; critic agent checks every citation; she revises."
+          "text": "A nightly search agent that may only read; a small model on her computer pulls out articles; a model with long thinking time offers three possible arguments and she chooses one; a writer agent drafts from her outline; a critic agent checks every citation; she revises."
         },
         {
           "who": "Safeguards",
-          "text": "Provenance on every claim; sampling across the run; energy per chapter."
+          "text": "Every claim keeps its source; sampling across the run; energy per chapter."
         }
       ],
       "notes": "Key: excellent design, judgment taken away. Week 1 Case 1 at thesis scale. What work did choosing replace?"

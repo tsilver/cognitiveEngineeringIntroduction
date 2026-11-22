@@ -1,12 +1,12 @@
-<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-4-the-open-weights-revolution--local-infrastructure">Week
-4: The Open-Weights Revolution &amp; Local Infrastructure</h1>
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-4-models-you-can-run-yourself">Week 4: Models You Can Run
+Yourself</h1>
 <h2 id="session-title-options">Session title options</h2>
-<p><strong>Primary (syllabus):</strong> The Open-Weights Revolution
-&amp; Local Infrastructure</p>
+<p><strong>Primary (syllabus):</strong> Models You Can Run Yourself</p>
 <p><strong>Alternatives:</strong></p>
 <ul>
 <li>Seminar: Whose Computer Is Thinking?</li>
-<li>LMS module: Week 4: Open Weights, Local Models and Distillation</li>
+<li>LMS module: Week 4: Open Models, Your Own Computer and
+Distillation</li>
 <li>Discussion-led: Open Is Not the Same as Private</li>
 <li>Short form: Where the Model Runs</li>
 </ul>
@@ -16,149 +16,152 @@
 <tr class="header">
 <th>Time</th>
 <th>Duration</th>
-<th>Block</th>
-<th>Core activity and pedagogical focus</th>
+<th>Part</th>
+<th>What happens</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>0:00–0:10</td>
 <td>10 min</td>
-<td>1. Continuity, Framing &amp; Norms</td>
+<td>1. Recap and Today's Question</td>
 <td>The confidential letters from Week 3; open Module 2</td>
 </tr>
 <tr class="even">
 <td>0:10–0:25</td>
 <td>15 min</td>
-<td>2. Conceptual Framing</td>
-<td>Closed and open-weights models; cloud, third-party hosting and local
-execution; quantization and distillation</td>
+<td>2. New Ideas</td>
+<td>Closed and open models; a company's service, a hosting company or
+your own computer; quantization and distillation</td>
 </tr>
 <tr class="odd">
 <td>0:25–0:50</td>
 <td>25 min</td>
-<td>3. Subtle Applied Lab &amp; Synthesis</td>
-<td>Pair critique of three deployment choices (15 min), then a
-Deployment Fit Checklist (10 min)</td>
+<td>3. Lab: Try It, Then Build a Checklist</td>
+<td>Pairs judge three choices about where to run a model (15 min), then
+build a Where Should It Run? Checklist (10 min)</td>
 </tr>
 <tr class="even">
 <td>0:50–1:00</td>
 <td>10 min</td>
-<td>4. Exit Ticket &amp; Bridge</td>
+<td>4. Exit Ticket and Next Week</td>
 <td>Choose where a real task should run; preview Week 5 agents</td>
 </tr>
 </tbody>
 </table>
 <h2 id="detailed-instructor-guide">Detailed instructor guide</h2>
-<h3 id="block-1-continuity-framing--norms-10-minutes">Block 1.
-Continuity, Framing &amp; Norms (10 minutes)</h3>
+<h3 id="part-1-recap-and-todays-question-10-minutes">Part 1. Recap and
+Today's Question (10 minutes)</h3>
 <p><strong>Objective:</strong> Turn the Week 3 bridge into the module's
 opening question.</p>
 <ul>
 <li>Read the bridge: where did the confidential letters go, and does a
 model have to run on someone else's computer? Take answers (4 min).</li>
-<li>Explain that Module 2 is about architecture: where models run (this
-week), how they act on their own (Week 5), and how they correct
-themselves (Week 6) (3 min).</li>
-<li>Note that this is not a lecture on which companies to trust. It is
+<li>Explain that Module 2 is about agents and AI checking its own work.
+It starts with where models run (this week), then how they act on their
+own (Week 5), and how they check their own work (Week 6) (3 min).</li>
+<li>Note that this isn't a lecture on which companies to trust. It is
 about matching where a model runs to what the task needs. Week 3's
-harness still applies wherever the model runs: today changes the
-machine, not the instructions (3 min).</li>
+instructions and checks still apply wherever the model runs: today
+changes the machine, not the instructions (3 min).</li>
 </ul>
-<h3
-id="block-2-conceptual-framing-where-the-model-runs-15-minutes">Block 2.
-Conceptual Framing: Where the Model Runs (15 minutes)</h3>
-<p><strong>Objective:</strong> Distinguish the ways a model can be run,
-and judge what each means for capability, cost, privacy and control.</p>
-<p><strong>Part A. Terms (6 min)</strong></p>
+<h3 id="part-2-new-ideas-where-the-model-runs-15-minutes">Part 2. New
+Ideas: Where the Model Runs (15 minutes)</h3>
+<p><strong>Objective:</strong> Tell apart the ways a model can be run,
+and judge what each means for quality, cost, privacy and control.</p>
+<p><strong>A. Terms (6 min)</strong></p>
 <ul>
-<li><strong>Weights:</strong> the learned numbers that make up a trained
-model. Whoever holds the weights can run the model.</li>
-<li><strong>Closed model:</strong> the developer keeps the weights and
-offers access through its own app or API.</li>
-<li><strong>Open-weights model:</strong> the developer publishes the
-weights for download under a license. This is not the same as open
-source: training data and code are often not released, and licenses
-vary.</li>
-<li><strong>Local inference:</strong> running a model on your own
-hardware, so prompts never leave your machine.</li>
-<li><strong>Quantization:</strong> storing weights at lower precision so
-a model fits on smaller hardware, with some loss of quality.</li>
-<li><strong>Distillation:</strong> training a smaller "student" model on
-the outputs of a larger "teacher" model, so the student imitates the
-teacher's behavior on a range of tasks at a fraction of the size.</li>
-<li><strong>Board calculation (1 min).</strong> At 4-bit precision each
-weight takes half a byte. An 8-billion-parameter model therefore needs
-roughly 4–5 GB of memory and runs on a recent laptop; a
-120-billion-parameter model needs about 60 GB and does not.</li>
-<li><strong>Discussion prompt.</strong> Humanities students know "open
+<li><strong>Weights:</strong> the numbers a model learns in training.
+They are the model. Whoever holds the weights can run it. A model's size
+is usually given as its number of weights (also called parameters).</li>
+<li><strong>Closed model:</strong> a model you can only use through the
+company's service, in its app or through its connection for software (an
+API). You can't download it.</li>
+<li><strong>Open model (open-weights):</strong> a model whose trained
+numbers are published, so anyone can download and run it under a
+license. This isn't the same as open source: the training data and code
+are often not released, and licenses vary.</li>
+<li><strong>Running a model on your own computer:</strong> your text
+never leaves your machine.</li>
+<li><strong>Quantization:</strong> shrinking a model so it fits on
+smaller hardware, at some cost in quality. Each weight is stored with
+less precision, like rounding numbers.</li>
+<li><strong>Distillation:</strong> training a small model to copy a
+large one on a narrow task. The small "student" model learns from the
+answers of the large "teacher" model.</li>
+<li><strong>Board calculation (1 min).</strong> At 4-bit precision, each
+weight takes half a byte. An 8-billion-weight model therefore needs
+roughly 4–5 GB of memory and runs on a recent laptop. A
+120-billion-weight model needs about 60 GB and doesn't.</li>
+<li><strong>Discussion prompt.</strong> <em>Instructor note:</em> if
+Part A runs long, take one answer only. Humanities students know "open
 access" and "open archives," which promise that readers can see the
 material. What does "open weights" promise, and to whom? (The model is
-available to run; the training data usually is not; and nothing about
-the word promises privacy to the person typing.)</li>
+available to run; the training data usually isn't; and nothing about the
+word promises privacy to the person typing.)</li>
 </ul>
-<p><strong>Part B. Three ways to run a model (6 min)</strong></p>
+<p><strong>B. Three ways to run a model (6 min)</strong></p>
 <table>
 <thead>
 <tr class="header">
 <th>Dimension</th>
-<th>Closed model, developer's cloud</th>
-<th>Open weights, third-party host</th>
-<th>Open weights, your own machine</th>
+<th>Closed model, on the company's computers</th>
+<th>Open model, on a hosting company's computers</th>
+<th>Open model, on your own computer</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Capability</td>
-<td>Highest at the frontier</td>
-<td>Near frontier for the largest models</td>
+<td>Quality</td>
+<td>The most capable models</td>
+<td>Close to the most capable, for the largest open models</td>
 <td>Limited by your hardware</td>
 </tr>
 <tr class="even">
 <td>Where your text goes</td>
-<td>Developer's servers, under its terms</td>
-<td>The host's servers, under the host's terms</td>
+<td>The company's computers, under its terms</td>
+<td>The host's computers, under the host's terms</td>
 <td>Nowhere</td>
 </tr>
 <tr class="odd">
 <td>Cost</td>
-<td>Per token or subscription</td>
+<td>Per token, or a subscription</td>
 <td>Usually cheaper per token</td>
 <td>Hardware and time</td>
 </tr>
 <tr class="even">
 <td>Control</td>
-<td>Developer can change the model</td>
-<td>Depends on host</td>
-<td>Version fixed; you control it</td>
+<td>The company can change the model</td>
+<td>Depends on the host</td>
+<td>The version stays fixed; you control it</td>
 </tr>
 <tr class="odd">
-<td>Who is accountable</td>
-<td>Developer</td>
-<td>Host and developer</td>
+<td>Who answers for it</td>
+<td>The company</td>
+<td>The host and the model's maker</td>
 <td>You</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Part C. The state of play, as of this edition (3
+<p><strong>C. Where things stand, as of this edition (3
 min)</strong></p>
 <ul>
-<li>Independent trackers reported in mid-2026 that the best open-weights
-models trail the closed frontier by only a few points on composite
-capability indexes, a much smaller gap than a year earlier. Treat the
+<li>Independent trackers reported in mid-2026 that the best open models
+trail the most capable closed models by only a few points on combined
+capability scores, a much smaller gap than a year earlier. Treat the
 exact numbers as a snapshot; the ranking changes month to month.</li>
-<li>Most of the top-ranked open-weights models in 2026 come from Chinese
-labs, while the US release most often run on consumer hardware is
-OpenAI's gpt-oss family (August 2025, Apache 2.0 license). Note this
-only as a fact here; Week 8 returns to model origin as one constraint in
-choosing a model, alongside evaluating whether a model is good
+<li>Most of the top-ranked open models in 2026 come from Chinese labs.
+The US open model most often run on personal computers is OpenAI's
+gpt-oss family (August 2025, Apache 2.0 license). Note this only as a
+fact here. Weeks 8 and 9 return to where a model comes from as one
+factor in choosing a model, alongside testing whether it is good
 enough.</li>
-<li>For this course the practical point is that "the small local option"
-and "the capable option" are no longer always different choices, but
-they still are for laptop-sized models.</li>
+<li>The practical point for this course: "the small option on my own
+computer" and "the capable option" are no longer always different
+choices. They still are for models small enough to run on a laptop.</li>
 </ul>
-<h3 id="block-3-subtle-applied-lab--criteria-synthesis-25-minutes">Block
-3. Subtle Applied Lab &amp; Criteria Synthesis (25 minutes)</h3>
+<h3 id="part-3-lab-try-it-then-build-a-checklist-25-minutes">Part 3.
+Lab: Try It, Then Build a Checklist (25 minutes)</h3>
 <p><strong>Setup (2 min).</strong> Pairs. "Each student chose where to
 run a model for a reason. Decide whether the choice fit the task."</p>
 <h4 id="lab-handout-constructed-for-teaching">Lab handout (constructed
@@ -166,106 +169,111 @@ for teaching)</h4>
 <p><strong>Case 1. The Field Notes</strong></p>
 <blockquote>
 <p>An anthropology student has 25 interview transcripts from a community
-study. Her research protocol, approved by the college's review board,
-says data must stay on encrypted devices she controls. Many interviews
+study. Her research plan, approved by the college's review board, says
+the data must stay on encrypted devices she controls. Many interviews
 switch between Spanish and English mid-sentence. She installs a small
-open-weights model (about 8 billion parameters, quantized to fit her
-laptop) and asks it to summarize each interview's main themes. The
-summaries are fluent. Comparing three with her own notes, she finds that
-idioms and jokes in Spanish were either dropped or summarized literally,
-and one participant's ironic remark about the clinic was summarized as
+open model (about 8 billion weights, shrunk to fit her laptop) and asks
+it to summarize each interview's main themes. The summaries are fluent.
+Comparing three with her own notes, she finds that idioms and jokes in
+Spanish were either dropped or summarized literally, and one
+participant's ironic remark about the clinic was summarized as
 praise.</p>
 </blockquote>
-<p><strong>Case 2. The Open Archive Project</strong></p>
+<p><strong>Case 2. The Distilled Specialist</strong></p>
+<blockquote>
+<p>A classics student is tagging grammatical forms in a collection of
+600 medieval Latin charters. The department runs a small model,
+distilled from a large model and tuned for Latin grammar, on lab
+computers. Before running the full collection, she tests it on 50 lines
+that a faculty member has already tagged by hand. Errors are 6%,
+concentrated in abbreviated words. She runs the full collection on the
+lab computers, has every abbreviated word reviewed by hand, and uses a
+large cloud model only for questions about published, public-domain
+editions. Reviewing the test errors, she notices that the cloud model
+makes the same mistake on one regional abbreviation that the small model
+does.</p>
+</blockquote>
+<p><strong>Case 3. The Open Archive Project</strong></p>
 <blockquote>
 <p>A history club is transcribing and summarizing a town's 19th-century
 newspapers, plus letters donated by local families that mention living
-descendants by name. They choose a large open-weights model with a
-permissive open-source license, and their project plan documents the
-license carefully: who may use the model, for what, and with what
-attribution. To save money, they run it through an inexpensive cloud
-hosting service. The service's terms, on a separate page nobody in the
-club read, allow it to retain prompts for 30 days for abuse monitoring
-and to use them to improve its service.</p>
-</blockquote>
-<p><strong>Case 3. The Distilled Specialist</strong></p>
-<blockquote>
-<p>A classics student is tagging grammatical forms in a corpus of 600
-medieval Latin charters. The department runs a small model distilled
-from a large model and tuned for Latin morphology on lab computers.
-Before running the full corpus, she tests it on 50 lines that a faculty
-member has already tagged by hand. Errors are 6%, concentrated in
-abbreviated words. She runs the full corpus locally, has every
-abbreviated word reviewed by hand, and uses a large cloud model only for
-questions about published, public-domain editions. Reviewing the test
-errors, she notices that the cloud model makes the same mistake on one
-regional abbreviation that the small model does.</p>
+descendants by name. They choose a large open model with a permissive
+open-source license, and their project plan documents the license
+carefully: who may use the model, for what, and with what credit. To
+save money, they run it through an inexpensive cloud hosting service.
+The service's terms, on a separate page nobody in the club read, allow
+it to keep prompts for 30 days to monitor abuse and to use them to
+improve its service.</p>
 </blockquote>
 <p><strong>Instructor key (not on the handout)</strong></p>
 <ul>
-<li><strong>Case 1. Privacy solved, capability ignored.</strong> Running
-locally honored the protocol and, behind it, the participants' informed
-consent: they agreed to specific handling of their words. But a small,
-quantized model is weaker at code-switching, irony and idiom, so the
-summaries misrepresented exactly the voices the protocol protects. The
-local choice was right; the failure was treating it as sufficient
-without testing where its weaker capability matters.</li>
-<li><strong>Case 2. Diligence on the wrong document.</strong> The club
-did real work on the license, which governs what they may do with the
-model. Whether their text is retained is governed by the host's terms.
+<li><strong>Case 1. Privacy solved, quality ignored.</strong> Running
+the model on her own laptop honored the research plan and, behind it,
+the participants' informed consent: they agreed to specific handling of
+their words. But a small, shrunk model is weaker at switching languages,
+irony and idiom, so the summaries misrepresented exactly the voices the
+plan protects. Running it locally was right; the failure was treating
+that as enough without testing where the weaker model matters. [local
+inference; quantization]</li>
+<li><strong>Case 2. Fit, measured.</strong> She measured the error rate
+on a sample an expert had already checked, kept human review where
+errors cluster, and matched where the model ran to the privacy needs.
+The shared mistake shows that a distilled model can inherit its
+teacher's blind spots. This is the strongest design of the three, so
+listen for pairs who assume the last case is the strongest.</li>
+<li><strong>Case 3. Careful work on the wrong document.</strong> The
+club did real work on the license, which governs what they may do with
+the model. Whether their text is kept is governed by the host's terms.
 Archival practice treats third parties named in donated papers,
-especially living people, with particular care; that obligation travels
-with the letters wherever they are sent. Listen for students who say
-"they should have used a closed model"; the better answer is that the
-question is the host's terms, whichever model it is.</li>
-<li><strong>Case 3. Fit, measured.</strong> She measured the error rate
-on a gold-standard sample, kept human review where errors concentrate,
-and matched deployment to privacy needs. The shared mistake shows
-distillation can inherit the teacher's blind spots.</li>
+especially living people, with particular care; that duty travels with
+the letters wherever they are sent. Listen for students who say "they
+should have used a closed model"; the better answer is that the question
+is the host's terms, whichever model it is.</li>
 </ul>
 <h4 id="pair-discussion-13-min">Pair discussion (13 min)</h4>
 <ol type="1">
-<li><strong>Case 1:</strong> Was running the model locally the right
-decision? What did the student fail to check?</li>
-<li><strong>Case 2:</strong> The club documented the model's license
+<li><strong>Case 1:</strong> Was running the model on her own laptop the
+right decision? What did the student fail to check?</li>
+<li><strong>Case 2:</strong> What did the 50-line test reveal that a
+public ranking of models couldn't? Why does the shared mistake
+matter?</li>
+<li><strong>Case 3:</strong> The club documented the model's license
 carefully. Why didn't that answer the privacy question, and what would
 you need to know before sending the letters?</li>
-<li><strong>Case 3:</strong> What did the 50-line test reveal that a
-general benchmark could not? Why does the shared mistake matter?</li>
 </ol>
-<h4
-id="whole-class-synthesis-deployment-fit-checklist-10-min">Whole-class
-synthesis: Deployment Fit Checklist (10 min)</h4>
-<p>Debrief (5 min), then build the checklist (5 min):</p>
+<h4 id="whole-class-checklist-10-min">Whole-class checklist (10
+min)</h4>
+<p>Debrief (5 min), then build the <strong>Where Should It Run?
+Checklist</strong> (5 min):</p>
 <ol type="1">
-<li><strong>Data first:</strong> What obligations attach to this text,
-and where is it allowed to go?</li>
+<li><strong>Data first:</strong> What duties come with this text, and
+where is it allowed to go?</li>
 <li><strong>Host, not license:</strong> Who runs the model, and what do
-their terms say about retention and training?</li>
-<li><strong>Capability where it matters:</strong> Test the model on a
-small sample of your own material, especially the hardest parts.</li>
-<li><strong>Inheritance:</strong> A small or distilled model inherits
-its teacher's blind spots; check them.</li>
+their terms say about keeping your text and training on it?</li>
+<li><strong>Quality where it matters:</strong> Test the model on a small
+sample of your own material, especially the hardest parts.</li>
+<li><strong>What it inherits:</strong> A small or distilled model
+inherits its teacher's blind spots; check for them.</li>
 </ol>
-<h3 id="block-4-exit-ticket--week-5-bridge-10-minutes">Block 4. Exit
-Ticket &amp; Week 5 Bridge (10 minutes)</h3>
-<p><strong>Exit ticket: Where Should It Run? (7 min).</strong> For a
+<h3 id="part-4-exit-ticket-and-next-week-10-minutes">Part 4. Exit Ticket
+and Next Week (10 minutes)</h3>
+<p><strong>Exit ticket: where should it run? (7 min).</strong> For a
 real task in any course this week, write three lines:</p>
 <ol type="1">
-<li><strong>Data obligations:</strong> What rules or expectations attach
-to the material?</li>
-<li><strong>Where it should run:</strong> Closed cloud, hosted open
-weights, local, or no AI? Why?</li>
+<li><strong>Duties that come with the data:</strong> What rules or
+expectations come with the material?</li>
+<li><strong>Where it should run:</strong> A closed model, a hosted open
+model, your own computer, or no AI? Why?</li>
 <li><strong>Sample test:</strong> What small sample will you check
 first?</li>
 </ol>
-<p><strong>Bridge to Week 5 (3 min).</strong> Return to Case 3. The
-department is pleased with the tagging pipeline and now wants it to run
+<p><strong>Bridge to Week 5 (3 min).</strong> Return to Case 2. The
+department is pleased with the tagging setup and now wants it to run
 every night on newly scanned charters and email the results to faculty,
 with no one pressing enter. Ask: what changes when a model no longer
 waits for a person? Who checks the abbreviated words then? Next week
-looks at always-on agents that keep working after you close the laptop,
-and at the rules that decide when they must ask first.</p>
+looks at agents that keep working after you close the laptop, and at the
+rules that decide when they must ask first.</p>
 <p><strong>Closing bridge question:</strong> What changes when a model
 no longer waits for a person to press enter?</p>
 <h2 id="sources">Sources</h2>
@@ -276,6 +284,10 @@ AI2Work, August 11, 2026. <a
 href="https://ai2.work/blog/open-weight-models-close-the-gap-glm-deepseek-qwen-mistral">https://ai2.work/blog/open-weight-models-close-the-gap-glm-deepseek-qwen-mistral</a>
 (accessed 2026-11-16). Secondary summary; check the primary indexes
 before teaching.</li>
+<li>Hinton, G., Vinyals, O., and Dean, J. "Distilling the Knowledge in a
+Neural Network." arXiv:1503.02531, 2015. <a
+href="https://arxiv.org/abs/1503.02531">https://arxiv.org/abs/1503.02531</a>.
+Origin of the teacher-student distillation method.</li>
 <li>"The 2026 Open Source AI Model Landscape," Ertas, 2026. <a
 href="https://www.ertas.ai/blog/the-2026-open-source-ai-model-landscape">https://www.ertas.ai/blog/the-2026-open-source-ai-model-landscape</a>
 (accessed 2026-11-16). Licenses and lab of origin for leading

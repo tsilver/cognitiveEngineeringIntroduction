@@ -34,7 +34,7 @@
     {
       "type": "terms",
       "block": 2,
-      "heading": "Three parts of instructions and checks",
+      "heading": "Instructions and checks",
       "items": [
         {
           "term": "System prompt",

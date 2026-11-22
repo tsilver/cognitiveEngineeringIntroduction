@@ -1,8 +1,385 @@
 <html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-1-development-record">Week 1 Development Record</h1>
-<p>Full record of how the current Week 1 lesson was produced: the filled
-generation and audit prompts, the research notes, the audit findings and
-the first draft. The final lesson is in the Week 01 Lesson Plan
-document.</p>
+<p>Full record of how the current Week 1 lesson was produced: every
+filled prompt (generation, audit and, from edition 2026-draft-3, the
+plain-language rewrite), the research notes, the audit findings and the
+latest draft before its audit. The final lesson is in the Week 01 Lesson
+Plan document.</p>
+<h2 id="prompt-01-d3-rewrite-prompt">Prompt: 01-d3-rewrite-prompt</h2>
+<p>You are revising one week of the 60-minute university lesson plan for
+"Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the
+Liberal Arts" for the Wilmington College Honors 15-week edition
+(2026-draft-3).</p>
+<h4 id="source">Source</h4>
+<ul>
+<li>The current Instructor Guide for this week:
+content/weeks/week-01/lesson.md (edition 2026-draft-2, v3).</li>
+<li>The course word list, approved by the instructor:
+content/lexicon/lexicon.json.</li>
+<li>The Draft 3 syllabus: content/syllabus.md.</li>
+</ul>
+<h4 id="what-to-change">What to change</h4>
+<ol type="1">
+<li>Rewrite all student-facing text in plain language: slides, handouts,
+cases, discussion questions, checklist and exit ticket. Follow the word
+list: use the plain wording for every "replace" term; define each "keep"
+term in plain words the first time it appears in the course, and gloss
+it if it appears before the week that teaches it.</li>
+<li>Follow the writing rules in the word list: one idea per sentence,
+about 25 words or fewer; no stacks of three or more nouns; verbs over
+nouns made from verbs.</li>
+<li>Instructor-only notes may keep a technical term once, in brackets,
+so the instructor can connect to the literature.</li>
+<li>Renumber every week reference for the 15-week schedule: Weeks 1-8
+keep their numbers; Draft 2 Weeks 9, 10, 11 and 12 become Weeks 10, 11,
+12 and 13; Week 9 (Run Your Evaluation) and Weeks 14-15 (Oral Defenses)
+are new.</li>
+<li>Use the plain block names: 1. Recap and Today's Question; 2. New
+Ideas; 3. Lab: Try It, Then Build a Checklist; 4. Exit Ticket and Next
+Week.</li>
+</ol>
+<h4 id="what-to-keep">What to keep</h4>
+<ul>
+<li>The four-block 60-minute structure and its timings, the three lab
+cases and their instructor key, the 3 pair-discussion questions, the
+4-point checklist, the exit ticket and the closing bridge question.</li>
+<li>Every fact, source and citation. Do not add new factual claims; if a
+sentence cannot be simplified without changing its meaning, keep the
+meaning.</li>
+<li>Labels marking constructed artifacts as constructed for
+teaching.</li>
+<li>The liberal arts depth: cross-disciplinary connections stay, in
+plain words.</li>
+</ul>
+<h4 id="this-week">This week</h4>
+<ul>
+<li><strong>Week 1 (Draft 3): Beyond the Oracle: What Cognitive
+Engineering Is</strong></li>
+<li><strong>Syllabus entry:</strong> <strong>Week 1. Beyond the Oracle:
+What Cognitive Engineering Is.</strong> What it means to design how you
+use AI. How human thinking differs from a model predicting the next
+word. Right-sizing: deciding which parts of a task need you. Goals: set
+criteria for when a task needs your judgment and when a machine can
+help; check chatbot conversations for moments when the tool decided for
+you without your noticing.</li>
+<li><strong>Incoming bridge (from the previous week):</strong> None
+(first week).</li>
+<li><strong>Week-specific changes:</strong> Course arc becomes 15 weeks
+with oral defenses in Weeks 14-15 replacing the Week 12 capstone
+defense. Introduce the Course Lexicon and the 'How I Built This' record
+in Block 1. Checklist renamed 'Human or Machine? Checklist'. Week 1 is
+where Cognitive Engineering, oracle, audit, right-sizing, productive
+friction and hand off are first defined.</li>
+</ul>
+<p>Output the complete revised Instructor Guide.</p>
+<h2 id="prompt-02-d3-audit-prompt">Prompt: 02-d3-audit-prompt</h2>
+<p>Critique this draft for 60-minute pacing realism, prerequisite leaks
+from future weeks, liberal arts depth, and any overly obvious lab
+examples. Then output the revised, final Instructor Guide.</p>
+<p>[ADDED 2026-draft-3] Also check the draft against the approved course
+word list (content/lexicon/lexicon.json, checked by
+scripts/lint_lexicon.py): no replaced terms in student-facing text, kept
+terms defined at first use, and every week reference renumbered for the
+15-week schedule.</p>
+<h2 id="audit-findings-draft-3-plain-language-rewrite">Audit findings
+(Draft 3 plain-language rewrite)</h2>
+<h2 id="week-1-audit-draft-3">Week 1 audit (Draft 3)</h2>
+<ol type="1">
+<li><strong>Pacing: Part 1 gained two items.</strong> The draft added
+the Course Lexicon and "How I Built This" to a 6-minute syllabus segment
+that was already full. <strong>Fix:</strong> both are now one sentence
+each, with a 1-minute limit stated.</li>
+<li><strong>Prerequisite leak: "Deliberate AI Toolkit".</strong> It is
+named in Week 1 but taught in Week 12. <strong>Fix:</strong> glossed as
+"a documented workflow of your own".</li>
+<li><strong>Prerequisite leak: "token".</strong> It appears in the
+comparison table before Week 2 teaches it. The draft already glosses it
+("pieces of a word") with a note that Week 2 explains it. No
+change.</li>
+<li><strong>Obvious lab example: Case 3 reads as the right
+answer.</strong> Pairs can find the good case without thinking.
+<strong>Fix:</strong> pair question 3 now adds "what could still go
+wrong, even here?", and the instructor key names the weak point: the
+quotes and paragraph numbers still have to be checked.</li>
+<li><strong>Liberal arts depth.</strong> The plain table risks sounding
+settled. The draft's instructor note invites pushback from philosophy of
+mind and cognitive science. Kept.</li>
+<li><strong>Plain language.</strong> "Interpretive narrowing",
+"sycophancy" and "false coherence" stay in the instructor key only, each
+with a plain gloss, which the writing rules allow. No replaced terms in
+student-facing text.</li>
+<li><strong>Renumbering.</strong> Course arc updated to 15 weeks; the
+capstone defense moved from Week 12 to Weeks 14–15. Checked.</li>
+</ol>
+<h2 id="first-draft-v4">First draft (v4)</h2>
+<h2 id="week-1-beyond-the-oracle-what-cognitive-engineering-is">Week 1:
+Beyond the Oracle: What Cognitive Engineering Is</h2>
+<h3 id="session-title-options">Session title options</h3>
+<p><strong>Primary (syllabus):</strong> Beyond the Oracle: What
+Cognitive Engineering Is</p>
+<p><strong>Alternatives:</strong></p>
+<ul>
+<li>Seminar: Who Does the Thinking? Sharing Inquiry Between People and
+Models</li>
+<li>LMS module: Week 1: Cognitive Engineering and Right-Sizing</li>
+<li>Discussion-led: Fluent, Helpful and Quietly Wrong: Checking How We
+Use Chatbots</li>
+<li>Short form: Partner, Not Oracle</li>
+</ul>
+<h3 id="session-overview-60-minutes">Session overview (60 minutes)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Duration</th>
+<th>Part</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0:00–0:10</td>
+<td>10 min</td>
+<td>1. Recap and Today's Question (first day: course orientation)</td>
+<td>The syllabus, the AI use policy, the Course Lexicon, and the idea of
+AI as a partner rather than an oracle</td>
+</tr>
+<tr class="even">
+<td>0:10–0:25</td>
+<td>15 min</td>
+<td>2. New Ideas</td>
+<td>What cognitive engineering is, how human thinking differs from a
+model predicting the next word, and right-sizing</td>
+</tr>
+<tr class="odd">
+<td>0:25–0:50</td>
+<td>25 min</td>
+<td>3. Lab: Try It, Then Build a Checklist</td>
+<td>Pairs examine three realistic chatbot conversations (15 min), then
+the class builds a Human or Machine? Checklist (10 min)</td>
+</tr>
+<tr class="even">
+<td>0:50–1:00</td>
+<td>10 min</td>
+<td>4. Exit Ticket and Next Week</td>
+<td>Each student plans who does what on one real assignment; preview of
+Week 2</td>
+</tr>
+</tbody>
+</table>
+<p>As the first session, Part 1 replaces the usual recap with course
+orientation.</p>
+<h3 id="detailed-instructor-guide">Detailed instructor guide</h3>
+<h4 id="part-1-course-orientation-10-minutes">Part 1. Course Orientation
+(10 minutes)</h4>
+<p><strong>Objective:</strong> Handle first-day logistics and set a tone
+where students can describe their real AI habits honestly, rather than
+saying what they think the instructor wants to hear.</p>
+<p><strong>Syllabus and policy (6 min)</strong></p>
+<ul>
+<li>Walk through expectations, grading weights and the capstone: the
+Deliberate AI Toolkit, defended out loud in Weeks 14–15 (see the
+syllabus assessment table).</li>
+<li>State the AI use policy plainly: AI tools are neither banned nor
+autopilots. Students may use them on any assignment if they document
+what they asked, what limits they set, what they rejected and how they
+checked the output. This record is the <strong>AI Process
+Log</strong>.</li>
+<li>Point to the <strong>Course Lexicon</strong>, a separate guide to
+the course's words with questions and prompts for exploring each one.
+Students can suggest words to add.</li>
+<li>Mention that the course materials were made with AI under the same
+policy, and that "How I Built This" records how. Students will see the
+policy applied, not just stated.</li>
+</ul>
+<p><strong>The course arc (4 min)</strong></p>
+<ul>
+<li>Sketch the 15 weeks briefly: how AI models work (Weeks 1–3); agents
+and AI checking its own work (Weeks 4–6); right-sizing and testing which
+model fits a task (Weeks 7–9); how agents fail and the rules around them
+(Weeks 10–11); and designing and defending your own workflow (Weeks
+12–15).</li>
+<li>State the course's core idea: move from treating AI as an
+<strong>oracle</strong>, a source of answers you accept without
+checking, to using it on purpose as a tool sized to the job.</li>
+</ul>
+<h4
+id="part-2-new-ideas-thinking-stakes-and-right-sizing-15-minutes">Part
+2. New Ideas: Thinking, Stakes and Right-Sizing (15 minutes)</h4>
+<p><strong>Objective:</strong> Define cognitive engineering; compare
+human thinking with how a language model writes, without oversimplifying
+either; define right-sizing.</p>
+<p><strong>A. What cognitive engineering is (4 min)</strong></p>
+<ul>
+<li>Define <strong>Cognitive Engineering</strong>: designing, on
+purpose, how you and AI tools share the work of thinking, so the result
+can be checked. The design covers which steps you keep, which you hand
+off, what limits you set and where you check.</li>
+<li>Contrast two habits. <strong>Passive use:</strong> handing off the
+inquiry and accepting fluent writing as it comes. <strong>Deliberate
+use:</strong> deciding what goes in, what role the tool plays and what
+comes back, so the tool supports your own analysis.</li>
+<li>Define <strong>audit</strong> now, because the course uses it every
+week: a careful check of AI output against sources and your own rules,
+written down so someone else can follow it.</li>
+</ul>
+<p><strong>B. Human thinking and predicting the next word (6
+min)</strong></p>
+<p>Present this as a comparison of how each works and what is at stake,
+not as a strict either-or. The goal is to open a discussion, not settle
+it. Put this table on the board:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Human thinking</th>
+<th>A language model predicting the next word</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>What it works from</td>
+<td>Experience in a body and a community, reasons about causes, memories
+of a life</td>
+<td>Patterns in a huge amount of training text, used to predict the most
+likely next piece of a word</td>
+</tr>
+<tr class="even">
+<td>Relation to meaning</td>
+<td>Intentions, values, and the ability to notice real uncertainty</td>
+<td>Writing that sounds right, with nothing at stake for the model and
+no duty to be accurate</td>
+</tr>
+<tr class="odd">
+<td>What it does well</td>
+<td>Asking new questions, working through moral uncertainty,
+interpreting</td>
+<td>Pulling out structure fast, comparing patterns, formatting, working
+at scale</td>
+</tr>
+</tbody>
+</table>
+<p>Note for students: the "pieces of a word" a model predicts are called
+tokens. Week 2 explains them.</p>
+<p><em>Instructor note:</em> if students push back on the table, welcome
+it. Philosophers of mind and cognitive scientists debate how sharp these
+differences are. The point for this course is practical: a model's
+fluency is not evidence that it is right.</p>
+<p><strong>C. Right-sizing (5 min)</strong></p>
+<ul>
+<li>Define <strong>right-sizing</strong>: using only as much AI as the
+task needs, and keeping the parts that need your judgment. The amount
+and kind of help should match the stakes, how open the question is, and
+what you are trying to learn.</li>
+<li>Define <strong>productive friction</strong>: the effort that does
+the learning, and so shouldn't be handed off. Struggling to word a
+thesis is how you come to understand it.</li>
+<li>Look ahead: Week 1 asks which parts of a task stay with you. Weeks
+7–9 ask the same question of computing power and model choice: how large
+a model, at what cost in energy and money.</li>
+</ul>
+<h4 id="part-3-lab-try-it-then-build-a-checklist-25-minutes">Part 3.
+Lab: Try It, Then Build a Checklist (25 minutes)</h4>
+<p><strong>Objective:</strong> Find quiet failures in realistic student
+conversations with chatbots, and use them to write criteria for when a
+task needs your judgment.</p>
+<p><strong>Setup (2 min).</strong> Pair students and hand out the three
+conversations below, projected or on one page. Tell students: "None of
+these students is trying to cheat. Two are trying to be efficient. One
+has designed how they use the tool. Your job is to find the moments when
+the tool decided something for the student without the student
+noticing."</p>
+<h5 id="lab-handout-conversations-constructed-for-teaching">Lab handout
+(conversations constructed for teaching)</h5>
+<p><strong>Case 1. The Helpful Brainstormer</strong></p>
+<blockquote>
+<p><strong>Student:</strong> I need to write a 5-page paper on power and
+silence in <em>Antigone</em> for my philosophy seminar. Give me four
+strong thesis angles I could explore.</p>
+<p><strong>Chatbot:</strong> Here are four compelling angles: (1) State
+authority vs. divine law, (2) Gender and political voice in ancient
+Greece, (3) Civil disobedience as moral duty, (4) Pride (hubris) as
+tragic flaw.</p>
+<p><strong>Student:</strong> Great, #3 sounds easiest to argue. Build me
+a 5-paragraph outline for that one.</p>
+</blockquote>
+<p><strong>Case 2. The Smooth Synthesizer</strong></p>
+<blockquote>
+<p><strong>Student:</strong> Here are my rough reading notes from two
+historians on the causes of the 1848 revolutions. One emphasizes
+economic crop failures; the other argues liberal nationalist print
+culture was decisive. Smooth these notes into a cohesive background
+paragraph for my intro.</p>
+<p><strong>Chatbot:</strong> <em>(Writes a polished paragraph claiming
+that crop failures directly caused the rise of liberal nationalist print
+culture. It merges two competing arguments into one invented chain of
+cause and effect.)</em></p>
+</blockquote>
+<p><strong>Case 3. The Structured Comparator</strong></p>
+<blockquote>
+<p><strong>Student:</strong> I have read both attached primary source
+excerpts. Do not summarize them or write prose for me. Make a 3-column
+table comparing how each author defines "liberty," using only exact
+quotes with paragraph numbers. Flag any passage where the term is
+implied rather than defined, so I can re-read those passages myself.</p>
+</blockquote>
+<p><strong>Instructor key (not on the handout):</strong> Case 1 shows
+interpretive narrowing: the tool set the boundaries of the question
+before the student read the text. Case 2 shows sycophancy and false
+coherence: the tool pleased the student by merging a real disagreement
+into a smooth story. Case 3 shows deliberate use. Listen for pairs who
+notice that Case 1's student chose the "easiest" thesis, not the most
+interesting.</p>
+<h5 id="pair-discussion-13-min">Pair discussion (13 min)</h5>
+<p>Each pair answers three questions:</p>
+<ol type="1">
+<li><strong>What was given up (Case 1):</strong> What thinking
+disappeared before the student ever opened the text?</li>
+<li><strong>The trap of sounding right (Case 2):</strong> Why did
+predicting the most likely words blur the historians' disagreement? Why
+is this harder to catch than an obvious factual error?</li>
+<li><strong>How it was designed (Case 3):</strong> Name three limits the
+student set to keep their own judgment in charge.</li>
+</ol>
+<h5 id="whole-class-checklist-10-min">Whole-class checklist (10
+min)</h5>
+<p>Debrief Cases 1–3 for 5 minutes. Then spend 5 minutes turning what
+students noticed into a 4-point <strong>Human or Machine?
+Checklist</strong> on the board:</p>
+<ol type="1">
+<li><strong>Accountability:</strong> Can you check and defend every
+claim yourself? If you can't hand off responsibility for it, the
+judgment stays with you.</li>
+<li><strong>Productive friction:</strong> Is the struggle the point of
+the task, such as interpreting an unclear passage or forming a
+thesis?</li>
+<li><strong>Disagreement or organizing?</strong> Does the task weigh a
+real disagreement between people (keep it yourself), or organize and
+index a fixed text (a machine can help)?</li>
+<li><strong>"Don't" rules:</strong> Did you tell the tool what it must
+not do, such as "do not write prose" or "use exact quotes only"?</li>
+</ol>
+<h4 id="part-4-exit-ticket-and-next-week-10-minutes">Part 4. Exit Ticket
+and Next Week (10 minutes)</h4>
+<p><strong>Exit ticket: who does what (7 min).</strong> Each student
+picks one real assignment due in another class in the next two weeks and
+writes a 3-line plan, on paper or in the LMS:</p>
+<ol type="1">
+<li><strong>Your step:</strong> What part of the reading, thinking or
+framing will you do with no AI at all?</li>
+<li><strong>The AI's step:</strong> What limited task, if any, will you
+hand off, and what "don't" rules will you give it?</li>
+<li><strong>Audit step:</strong> How will you check the output against
+your sources?</li>
+</ol>
+<p>Remind students that this plan is also their first AI Process Log
+entry.</p>
+<p><strong>Preview of Week 2 (3 min).</strong> Go back to Case 2: why
+did the chatbot invent a link between crop failures and print culture?
+Explain that Week 2 looks at how a model writes, one token at a time,
+and why it tends to choose smooth, likely wording over faithful
+reasoning.</p>
+<p><strong>Closing bridge question:</strong> Why did the chatbot invent
+a causal link the student never asked for?</p>
 <h2 id="version-history">Version history</h2>
 <ul>
 <li><strong>v1</strong>, 2026-11 (before 2026-11-16), Instructor with
@@ -33,6 +410,27 @@ direction: Course arc updated for the redesigned Module 3.
 evaluating which model fits a task'.</li>
 <li>Reason: Instructor decision, 2026-11-22: Week 8 redesigned around
 evaluations for model selection (2026-draft-2).</li>
+</ul></li>
+<li><strong>v4</strong>, 2026-11-22, Claude Opus 5.5 at instructor's
+direction: Draft 3 plain-language rewrite for the 15-week Honors
+edition.
+<ul>
+<li>All student-facing text rewritten in plain language against the
+approved word list (0 replaced terms; reading level grade 8.5).</li>
+<li>Course arc now 15 weeks; capstone defense moved from Week 12 to oral
+defenses in Weeks 14-15.</li>
+<li>Part 1 introduces the Course Lexicon and 'How I Built This' (one
+sentence each).</li>
+<li>Defines Cognitive Engineering, oracle, audit, right-sizing and
+productive friction; glosses token and Deliberate AI Toolkit ahead of
+the weeks that teach them.</li>
+<li>Checklist renamed 'Human or Machine? Checklist'; items 3 and 4
+reworded ('Disagreement or organizing?', '"Don't" rules').</li>
+<li>Exit ticket steps renamed 'Your step', 'The AI's step', 'Audit
+step', and named as the first AI Process Log entry.</li>
+<li>Audit fixes: Case 3 now has a weak point for pairs to find (pair
+question 3 and instructor key); Part 1 time limit for the new
+items.</li>
 </ul></li>
 </ul>
 </body></html>

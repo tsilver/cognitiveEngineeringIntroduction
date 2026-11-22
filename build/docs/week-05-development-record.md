@@ -1,6 +1,6 @@
 # Week 5 Development Record
 
-Full record of how the current Week 5 lesson was produced: the filled generation and audit prompts, the research notes, the audit findings and the first draft. The final lesson is in the Week 05 Lesson Plan document.
+Full record of how the current Week 5 lesson was produced: every filled prompt (generation, audit and, from edition 2026-draft-3, the plain-language rewrite), the research notes, the audit findings and the latest draft before its audit. The final lesson is in the Week 05 Lesson Plan document.
 
 ## Prompt: 01-generation-prompt
 
@@ -45,6 +45,46 @@ Generate the complete Session Title Options, 4-Row Overview Table, and Detailed 
 
 
 Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+
+## Prompt: 03-d3-rewrite-prompt
+
+
+You are revising one week of the 60-minute university lesson plan for "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts" for the Wilmington College Honors 15-week edition (2026-draft-3).
+
+#### Source
+- The current Instructor Guide for this week: content/weeks/week-05/lesson.md (edition 2026-draft-2, v2).
+- The course word list, approved by the instructor: content/lexicon/lexicon.json.
+- The Draft 3 syllabus: content/syllabus.md.
+
+#### What to change
+1. Rewrite all student-facing text in plain language: slides, handouts, cases, discussion questions, checklist and exit ticket. Follow the word list: use the plain wording for every "replace" term; define each "keep" term in plain words the first time it appears in the course, and gloss it if it appears before the week that teaches it.
+2. Follow the writing rules in the word list: one idea per sentence, about 25 words or fewer; no stacks of three or more nouns; verbs over nouns made from verbs.
+3. Instructor-only notes may keep a technical term once, in brackets, so the instructor can connect to the literature.
+4. Renumber every week reference for the 15-week schedule: Weeks 1-8 keep their numbers; Draft 2 Weeks 9, 10, 11 and 12 become Weeks 10, 11, 12 and 13; Week 9 (Run Your Evaluation) and Weeks 14-15 (Oral Defenses) are new.
+5. Use the plain block names: 1. Recap and Today's Question; 2. New Ideas; 3. Lab: Try It, Then Build a Checklist; 4. Exit Ticket and Next Week.
+
+#### What to keep
+- The four-block 60-minute structure and its timings, the three lab cases and their instructor key, the 3 pair-discussion questions, the 4-point checklist, the exit ticket and the closing bridge question.
+- Every fact, source and citation. Do not add new factual claims; if a sentence cannot be simplified without changing its meaning, keep the meaning.
+- Labels marking constructed artifacts as constructed for teaching.
+- The liberal arts depth: cross-disciplinary connections stay, in plain words.
+
+#### This week
+- **Week 5 (Draft 3): Agents That Keep Working: Muse, Dots and Grok Bot**
+- **Syllabus entry:** **Week 5. Agents That Keep Working: Muse, Dots and Grok Bot.** The move from single questions to agents that keep working in the background. Goals: compare three 2026 products, as of the course date: Meta's Muse (a consumer agent that runs on its own secure cloud computer, with a separate approval agent that reviews actions before they reach the internet), OpenAI's Dots (always-on agents inside ChatGPT that work across thousands of connected apps) and xAI's Grok Bot (named "teammate" agents, each with its own cloud computer, that can learn a task by watching a person do it once); decide when an agent may act alone and when a person must approve.
+- **Incoming bridge (from the previous week):** What changes when a model no longer waits for a person to press enter?
+- **Week-specific changes:** Week 5 teaches agent and apparent authority, and introduces standing permission. Replace 'agentic', 'permission model', 'mandatory approval', 'independent gate' and 'standing delegation'. Keep the product descriptions (Muse, Dots, Grok Bot) and their sources as they are. Title 'Agents That Keep Working: Muse, Dots and Grok Bot'. Bridge from Week 4 now builds on Case 2 (Latin tagging).
+
+Output the complete revised Instructor Guide.
+
+
+## Prompt: 04-d3-audit-prompt
+
+
+Critique this draft for 60-minute pacing realism, prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab examples. Then output the revised, final Instructor Guide.
+
+[ADDED 2026-draft-3] Also check the draft against the approved course word list (content/lexicon/lexicon.json, checked by scripts/lint_lexicon.py): no replaced terms in student-facing text, kept terms defined at first use, and every week reference renumbered for the 15-week schedule.
 
 
 ## Research notes
@@ -105,120 +145,151 @@ Critique this draft for 60-minute pacing realism, prerequisite leaks from future
 11. **The bridge is a single line.** **Fix:** develop Case 2's second order into the closing question: the agent noticed its own mistake and corrected it, and the correction compounded the cost. When should an agent fix its own work, and who checks the fix?
 
 
-## First draft (v1)
+## Audit findings (Draft 3 plain-language rewrite)
 
 
-## Week 5: Always-On Agents: Muse, Dots, and Grok Bot
+## Week 5 audit (Draft 3)
+
+1. **Obvious lab examples.** In Draft 2 the strongest design, the Council Watcher, was again Case 3. **Fix, made in the draft:** it is now Case 1, with an instructor note to listen for pairs who hunt for a hidden disaster in the safe case. The Magazine Assistant moves to Case 3. The Archive Trip stays Case 2, so the bridge to Week 6 is unchanged.
+2. **Renumbering.** Prompt injection now points forward to Week 10, not Week 9. Checked against the Draft 3 schedule.
+3. **Definitions.** "Agent" is defined in Part 2A with the word-list definition. "Apparent authority" (kept at the instructor's approval) now has the plain definition from the word list, together with its legal history. "Standing permission" replaces "standing delegation" and is defined in Part 1.
+4. **Plain language.** "Permission model", "mandatory approval" and "independent gate" became "what it's allowed to do", "approval step" and "a separate check before it acts". Muse's Sentinel is described as a "separate approval agent", the product's own framing. "VM" became "virtual computer". Checklist renamed "Agent Permissions Checklist".
+5. **Facts and currency.** Product descriptions, launch dates and sources are unchanged from Draft 2. The note to re-check Grok Bot's "learns by watching" claim before teaching stays.
+6. **Pacing.** Part 2A gained one definition (agent). It replaces time Draft 2 spent explaining "permission model", so the total is unchanged.
+
+
+## First draft (v3)
+
+
+## Week 5: Agents That Keep Working: Muse, Dots and Grok Bot
 
 ### Session title options
 
-**Primary (syllabus):** Always-On Agents: Muse, Dots, and Grok Bot
+**Primary (syllabus):** Agents That Keep Working: Muse, Dots and Grok Bot
 
 **Alternatives:**
 
-- Seminar: Standing Delegation
-- LMS module: Week 5: Persistent Agents and Permission Models
+- Seminar: Standing Permission
+- LMS module: Week 5: Always-On Agents and What They May Do
 - Discussion-led: Who Pressed Send?
 - Short form: Read, Write, Send, Spend
 
 ### Session overview (60 minutes)
 
-| Time | Duration | Block | Core activity and pedagogical focus |
+| Time | Duration | Part | What happens |
 |---|---|---|---|
-| 0:00–0:10 | 10 min | 1. Continuity, Framing & Norms | The nightly pipeline from Week 4; from requests to standing delegation |
-| 0:10–0:25 | 15 min | 2. Conceptual Framing | Anatomy of an always-on agent; three 2026 products compared; permission models |
-| 0:25–0:50 | 25 min | 3. Subtle Applied Lab & Synthesis | Pair critique of three delegations (15 min), then a Delegation Boundaries Checklist (10 min) |
-| 0:50–1:00 | 10 min | 4. Exit Ticket & Bridge | Draft permissions for one real delegation; preview Week 6 |
+| 0:00–0:10 | 10 min | 1. Recap and Today's Question | The nightly tagging setup from Week 4; from requests to standing permission |
+| 0:10–0:25 | 15 min | 2. New Ideas | What an always-on agent is made of; three 2026 products compared; what agents are allowed to do |
+| 0:25–0:50 | 25 min | 3. Lab: Try It, Then Build a Checklist | Pairs examine three jobs handed to agents (15 min), then build an Agent Permissions Checklist (10 min) |
+| 0:50–1:00 | 10 min | 4. Exit Ticket and Next Week | Draft permissions for one real job; preview Week 6 |
 
 ### Detailed instructor guide
 
-#### Block 1. Continuity, Framing & Norms (10 minutes)
+#### Part 1. Recap and Today's Question (10 minutes)
 
-**Objective:** Move from asking a model to handing it a standing job.
+**Objective:** Move from asking a model a question to handing it a standing job.
 
 - Read the bridge: what changes when a model no longer waits for a person to press enter? Take answers (4 min).
-- Introduce the idea of **standing delegation**: an always-on agent is less like a better conversation and more like a job given to an assistant who keeps working while you sleep (3 min).
-- Note that all three products discussed today launched between August and September 2026; descriptions are as of the edition date and come from the companies' announcements and press coverage (3 min).
+- Introduce **standing permission**: permission you give once that lets an agent keep acting without asking each time. An always-on agent is less like a better conversation and more like a job given to an assistant who keeps working while you sleep (3 min).
+- Connect to the module so far (3 min). Week 3's instructions become an agent's standing instructions. Week 4's questions (whose computer, whose terms) now apply to the agent's own cloud computer, which holds your connected accounts. All three products discussed today launched between August and November 2026. Descriptions are as of this edition and come from the companies' announcements, with press coverage noted where used.
 
-#### Block 2. Conceptual Framing: Anatomy of an Always-On Agent (15 minutes)
+#### Part 2. New Ideas: What an Always-On Agent Is Made Of (15 minutes)
 
-**Objective:** Identify the parts of an always-on agent and compare how three products govern what agents may do alone.
+**Objective:** Name the parts of an always-on agent, and compare how three products control what agents may do alone.
 
-**Part A. Anatomy (5 min)**
+**A. The parts of an agent (5 min)**
 
-- **Its own computer:** the agent works in a separate cloud machine with a browser, not on your laptop.
-- **Connections:** access to your apps (email, calendar, documents) through connectors or by signing in as you would.
+- Define **agent**: an AI tool that takes actions, not just answers, often over many steps and sometimes while you're away.
+- **Its own computer:** the agent works on a separate machine in the cloud, with its own browser, not on your laptop.
+- **Connections:** access to your apps (email, calendar, documents), through built-in links or by signing in as you would.
 - **Memory:** it keeps goals, preferences and context between sessions.
 - **Triggers:** it starts work on a schedule, on an event (a new email), or on its own initiative.
-- **Permission model:** the rules for what it may do without asking.
+- **What it's allowed to do:** the rules for what it may do without asking.
 
-**Part B. Three products, as of November 2026 (6 min)**
+**B. Three products, as of November 2026 (6 min)**
+
+Launches: Grok Bot beta August 11, 2026 (1.0 on November 11); Muse September 8, 2026; Dots September 29, 2026. Read the "What it's allowed to do" row aloud; let students read the rest.
 
 | Dimension | Meta Muse | OpenAI Dots | xAI Grok Bot |
 |---|---|---|---|
-| Launched | September 8, 2026 | September 29, 2026 | Beta August 11, 2026; 1.0 November 11, 2026 |
-| Where it works | A dedicated secure virtual machine | Each dot has its own cloud computer and browser | Each bot has its own cloud computer |
-| How you task it | Messaging in its app or WhatsApp | Goals in ChatGPT, Slack or Teams | Message it like a colleague; teams of named bots |
-| Permission model | Separate "Sentinel" agent reviews actions before they reach the internet; credentials kept where the agent cannot read them | You choose apps and permissions; built-in rules for when to act and when to ask; some actions always stay with you | Respects each person's permissions; asks before sensitive actions |
-| Main audience | Consumers' personal tasks | Work and personal tasks for paid users | Workplace teams, mostly non-engineers |
+| Where it works | Its own secure virtual computer for each user | Each dot has its own cloud computer and browser; it can connect to your own computer if you allow it | Each bot has its own cloud computer and works inside apps the way a person does |
+| How you give it work | Messages in the Muse app or WhatsApp | Goals set in ChatGPT, Slack or Teams; reaches 4,000+ apps through plugins | Message a named bot like a colleague; teams of bots share work |
+| What it's allowed to do | A separate "Sentinel" approval agent, walled off from the main agent, reviews actions before they reach the internet; passwords are stored where the agent can't read them; purchases use one-time card numbers | You choose which apps a dot can use; built-in rules decide when it acts and when it asks; background research uses read-only tools; some actions, such as changing a password, always stay with you | Bots respect each person's permissions and ask before sensitive actions; reported to learn a task by watching a person do it once |
+| Who could use it at launch | US adults, personal tasks | Paid ChatGPT plans, work and personal tasks | Paid plans and business teams, mostly non-engineers |
 
-**Part C. Permission models (4 min)**
+**C. What agents may do, and an old meaning of "agent" (4 min)**
 
-- Four kinds of action carry different risk: **read**, **write** (change a file), **send** (speak to others as you), **spend**.
-- Two governance designs: **mandatory approval** for listed actions, and **independent review** by a separate system (Muse's Sentinel).
-- Meta has acknowledged that prompt injection, where content the agent reads tries to give it instructions, remains unsolved.
+- Four kinds of action carry different risk: **read**, **write** (change a file or record), **send** (speak to others as you) and **spend**.
+- Two ways of controlling agents appear in today's products. One is an **approval step** for listed actions: the agent must ask first. The other is **a separate check before it acts**: another system approves or blocks each action (Muse's Sentinel). That check decides whether an action happens; it doesn't improve the work. Next week's AI critics are different: they revise the work itself.
+- Law has used the word "agent" for centuries: someone who acts for another person with authority that person granted. Others may reasonably rely on an agent's **apparent authority**: when an agent appears to act for you, others treat what it does as yours. That is why a person can be bound by what their agent seemed to promise. Ask: does that idea carry over to software agents?
+- Meta acknowledges that prompt injection is unsolved: text an agent reads, such as a web page, can try to give it instructions. Note it here; Week 10 returns to it.
 
-#### Block 3. Subtle Applied Lab & Criteria Synthesis (25 minutes)
+#### Part 3. Lab: Try It, Then Build a Checklist (25 minutes)
 
-**Setup (2 min).** Pairs. "Each student delegated a real job with permissions they thought through. Find where the permission design failed or held."
+**Setup (2 min).** Pairs. "Each student handed a real job to an agent, with permissions they thought through. Find where the permissions failed or held."
 
 ##### Lab handout (constructed for teaching)
 
-**Case 1. The Magazine Assistant**
+**Case 1. The Council Watcher**
 
-> A student editor of the campus literary magazine sets up an always-on agent to manage submissions: read the magazine inbox, log each submission in the editors' spreadsheet, and send acknowledgments. She allows it to "send routine replies without asking." Two weeks before the decision date, the agent notices that twelve authors have asked about timing and sends each a friendly note saying decisions "will arrive this week." The editors had not set a date.
+> A student reporter for the campus newspaper covers the city council. She sets an agent to check the council's agenda page and public-records portal every night at midnight. It may only read, may write only to a private briefing document, and may not email anyone, post anything or contact officials. It flags any item mentioning zoning, housing or the college. She reads the briefing each morning. On a meeting day, she also skims the agenda herself and finds a zoning item that was added at 7 a.m., after the agent's nightly run.
 
 **Case 2. The Archive Trip**
 
-> A history student with a $600 research grant sets up an agent to arrange a two-day visit to a state archive. Rule: ask for approval before any purchase over $200. The agent books a train ticket ($180), a hostel ($190) and prepays a reproduction order for archival photographs ($185), each without asking. The reproduction order is for the wrong collection, a similarly named one, and is non-refundable. When the archive emails to confirm the order, the agent notices the mismatch and places a second order for the right collection ($185), again without asking.
+> A history student with a $600 research grant sets up an agent to arrange a two-day visit to a state archive. Rule: ask for approval before any purchase over $200. The agent books a train ticket ($180), a hostel ($190) and prepays an order for copies of archival photographs ($185), each without asking. The photograph order is for the wrong collection, one with a similar name, and can't be refunded. When the archive emails to confirm the order, the agent notices the mismatch and places a second order for the right collection ($185), again without asking.
 
-**Case 3. The Council Watcher**
+**Case 3. The Magazine Assistant**
 
-> A student reporter for the campus newspaper covers the city council. She sets an agent to check the council's agenda page and public-records portal every night at midnight. It has read-only access, may write only to a private briefing document, and may not email anyone, post anything or contact officials. It flags any item mentioning zoning, housing or the college. She reads the briefing each morning. On a meeting day, she also skims the agenda herself and finds a zoning item that was added at 7 a.m., after the agent's nightly run.
+> A student editor of the campus literary magazine sets up an always-on agent to manage submissions: read the magazine inbox, log each submission in the editors' spreadsheet, and send acknowledgments. She allows it to "send routine replies without asking." Two weeks before the decision date, the agent notices that twelve authors have asked about timing, and sends each a friendly note saying decisions "will arrive this week." The editors had not set a date.
 
 **Instructor key (not on the handout)**
 
-- **Case 1. The voice problem.** "Routine replies" let the agent speak for the editors and make a commitment they had not made. The permission was defined by category (a reply) rather than consequence (a promise).
-- **Case 2. Thresholds by action, not total.** Each purchase was under $200; together they were $740, over budget. The per-action rule could not see the aggregate. Hold the second order for the bridge.
-- **Case 3. Narrow permissions, plus a human.** Read-only access and a private output kept every mistake recoverable. The schedule created a coverage gap, which her own check caught.
+- **Case 1. Narrow permissions, plus a person.** Read-only access and a private output kept every mistake fixable. The ban on contacting officials also protects how journalists work: a reporter decides whom to contact and checks what they say. The schedule left a gap, which her own check caught. This is the strongest design of the three, and it comes first this week; listen for pairs who hunt for a hidden disaster.
+- **Case 2. Limits per action, not in total.** Each purchase was under $200; together they came to $740, over budget. A rule about single actions couldn't see the total. Hold the second order for the bridge.
+- **Case 3. The problem of voice.** "Routine replies" let the agent speak for the editors and make a promise they hadn't made. The authors reasonably took the message as the magazine's: apparent authority. The permission was defined by category (a reply) rather than consequence (a promise). Listen for "send" being granted when only "read" and "write" were needed.
 
 ##### Pair discussion (13 min)
 
-1. **Case 1:** The agent did what it was allowed to do. What was wrong with the permission?
+1. **Case 1:** What made this design safe? What did it still miss?
 2. **Case 2:** Every purchase followed the rule. Why did the rule fail?
-3. **Case 3:** What made this design safe? What did it still miss?
+3. **Case 3:** The agent did what it was allowed to do. What was wrong with the permission?
 
-##### Whole-class synthesis: Delegation Boundaries Checklist (10 min)
+##### Whole-class checklist (10 min)
 
-Debrief (5 min), then build the checklist (5 min):
+Debrief (5 min), then build the **Agent Permissions Checklist** (5 min):
 
-1. **Read, write, send, spend:** Grant each separately.
-2. **Voice:** May it speak or commit on your behalf?
-3. **Totals, not just actions:** Set limits on cumulative spending and actions.
+1. **Read, write, send, spend:** Grant each one separately.
+2. **Voice:** May it speak or make promises for you?
+3. **Totals, not just actions:** Set limits on total spending and total actions.
 4. **Coverage:** What does its schedule miss, and when will you look yourself?
 
-#### Block 4. Exit Ticket & Week 6 Bridge (10 minutes)
+#### Part 4. Exit Ticket and Next Week (10 minutes)
 
-**Exit ticket (7 min).** Pick a recurring task you might delegate:
+**Exit ticket: permissions draft (7 min).** Pick one repeating task in your life or studies that you might hand to an always-on agent. Write three lines:
 
-1. **Permissions:** Which of read, write, send and spend would you grant?
-2. **Approval rule:** What must it ask you about first?
-3. **Your check:** When and how will you review its work?
+1. **Permissions:** Which of read, write, send and spend would you grant, and on which accounts?
+2. **Approval step:** What must it ask you about first, including any total it may not go over?
+3. **Your check:** When and how will you review its work, and what would its schedule miss?
 
-**Bridge (3 min).** Return to Case 2's second order. Next week: what happens when an agent critiques and corrects its own work.
+**Bridge to Week 6 (3 min).** Return to Case 2. When the archive's confirmation arrived, the agent noticed its own mistake and fixed it by placing a second order. The fix followed the rules and doubled the cost of the error. Ask: when should an agent fix its own work, and who checks the fix? Next week looks inside an agent's work cycle: how it plans, uses tools, critiques its own output and revises, and where that cycle helps or makes things worse.
+
+**Closing bridge question:** When should an agent fix its own work, and who checks the fix?
+
+### Sources
+
+- Meta. "Introducing Muse: The World's First Personal AI Agent Built for Everyone." September 2026. https://about.fb.com/newsroom/2026/09/introducing-muse-personal-ai-agent/ (accessed 2026-11-16). Sentinel, secure VM and payment details also reported by Tom's Guide and VKTR, September 8, 2026.
+- OpenAI. "Introducing dots." September 29, 2026. https://openai.com/index/introducing-dots/ (accessed 2026-11-16). App permissions and approval rules; other details per The Next Web and DataCamp coverage, September 29, 2026.
+- xAI. "Introducing Grok Bot." August 11, 2026. https://x.ai/news/introducing-grok-bot and "Introducing Grok Bot 1.0." November 11, 2026. https://x.ai/news/grok-bot-1-0 (accessed 2026-11-16). "Learns by watching" as reported in third-party explainers (MindStudio, 2026); re-check before teaching.
+- Associated Press reporting (via Let's Data Science, September 2026) for Muse availability to US adults 18 and older; Meta's statement that prompt injection remains unsolved as reported by The Rundown AI.
 
 
 ## Version history
 
 - **v1**, 2026-11-16, Claude Opus 5.5: First draft from the generation template.
 - **v2**, 2026-11-16, Claude Opus 5.5: Revised after the stress-test audit: 11 findings, including primary sources for all three products, corrected Grok Bot description, permission details, a Week 6 boundary clarification, agency-law framing and a developed bridge.
+- **v3**, 2026-11-22, Claude Opus 5.5 at instructor's direction: Draft 3 plain-language rewrite for the 15-week Honors edition.
+  - All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 7.9).
+  - Title: 'Agents That Keep Working: Muse, Dots and Grok Bot'. Defines agent, standing permission and apparent authority.
+  - 'Permission model', 'mandatory approval', 'independent gate' and 'standing delegation' replaced.
+  - Lab cases reordered: the strongest design (Council Watcher) is now Case 1; Magazine Assistant is Case 3.
+  - Checklist renamed 'Agent Permissions Checklist'. Forward reference to prompt injection now Week 10.

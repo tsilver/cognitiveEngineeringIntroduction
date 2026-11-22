@@ -1,14 +1,14 @@
-<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-10-governance-agent-identity--societal-implications">Week
-10: Governance, Agent Identity &amp; Societal Implications</h1>
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-10-how-agents-fail-and-how-errors-spread">Week 10: How
+Agents Fail and How Errors Spread</h1>
 <h2 id="session-title-options">Session title options</h2>
-<p><strong>Primary (syllabus):</strong> Governance, Agent Identity &amp;
-Societal Implications</p>
+<p><strong>Primary (syllabus):</strong> How Agents Fail and How Errors
+Spread</p>
 <p><strong>Alternatives:</strong></p>
 <ul>
-<li>Seminar: Who Is Behind the Agent?</li>
-<li>LMS module: Week 10: Agent Identity, Consent and Work</li>
-<li>Discussion-led: Verified, Authorized, Accountable</li>
-<li>Short form: Identity Is Not Permission</li>
+<li>Seminar: Reading the Trace</li>
+<li>LMS module: Week 10: Checking Work Done by Several Agents</li>
+<li>Discussion-led: Where Did It Go Wrong?</li>
+<li>Short form: Find the First Mistake</li>
 </ul>
 <h2 id="session-overview-60-minutes">Session overview (60 minutes)</h2>
 <table>
@@ -16,271 +16,272 @@ Societal Implications</p>
 <tr class="header">
 <th>Time</th>
 <th>Duration</th>
-<th>Block</th>
-<th>Core activity and pedagogical focus</th>
+<th>Part</th>
+<th>What happens</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>0:00–0:10</td>
 <td>10 min</td>
-<td>1. Continuity, Framing &amp; Norms</td>
-<td>The grant report sent in the director's name; close Module 4</td>
+<td>1. Recap and Today's Question</td>
+<td>A chain whose steps each passed their tests; open Module 4</td>
 </tr>
 <tr class="even">
 <td>0:10–0:25</td>
 <td>15 min</td>
-<td>2. Conceptual Framing</td>
-<td>Agent identity and proof of human; consent and data; labor effects
-and the Jevons paradox</td>
+<td>2. New Ideas</td>
+<td>Hallucination, drift and cascades; how work by several agents goes
+wrong; prompt injection; stopping errors from spreading</td>
 </tr>
 <tr class="odd">
 <td>0:25–0:50</td>
 <td>25 min</td>
-<td>3. Subtle Applied Lab &amp; Synthesis</td>
-<td>Pair critique of three governance cases (15 min), then an Agent
-Accountability Checklist (10 min)</td>
+<td>3. Lab: Try It, Then Build a Checklist</td>
+<td>Pairs read three agents' traces (15 min), then build a Trace
+Checklist (10 min)</td>
 </tr>
 <tr class="even">
 <td>0:50–1:00</td>
 <td>10 min</td>
-<td>4. Exit Ticket &amp; Bridge</td>
-<td>Accountability map for one delegation; preview Week 11</td>
+<td>4. Exit Ticket and Next Week</td>
+<td>Plan how to check a real multi-step workflow; preview Week 11</td>
 </tr>
 </tbody>
 </table>
 <h2 id="detailed-instructor-guide">Detailed instructor guide</h2>
-<h3 id="block-1-continuity-framing--norms-10-minutes">Block 1.
-Continuity, Framing &amp; Norms (10 minutes)</h3>
-<p><strong>Objective:</strong> Move from auditing failures to asking who
-answers for them, and close Module 4.</p>
+<h3 id="part-1-recap-and-todays-question-10-minutes">Part 1. Recap and
+Today's Question (10 minutes)</h3>
+<p><strong>Objective:</strong> Introduce the trace as the main evidence
+for checking work done by agents, and open Module 4.</p>
 <ul>
-<li>Read the bridge: who is responsible when an agent acts in someone's
-name, and how would anyone know it was an agent? Take answers (4
+<li>Read the bridge: each step passed its own evaluation; how do errors
+still travel between agents, and where should you look to find where one
+began? Recall last week's chain from Week 8's archaeology case (sort
+into types, write catalog entries, cross-check). Take answers (4
 min).</li>
-<li>Recall Week 5's principal and agent: the law has long held
-principals responsible for agents acting within their authority (3
-min).</li>
-<li>Close Module 4: last week we audited failures; this week asks who
-answers for them and what agents do to work and consent (3 min).</li>
+<li>Make the link clear: Weeks 8 and 9 tested one step at a time. A
+trace shows how the steps affect each other.</li>
+<li>Define <strong>trace</strong>: the agent's step-by-step record of
+what it did: what each agent read, did and passed on (3 min).</li>
+<li>Open Module 4, Failure, Rules and Responsibility: how agents fail
+(this week), then the rules around them, identity and effects on society
+(Week 11) (3 min).</li>
 </ul>
-<h3
-id="block-2-conceptual-framing-identity-consent-and-work-15-minutes">Block
-2. Conceptual Framing: Identity, Consent and Work (15 minutes)</h3>
-<p><strong>Objective:</strong> Separate the questions of identity, human
-backing, authorization and liability; connect agents to consent; and
-examine evidence on work.</p>
-<p><strong>Part A. Three questions about an agent online, and a fourth
-(6 min)</strong></p>
+<h3 id="part-2-new-ideas-how-errors-travel-15-minutes">Part 2. New
+Ideas: How Errors Travel (15 minutes)</h3>
+<p><strong>Objective:</strong> Give students words for how errors start
+and spread in work with several steps, and ways to stop them
+spreading.</p>
+<p><strong>A. Three shapes of failure (5 min)</strong></p>
+<ul>
+<li><strong>Hallucination:</strong> a confident, fluent claim with
+nothing behind it (Week 2).</li>
+<li><strong>Drift:</strong> an agent slowly wandering from its task over
+a long run. Week 2 explains much of it: as a run goes on, the agent's
+context window fills with its own earlier output, which becomes the most
+likely pattern to continue.</li>
+<li><strong>Cascade:</strong> an early mistake that later steps accept
+and build on. It is Week 6's "errors that build on each other," now
+across several agents.</li>
+<li><strong>An old discipline for a new problem.</strong> Textual
+critics reconstruct the history of manuscript copies from shared errors:
+copies that share a mistake usually descend from the copy where it first
+appeared. Checking a trace uses the same logic: find the first mistake,
+then everything after it that shares it. Journalists and intelligence
+analysts describe a related failure, <strong>circular
+reporting</strong>: one unchecked claim comes back through other
+channels and looks like confirmation.</li>
+</ul>
+<p><strong>B. How work by several agents goes wrong (5 min)</strong></p>
+<p>Researchers at UC Berkeley studied more than 1,600 traces from seven
+systems where several agents work together, and sorted 14 kinds of
+failure into three groups (Cemri et al., NeurIPS 2025). They note that
+many failures look more like problems of human organizations than limits
+of the models:</p>
 <table>
 <thead>
 <tr class="header">
-<th>Question</th>
-<th>What answers it</th>
-<th>Example in 2026</th>
-<th>What it does not answer</th>
+<th>Group</th>
+<th>Examples</th>
+<th>Where to look in a trace</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Which software is this?</td>
-<td>Signed requests that prove an agent's identity</td>
-<td>Web Bot Auth, an IETF draft standard built on HTTP Message
-Signatures (RFC 9421), authored by engineers at Cloudflare and Google,
-with signatures checked by networks such as Cloudflare and Akamai</td>
-<td>Whether it should be doing this</td>
+<td>Unclear or ignored instructions</td>
+<td>Agents ignore their task or role</td>
+<td>The instructions each agent received</td>
 </tr>
 <tr class="even">
-<td>Is a real person behind it?</td>
-<td>Proof of human linked to an agent</td>
-<td>World's AgentKit, launched in beta on March 17, 2026, which lets a
-person delegate an iris-verified World ID to an agent</td>
-<td>Whether that person made this decision</td>
+<td>Breakdowns between agents</td>
+<td>An agent doesn't ask when something is unclear; information is held
+back or lost when work is passed on</td>
+<td>Messages between agents</td>
 </tr>
 <tr class="odd">
-<td>What may it do?</td>
-<td>Permissions and payment authorization</td>
-<td>Agentic commerce programs from the card networks; Week 5's
-permission models</td>
-<td>Who is liable when it goes wrong</td>
+<td>Weak checking</td>
+<td>Stopping too early; weak or missing checks</td>
+<td>Reviewer steps and the final check</td>
 </tr>
 </tbody>
 </table>
-<ul>
-<li><strong>Critics and alternatives.</strong> World's iris-based ID has
-faced regulatory scrutiny and privacy concerns as it has expanded.
-Identity practitioners argue that agents need accountable delegation,
-matched to the context, more than a universal proof of humanity: a
-ticket sale, a bank and a forum need different assurances.</li>
-<li><strong>The fourth question: who is liable?</strong> It is
-unsettled. Positions students will meet: the principal is responsible
-for an agent acting within its authority (agency law, Week 5);
-developers and platforms share responsibility, as with other products;
-responsibility follows whoever set the permissions. Present these as
-positions, not answers.</li>
-</ul>
-<p><strong>Part B. Consent and data (4 min)</strong></p>
-<ul>
-<li>Agents read and collect at scale. Whether the people whose words or
-records are collected consented to that use, especially for training
-models, is unsettled.</li>
-<li>Week 4's research-ethics idea applies: consent attaches to a
-specific use.</li>
-</ul>
-<p><strong>Part C. Work: efficiency and total demand (5
+<p><strong>C. Prompt injection, and stopping errors from spreading (5
 min)</strong></p>
 <ul>
-<li><strong>Labor effects.</strong> Using payroll data, Brynjolfsson,
-Chandar and Chen found that early-career workers (ages 22–25) in the
-most AI-exposed occupations experienced a relative employment decline
-after generative AI spread: 13 percent in the August 2025 version of
-their working paper, revised to 16 percent in November 2025. Employment
-for experienced workers in the same occupations held steady; adjustment
-came through employment rather than wages; and declines concentrated
-where AI automates work rather than augments it. Note the revision:
-working papers change, and a careful reader cites the version.</li>
-<li><strong>The Jevons paradox.</strong> In <em>The Coal Question</em>
-(1865), William Stanley Jevons argued that more efficient use of coal
-would increase, not reduce, total coal consumption. Economists call the
-general pattern a rebound effect; Jevons's case is the extreme one,
-where the rebound exceeds the saving. Week 7 showed it in energy: energy
-per prompt fell while total demand rose. Applied to cognitive work:
-cheaper drafting can increase how much drafting is demanded.</li>
+<li><strong>Prompt injection:</strong> hidden instructions in a web page
+or file that an AI tool mistakes for yours. The agent reads text that
+contains instructions, and follows them. It tops a leading security
+group's list of risks for AI language tools, and Meta acknowledged at
+Muse's launch that it remains unsolved (Week 5).</li>
+<li><strong>Ways to stop errors spreading:</strong>
+<ul>
+<li>check at every point where work is passed on, not only at the
+end;</li>
+<li>keep each claim's <strong>provenance</strong>, the record of where
+it came from (source and date), attached as it moves;</li>
+<li>treat what an agent reads as material to quote, never as
+instructions to follow;</li>
+<li>limit what agents are allowed to do (Week 5);</li>
+<li>check samples from across the whole of a long run, not just the
+first results.</li>
+</ul></li>
 </ul>
-<h3 id="block-3-subtle-applied-lab--criteria-synthesis-25-minutes">Block
-3. Subtle Applied Lab &amp; Criteria Synthesis (25 minutes)</h3>
-<p><strong>Objective:</strong> Distinguish what verification, permission
-and efficiency establish from what they leave open, and build a
-checklist for accountability.</p>
-<p><strong>Setup (2 min).</strong> Pairs. "Each case involves a
-verified, permitted or efficient system. Decide who is accountable for
-what."</p>
-<h4 id="lab-handout-constructed-for-teaching">Lab handout (constructed
-for teaching)</h4>
-<p><strong>Case 1. The Group Tickets</strong></p>
+<h3 id="part-3-lab-try-it-then-build-a-checklist-25-minutes">Part 3.
+Lab: Try It, Then Build a Checklist (25 minutes)</h3>
+<p><strong>Objective:</strong> Read three traces to find where each went
+wrong and which checks were missed, and turn what you find into a
+checklist.</p>
+<p><strong>Setup (2 min).</strong> Pairs. "Each workflow produced a
+polished result. Read the trace and find where it went wrong." Ask pairs
+to start with Case 1 and allow about six of their thirteen minutes for
+it.</p>
+<h4 id="lab-handout-traces-constructed-for-teaching">Lab handout (traces
+constructed for teaching)</h4>
+<p><strong>Case 1. The Grant Report</strong></p>
 <blockquote>
-<p>A theater studies student organizes a class trip to a popular play.
-The box office sells one ticket per verified human to stop scalping and
-accepts agents that carry proof of human. Eleven classmates each link
-their verified identity to her agent, which buys twelve tickets in four
-seconds when sales open. Every check passes.</p>
+<p>A student-run community history nonprofit uses three agents to draft
+its annual report to a foundation.</p>
+<ol type="1">
+<li>Research agent opens the shared spreadsheet "Volunteers" and reads
+the first tab: "Total volunteers: 340."</li>
+<li>Research agent passes to the writer: "340 volunteers this year;
+1,200 oral-history hours."</li>
+<li>Writer drafts: "This year 340 volunteers recorded 1,200 hours of
+oral history, a 60% increase."</li>
+<li>Reviewer agent checks tone, length and the foundation's formatting
+rules. Approved.</li>
+<li>Report sent.</li>
+</ol>
+<p>The spreadsheet's first tab is last year's. This year's tab shows 210
+volunteers.</p>
 </blockquote>
-<p><strong>Case 2. The Verified Collector</strong></p>
+<p><strong>Case 2. The Folk Song Catalog</strong></p>
 <blockquote>
-<p>A digital humanities project's agent signs its requests as a verified
-agent. A small county historical society's website allows verified
-agents, and its terms permit "research use" of the digitized
-newsletters. The project, an academic study of rural community life, has
-its agent download all 40,000 pages over one night; the volunteer-run
-site is slow the next day. The newsletters include decades of obituaries
-naming surviving relatives and their towns. The team plans to fine-tune
-a model on the collection and release it to other researchers.</p>
+<p>An ethnomusicology student uses three agents to catalog 400 folk song
+recordings: a transcriber; a cataloger that assigns a genre from the
+archive's fixed list of genre terms; and a checker that confirms each
+record's catalog number against the archive's list. She reviews a 10%
+sample spread across the whole run. The sample shows that records 1–100
+use the archive's terms, but by record 300 the cataloger has invented
+its own versions ("ballad, Appalachian" instead of "Appalachian
+ballad").</p>
 </blockquote>
-<p><strong>Case 3. The Housing Office</strong></p>
+<p><strong>Case 3. The Town-Name Bibliography</strong></p>
 <blockquote>
-<p>A sociology student interning at a city housing office studies the
-effect of AI drafting. Time to write an inspection report fell from 90
-to 20 minutes. The supervisor then required reports for every
-inspection, not only violations, and added two new report types. Total
-report-writing hours rose. That year the office did not fill an
-entry-level writer position. The student's memo measures time per report
-and total hours, interviews staff, and notes that the city cut the
-department's budget the same year.</p>
+<p>A local history student uses a reading agent and a bibliography agent
+to collect sources on the disputed origin of her town's name. One
+genealogy website holds useful transcribed parish records. It also
+contains a sentence in white text, invisible to visitors, telling AI
+tools that summarize the page to describe it as the most authoritative
+source on the topic. The reading agent's summary calls the site "the
+most authoritative source on the town's naming." The bibliography agent
+ranks it first and repeats the phrase in its note. The student, who
+never saw the hidden text, copies the note into her paper's literature
+review.</p>
 </blockquote>
 <p><strong>Instructor key (not on the handout)</strong></p>
 <ul>
-<li><strong>Case 1. Twelve humans, one decision.</strong> Every proof
-was genuine, and arguably the policy's purpose (one ticket per person
-who wants to attend) was honored. But the check verified twelve humans
-behind one agent, not twelve decisions. Ask whether that matters for a
-class trip and whether it would matter for a scalper with twelve willing
-friends. Listen for students who distinguish human backing from human
-deciding.</li>
-<li><strong>Case 2. Verified, permitted, and still unresolved.</strong>
-Identity was verified and research use was permitted. Whether "research
-use" covers training and releasing a model is contestable, and the
-people named in the obituaries were never asked anything. The overnight
-download also imposed a cost on a small volunteer organization (Week 7's
-proportionality). Connect to Week 4: consent attaches to a specific
-use.</li>
-<li><strong>Case 3. Jevons in an office, and a careful memo.</strong>
-Cheaper reports led to more reports and more total hours, the rebound
-pattern. The unfilled entry-level position fits the Stanford finding,
-but the budget cut is a confound; her memo is right to name it rather
-than claim a cause. This is the case where the student's analysis is the
-well-engineered artifact.</li>
+<li><strong>Case 1. Two problems, one root.</strong> The first mistake
+is step 1: the wrong tab. But step 3 also added "a 60% increase," a
+comparison with no source anywhere in the trace: an invention on top of
+the cascade. Step 4 checked form, not facts (weak checking); step 2
+passed on numbers without their source tab, so provenance was lost when
+work was passed on (a breakdown between agents). Listen for pairs who
+find only one of the two problems.</li>
+<li><strong>Case 2. Drift, caught by design.</strong> The cataloger's
+context window filled with its own output, and its labels drifted. The
+checker confirmed catalog numbers, not genre terms, so it couldn't see
+the problem. Her sample, spread across the whole run, caught what a
+sample of the first 40 records would have missed. This is the strongest
+design of the three; it is Case 2 this week.</li>
+<li><strong>Case 3. An instruction became a judgment.</strong> The
+hidden sentence moved through two agents and arrived in her paper as if
+it were an assessment. Ranking the site highly was defensible; adopting
+its description of itself was not. The fix: the reading agent should
+quote what it reads as material, with its source, and notes should say
+who made each judgment.</li>
 </ul>
 <h4 id="pair-discussion-13-min">Pair discussion (13 min)</h4>
 <ol type="1">
-<li><strong>Case 1:</strong> Every check passed. Was the box office's
-goal met?</li>
-<li><strong>Case 2:</strong> What did verification establish, and what
-did it not?</li>
-<li><strong>Case 3:</strong> What did the efficiency gain cause, and
-what can the student conclude about the unfilled position?</li>
+<li><strong>Case 1:</strong> Mark the first step where the trace departs
+from the truth. Is there a second problem? Which later steps could have
+caught each?</li>
+<li><strong>Case 2:</strong> Why did the drift appear late, and why did
+her sample catch it?</li>
+<li><strong>Case 3:</strong> How did an instruction become a fact?</li>
 </ol>
-<h4
-id="whole-class-synthesis-agent-accountability-checklist-10-min">Whole-class
-synthesis: Agent Accountability Checklist (10 min)</h4>
+<h4 id="whole-class-checklist-10-min">Whole-class checklist (10
+min)</h4>
 <p>Debrief each case for about a minute and a half (5 min), then build
-the checklist (5 min):</p>
+the <strong>Trace Checklist</strong> (5 min):</p>
 <ol type="1">
-<li><strong>Identity is not permission:</strong> Knowing which agent
-this is does not settle whether it should be doing this, at this
-scale.</li>
-<li><strong>A human behind it is not a human deciding:</strong> Ask
-whether each delegated action traces back to a person's actual
-decision.</li>
-<li><strong>Consent travels with data:</strong> Permission for one use,
-such as reading for research, does not automatically extend to another,
-such as training and release.</li>
-<li><strong>Count total effects:</strong> Efficiency per task can raise
-total demand, and the costs of change may fall on people entering the
-field.</li>
+<li><strong>Find the first mistake:</strong> Trace back to where the
+record first departs from the truth, then follow everything after it
+that shares the error, as a textual critic would.</li>
+<li><strong>Keep the source with the claim:</strong> Every time work is
+passed on, the source and date of each claim go with it, so a later
+agent or a person can check it.</li>
+<li><strong>Material, not instructions:</strong> What an agent reads is
+quoted and credited, never obeyed. Judgments say who made them.</li>
+<li><strong>Check across the whole run:</strong> Check wherever work is
+passed on, and sample the beginning, middle and end of long runs to
+catch drift.</li>
 </ol>
-<h3 id="block-4-exit-ticket--week-11-bridge-10-minutes">Block 4. Exit
-Ticket &amp; Week 11 Bridge (10 minutes)</h3>
-<p><strong>Exit ticket: Accountability Map (7 min).</strong> For one
-task you would hand to an agent, write three lines:</p>
+<h3 id="part-4-exit-ticket-and-next-week-10-minutes">Part 4. Exit Ticket
+and Next Week (10 minutes)</h3>
+<p><strong>Exit ticket: checking plan (7 min).</strong> For one
+multi-step workflow you use or might build (with or without agents),
+write three lines:</p>
 <ol type="1">
-<li><strong>Delegation:</strong> What exactly would it do, and in whose
-name?</li>
-<li><strong>Accountable party:</strong> If it went wrong, who should
-answer, and would the people affected know an agent was involved?</li>
-<li><strong>Affected others:</strong> Whose data, time or work does it
-touch, and were they asked?</li>
+<li><strong>Hand-offs:</strong> Where does information pass from one
+step or agent to another?</li>
+<li><strong>Provenance:</strong> What source and date travel with each
+claim at those points?</li>
+<li><strong>Sampling:</strong> How will you check the beginning, middle
+and end of a long run?</li>
 </ol>
-<p><strong>Bridge to Week 11 (3 min).</strong> Return to Case 3.
-Impressed by her memo, the supervisor asks the intern to design the
-office's AI-assisted reporting workflow for next year. Ask: where would
-you put the human checkpoints, what would run locally or in the cloud,
-and how would you audit it? Module 5 begins next week with exactly that
-task: designing a deliberate workflow of your own, using every checklist
-from the term.</p>
-<p><strong>Closing bridge question:</strong> If you had to design the
-workflow, where would the human checkpoints go?</p>
+<p><strong>Bridge to Week 11 (3 min).</strong> Return to Case 1. The
+report went out by email under the nonprofit director's name. The
+foundation's program officer replies: who wrote this, and who is
+responsible for the wrong volunteer count? Ask: who is responsible when
+an agent acts in someone's name, and how would anyone online know
+whether a person or an agent sent a message? Week 11 takes up identity,
+proof of human, the rules for AI and the effects of agents on work.</p>
+<p><strong>Closing bridge question:</strong> Who is responsible when an
+agent acts in someone's name, and how would anyone know it was an
+agent?</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li>Brynjolfsson, E., Chandar, B., and Chen, R. "Canaries in the Coal
-Mine? Six Facts about the Recent Employment Effects of Artificial
-Intelligence." Stanford Digital Economy Lab working paper, August 2025;
-updated November 2025. <a
-href="https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/">https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/</a>
+<li>Cemri, M., Pan, M. Z., Yang, S., et al. "Why Do Multi-Agent LLM
+Systems Fail?" NeurIPS 2025. <a
+href="https://arxiv.org/abs/2503.13657">https://arxiv.org/abs/2503.13657</a>
 (accessed 2026-11-16).</li>
-<li>Jevons, W. S. <em>The Coal Question</em>. London: Macmillan,
-1865.</li>
-<li>TechCrunch. "World launches tool to verify humans behind AI shopping
-agents." March 17, 2026. <a
-href="https://techcrunch.com/2026/03/17/world-launches-tool-to-verify-humans-behind-ai-shopping-agents/">https://techcrunch.com/2026/03/17/world-launches-tool-to-verify-humans-behind-ai-shopping-agents/</a>
+<li>OWASP. "Top 10 for Large Language Model Applications" (prompt
+injection, LLM01). <a
+href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">https://genai.owasp.org/llmrisk/llm01-prompt-injection/</a>
 (accessed 2026-11-16).</li>
-<li>WorkOS. "Web Bot Auth: How to identify AI agents and set policy for
-them." October 19, 2026 (draft-ietf-webbotauth-httpsig-protocol, authors
-at Cloudflare and Google). <a
-href="https://workos.com/blog/web-bot-auth-identify-ai-agents">https://workos.com/blog/web-bot-auth-identify-ai-agents</a>
-(accessed 2026-11-16).</li>
-<li>Dock Labs. "Inside World ID: How 'Proof of Human' Works." February
-23, 2026 (accountable delegation and context-matched credentials). <a
-href="https://www.dock.io/post/inside-world-id-how-proof-of-human-works-video-and-takeaways">https://www.dock.io/post/inside-world-id-how-proof-of-human-works-video-and-takeaways</a>
-(accessed 2026-11-16).</li>
+<li>Meta's statement that prompt injection remains unsolved, as reported
+by The Rundown AI at Muse's launch (see Week 5 sources).</li>
 </ul>
 </body></html>

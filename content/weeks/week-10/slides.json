@@ -86,7 +86,7 @@
     {
       "type": "terms",
       "block": 2,
-      "heading": "Prompt injection, and stopping the spread",
+      "heading": "Prompt injection",
       "items": [
         {
           "term": "Prompt injection",
