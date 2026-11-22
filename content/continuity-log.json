@@ -145,24 +145,19 @@
     },
     {
       "week": 7,
-      "checklist": "Compute Proportionality: Smallest adequate tool; Count the multiplier; Trigger on change, not on the clock; Estimate and disclose",
+      "checklist": "Right-Sizing: The smallest tool that does the job; Count the multiplier; Start on change; Estimate and disclose",
       "domainsUsed": [
-        "Index of 19th-century hymn titles (religious studies)",
-        "Always-on monitoring of state water-policy news (political science)",
-        "1930s Soil Conservation Service field reports (environmental history)"
+        "1930s Soil Conservation Service field reports (environmental history)",
+        "Hourly checks of news sites on state water policy (political science)",
+        "Index of 19th-century hymn titles (religious studies)"
       ],
       "keyTerms": [
-        "compute proportionality",
-        "Red AI / Green AI",
-        "energy per prompt",
-        "measurement boundary",
-        "reasoning multiplier",
-        "agent multiplier",
-        "Software Carbon Intensity (SCI)",
-        "functional unit",
-        "embodied emissions",
-        "tiered pipeline",
-        "rebound (named only)"
+        "right-sizing",
+        "Red AI",
+        "Green AI",
+        "multiplier",
+        "carbon per task",
+        "what is counted changes the number"
       ],
       "closingBridge": "How would you show that a smaller model is good enough for your task?",
       "reconciles": [
