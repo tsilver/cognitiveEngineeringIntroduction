@@ -1,0 +1,493 @@
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="how-i-built-this-cognitive-engineering-i">How I Built This:
+Cognitive Engineering I</h1>
+<p><em>A record of how the course "Cognitive Engineering I: AI, Inquiry,
+and Critical Thinking for the Liberal Arts" was made with AI tools,
+written to the same standard the course asks of students.</em></p>
+<p>Version 1.0, 2026-11-22. Covers editions 2026-draft-1 (12 weeks),
+2026-draft-2 (Module 3 redesign) and 2026-draft-3 (Wilmington College
+Honors, 15 weeks, plain language).</p>
+<h2 id="hib-0-why-this-record-exists">HIB-0. Why this record exists</h2>
+<p>The course's AI use policy applies to the course itself:</p>
+<blockquote>
+<p>AI tools are neither banned nor treated as autopilots in this course.
+You may use them on any assignment, provided you document how you used
+them: what you asked, what constraints you set, what you rejected, and
+how you checked the output against sources. Undocumented use is treated
+as a gap in the work, the same way an uncited quotation would be. The
+goal of the documentation is to make your reasoning visible, not to
+police you.</p>
+</blockquote>
+<p>So each step below answers the policy's four questions:
+<strong>Asked</strong>, <strong>Limits set</strong>, <strong>Rejected or
+changed</strong>, and <strong>Checked</strong>. Every section has an ID
+(HIB-1, HIB-3.2 and so on), so a talk, a paper or a student can cite a
+specific step. The full evidence for each step is in the course
+repository and is listed in HIB-9.</p>
+<h2 id="hib-1-who-did-what">HIB-1. Who did what</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Role</th>
+<th>Who</th>
+<th>What they did</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Instructor and author</td>
+<td>Tom Silver</td>
+<td>Set the course's purpose, structure and policy; wrote or
+commissioned the original materials; made every decision recorded in the
+instructions log; reviewed drafts</td>
+</tr>
+<tr class="even">
+<td>Original drafting tool</td>
+<td>Google Gemini (before 2026-11-16)</td>
+<td>Helped the instructor draft the original Reusable Lesson Design
+Methodology, the Week 1 lesson and a syllabus revision. Those originals
+are kept unchanged in
+<code>content/provenance/source-materials/</code></td>
+</tr>
+<tr class="odd">
+<td>Production tool</td>
+<td>Claude Opus 5.5, in claude.ai agent sessions (2026-11-16 to
+2026-11-22)</td>
+<td>Reviewed the originals; proposed the approach; researched current
+facts; generated and audited the lessons; rewrote them in plain
+language; built the slide decks, documents and scripts; published to
+Google Drive</td>
+</tr>
+<tr class="even">
+<td>Scripts</td>
+<td>Written in the course repository</td>
+<td>Fill prompts from the continuity log, build decks and documents,
+check the word list, record versions</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Where judgment stayed with the instructor:</strong> what the
+course is for; what each module should teach; what to cut (most of the
+geopolitics week); what to keep (five minutes of it); the 15-week
+structure; using oral defenses; the word list; and when to proceed. The
+AI drafted, checked and proposed. It didn't decide any of these.</p>
+<h2
+id="hib-2-starting-point-the-instructors-originals-before-2026-11-16">HIB-2.
+Starting point: the instructor's originals (before 2026-11-16)</h2>
+<ul>
+<li><strong>Asked:</strong> The instructor, working with Gemini, wrote a
+lesson design methodology (a 60-minute, four-block session; a two-turn
+"generate, then audit" workflow; verbatim prompt templates), a full Week
+1 lesson, "Beyond the Oracle", and a syllabus revision.</li>
+<li><strong>Limits set:</strong> The methodology's rules: humanities and
+social science examples only; subtle lab cases, not caricatures; no
+concepts from later weeks; a non-moralizing stance.</li>
+<li><strong>Rejected or changed:</strong> These are preserved as source
+material, not edited. Changes made later are recorded in the steps
+below.</li>
+<li><strong>Checked:</strong> The originals are kept as PDFs and text in
+<code>content/provenance/source-materials/</code>, so later versions can
+be compared with them.</li>
+</ul>
+<h2 id="hib-3-edition-2026-draft-1-the-first-12-weeks-2026-11-16">HIB-3.
+Edition 2026-draft-1: the first 12 weeks (2026-11-16)</h2>
+<h3 id="hib-31-review-before-building">HIB-3.1 Review before
+building</h3>
+<ul>
+<li><strong>Asked:</strong> "Observe the attached instructions … Create
+each of the Lessons and place them in a google drive folder. Create
+Slides for each week … Review and suggest approach" (instructions log,
+2026-11-16 22:09 ET).</li>
+<li><strong>Limits set:</strong> Review first; build nothing until the
+instructor agreed to an approach.</li>
+<li><strong>Rejected or changed:</strong> The review found and reported:
+<ul>
+<li>the syllabus's citation markers [1–9] couldn't be traced to
+sources;</li>
+<li>the syllabus wrongly described xAI's Grok Bot as a developer
+tool;</li>
+<li>Week 1 lacked the required title options;</li>
+<li>twelve sequential defenses can't fit in 60 minutes;</li>
+<li>Weeks 6 and 9 overlapped;</li>
+<li>Week 8 risked the false binary the methodology warns against;</li>
+<li>the syllabus read as a revision memo, not a student document.</li>
+</ul></li>
+<li><strong>Checked:</strong> The three agent products named in Week 5
+(Meta Muse, OpenAI Dots, xAI Grok Bot) were checked against current news
+coverage before any lesson was written.</li>
+</ul>
+<h3 id="hib-32-decisions-and-the-pilot">HIB-3.2 Decisions and the
+pilot</h3>
+<ul>
+<li><strong>Asked:</strong> The instructor's five decisions (placeholder
+grading, 12 students, a clean academic look, a pilot first), plus a new
+aim: publish the whole course, including drafts, prompts and sources, as
+a web product with student feedback, run as versioned draft editions
+(instructions log, 2026-11-16 22:22 ET).</li>
+<li><strong>Limits set:</strong> One repository as the single source of
+truth. Every prompt, draft, audit and source is kept as data. Grading is
+left as marked placeholders. Weeks 1–2 are a pilot for review.</li>
+<li><strong>Rejected or changed:</strong> Week 1 was reformatted, not
+rewritten. Its case labels moved into an instructor key so the handout
+wouldn't give away the answers.</li>
+<li><strong>Checked:</strong> The instructor reviewed the pilot before
+anything else was built ("Review complete. Continue," 22:55 ET).</li>
+</ul>
+<h3 id="hib-33-weeks-312-two-passes-each">HIB-3.3 Weeks 3–12, two passes
+each</h3>
+<ul>
+<li><strong>Asked:</strong> Generate the rest, module by module.</li>
+<li><strong>Limits set:</strong>
+<ul>
+<li>Each week's generation prompt was filled automatically from the
+continuity log: last week's closing question, the checklists so far, and
+the case topics already used (which may not repeat).</li>
+<li>Each prompt carries a prerequisite boundary: no ideas from later
+weeks.</li>
+<li>Two rules were added to the instructor's template, both marked
+"[ADDED]": time-sensitive claims must come from sources retrieved for
+that lesson, with access dates; and constructed artifacts must be
+labeled as constructed.</li>
+</ul></li>
+<li><strong>Rejected or changed:</strong> Each first draft went through
+the instructor's audit prompt, used word for word: "Critique this draft
+for 60-minute pacing realism, prerequisite leaks from future weeks,
+liberal arts depth, and any overly obvious lab examples." The audits for
+Draft 1 and Draft 2 contain 98 numbered findings. Each finding was fixed
+or explained before the revised version was saved.</li>
+<li><strong>Checked:</strong>
+<ul>
+<li>Current claims were searched before drafting and logged in
+<code>content/sources.json</code> (42 sources, each with the claims it
+supports and the weeks that use it).</li>
+<li>Uncertain citations were corrected or cut: a DOI for Strathern
+(1997) that couldn't be confirmed was removed; an author attribution for
+a Google technical paper was removed; a paper title was shortened to
+what could be verified.</li>
+<li>Every slide deck was validated and rendered for a visual check.</li>
+</ul></li>
+</ul>
+<h3 id="hib-34-publishing">HIB-3.4 Publishing</h3>
+<ul>
+<li><strong>Asked:</strong> Put the lessons and slides in the Google
+Drive folder.</li>
+<li><strong>Limits set:</strong> Only the Drive connector was available,
+and it can't edit a file in place.</li>
+<li><strong>Rejected or changed:</strong> Superseded pilot files were
+renamed "SUPERSEDED", not deleted.</li>
+<li><strong>Checked:</strong> File IDs are recorded in
+<code>content/drive-manifest.json</code>.</li>
+</ul>
+<h2
+id="hib-4-edition-2026-draft-2-redesigning-module-3-2026-11-21-to-22">HIB-4.
+Edition 2026-draft-2: redesigning Module 3 (2026-11-21 to 22)</h2>
+<ul>
+<li><strong>Asked:</strong> Refocus Week 8 from geopolitics to choosing
+a model of the right size, comparing models run on your own computer,
+large commercial models and hosted open models, using evaluations.
+Review the impact first (instructions log, 2026-11-21 12:21 ET).</li>
+<li><strong>Limits set:</strong> The instructor's decisions: keep five
+minutes of geopolitics; the old Week 8 appears only in version history;
+each edition gets its own dated Drive folder.</li>
+<li><strong>Rejected or changed:</strong>
+<ul>
+<li>The impact review showed that Weeks 4 and 7 already covered where
+models run and the "smallest adequate tool". The missing piece was how
+to show a model is good enough, so Week 8 was rebuilt around
+evaluations.</li>
+<li>The geopolitics-centered Week 8 (v1–v2) and its three sources were
+retired. They are kept in <code>content/weeks/week-08/retired/</code>
+and marked "retired" in the sources log.</li>
+<li>Dependent text changed in Weeks 1, 4, 7, 9, 11 and 12 and in the
+syllabus.</li>
+</ul></li>
+<li><strong>Checked:</strong>
+<ul>
+<li>The new Week 8 went through the same two passes; its audit has 11
+findings.</li>
+<li>New sources on evaluation and AI-graded evaluation (Zheng et al.
+2023; Panickssery et al. 2024; a 2025 position paper on benchmarking;
+Baack et al. 2026) were retrieved and logged.</li>
+<li>The five-minute segment states similarities and differences between
+US and Chinese policy settings as "characterizations to test, not
+verdicts on either government".</li>
+</ul></li>
+</ul>
+<h2
+id="hib-5-edition-2026-draft-3-planning-the-word-list-2026-11-22">HIB-5.
+Edition 2026-draft-3 planning: the word list (2026-11-22)</h2>
+<ul>
+<li><strong>Asked:</strong> Simplify the language (example:
+"task-proportional cognitive partner"); suggest whether to agree a
+course-wide word list first; say whether this should be Draft 3; extend
+to 15 weeks with oral defenses in the last two weeks (instructions log,
+12:07 ET).</li>
+<li><strong>Limits set:</strong> The instructor's answers (13:48 ET):
+<ul>
+<li>agree the word list before rewriting;</li>
+<li>fork Draft 3 for the Honors track, keeping Draft 2 frozen as the
+base for a more advanced audience;</li>
+<li>the new teaching week is "Run Your Evaluation";</li>
+<li>defenses are 10 minutes, six per session;</li>
+<li>keep the word "audit".</li>
+</ul></li>
+<li><strong>Rejected or changed:</strong>
+<ul>
+<li>A scan of Draft 2 found 87 terms to decide: 51 to replace with plain
+wording, 33 to keep and define, and 3 for the instructor to decide.</li>
+<li>A reading-level score was proposed as a measure, then demoted to a
+secondary check. Draft 2's lessons already scored about grade 9–10
+because they are built from short bullets, so the score didn't capture
+the real problem, which was vocabulary.</li>
+</ul></li>
+<li><strong>Checked:</strong> Counts for every term come from
+<code>scripts/lint_lexicon.py</code> run on Draft 2. They are saved as a
+baseline in
+<code>content/lexicon/draft-2-baseline-counts.json</code>.</li>
+</ul>
+<h2 id="hib-6-edition-2026-draft-3-the-rewrite-2026-11-22">HIB-6.
+Edition 2026-draft-3: the rewrite (2026-11-22)</h2>
+<h3 id="hib-61-approval-and-the-student-lexicon">HIB-6.1 Approval and
+the student Lexicon</h3>
+<ul>
+<li><strong>Asked:</strong> "This is excellent … Proceed with the
+rewrite." Also: create a separate student Lexicon, combining FAQs and
+"help me understand", with prompts for exploring further; it will grow
+during the term (16:13 ET).</li>
+<li><strong>Limits set:</strong> "This is excellent" was read as
+approving the word list, including the recommendation to keep and define
+all three open terms ("productive friction", "apparent authority",
+"provenance"). That reading is recorded in the instructions log so the
+instructor can reverse it.</li>
+<li><strong>Rejected or changed:</strong> The Lexicon's short
+definitions must match the word list. Its build script refuses to run if
+they differ.</li>
+<li><strong>Checked:</strong> 42 terms. Factual details in explanations
+(for example Jevons, <em>The Coal Question</em>, 1865; Schwartz et al.,
+"Green AI", 2020; Bjork's "desirable difficulties") were limited to
+well-established facts. Where a fact is less certain, the Lexicon's
+exploration prompts ask students to look it up and check it.</li>
+</ul>
+<h3 id="hib-62-rewriting-and-restructuring">HIB-6.2 Rewriting and
+restructuring</h3>
+<ul>
+<li><strong>Asked:</strong> Rewrite in plain language, extend to 15
+weeks, and use the last two weeks for oral defenses with peer
+examiners.</li>
+<li><strong>Limits set:</strong>
+<ul>
+<li>Each rewritten week has a filled rewrite prompt that says what must
+change (the word list, the writing rules, renumbering, the plain
+session-part names) and what must not: every fact, source and citation;
+the timings; the cases; the constructed-material labels; the liberal
+arts depth.</li>
+<li>The instructor's audit prompt was reused word for word, with one
+dated addition checking plain language.</li>
+<li>New weeks (9, 14 and 15) were generated from the original template,
+with a dated note on the Draft 3 rules.</li>
+</ul></li>
+<li><strong>Rejected or changed:</strong> The Draft 3 audits contain 98
+numbered findings. Examples:
+<ul>
+<li><strong>Week 2:</strong> no lesson had ever defined "hallucination",
+though later weeks referred back to it; it is now defined.</li>
+<li><strong>Weeks 1–3:</strong> the well-designed lab case was always
+Case 3, a pattern students could learn. Its position now varies from
+Week 4 on.</li>
+<li><strong>Week 7:</strong> a standard's name ("Software Carbon
+Intensity") had slipped into student text; it moved to an instructor
+note.</li>
+<li><strong>Week 8:</strong> the new exit ticket asked students to bring
+their own material, without warning them away from other people's
+private data; the warning was added.</li>
+<li><strong>Week 8:</strong> running two models on 20 items can't fit in
+Week 9's lab, so a pre-class step was added.</li>
+<li><strong>Week 9:</strong> the first draft's worked example contained
+a garbled, contradictory sentence; it was rewritten, and the numbers
+were checked against the table.</li>
+<li><strong>Week 10:</strong> a planted instruction in a lab case was
+printed word for word. Students who paste the handout into an AI tool,
+as the course encourages, could have had it act on their tool. It is now
+described instead of quoted.</li>
+<li><strong>Week 14:</strong> nine students in each defense had no role;
+they now each write one question per defense.</li>
+<li><strong>Week 15:</strong> the closing words were scheduled into a
+minute that didn't exist (the last defense ends on the hour); they moved
+to the start.</li>
+<li><strong>Lint false positives:</strong> the check first flagged
+"agency law" (a legal term, not the replaced "loss of agency"), a policy
+quotation, and a product's own feature name. Its patterns were narrowed
+rather than the text being changed.</li>
+</ul></li>
+<li><strong>Checked:</strong>
+<ul>
+<li>Every lesson and deck passes
+<code>scripts/lint_lexicon.py --strict</code>: 0 of 51 replaced terms in
+the syllabus, any lesson's student-facing text or any slide.</li>
+<li>Reading levels run from grade 7.4 to 10.4 (Week 14's draft scored
+12.2 and was simplified).</li>
+<li>All 15 decks pass the slide validator and were rendered and
+inspected. Nine headings that wrapped onto two lines were
+shortened.</li>
+<li>Arithmetic was rechecked by running it, for example Week 7's 100,800
+checks, about 30 and 393 kWh.</li>
+<li>No new factual claims were added during the rewrite; sources are
+unchanged from Draft 2.</li>
+</ul></li>
+</ul>
+<h3 id="hib-63-publishing">HIB-6.3 Publishing</h3>
+<ul>
+<li><strong>Asked:</strong> Keep each edition in its own folder, with
+the version and creation date in the name.</li>
+<li><strong>Limits set:</strong> Draft 2's folder is untouched. Draft 3
+goes to "Edition 2026-draft-3 – Honors 15-week (created
+2026-11-22)".</li>
+<li><strong>Rejected or changed:</strong> One upload failed. The Draft 2
+repository archive (4.8 MB) exceeded the connector's size limit and was
+given to the instructor directly instead of being uploaded.</li>
+<li><strong>Checked:</strong> Converted documents were read back from
+Drive after upload, and file IDs are recorded in
+<code>content/drive-manifest.json</code>.</li>
+</ul>
+<h2 id="hib-7-rejected-or-changed-at-a-glance">HIB-7. Rejected or
+changed, at a glance</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>What happened</th>
+<th>Where recorded</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Untraceable syllabus citations [1–9]</td>
+<td>Removed</td>
+<td>HIB-3.1; instructions log</td>
+</tr>
+<tr class="even">
+<td>Grok Bot described as a developer tool</td>
+<td>Corrected</td>
+<td>HIB-3.1</td>
+</tr>
+<tr class="odd">
+<td>Unconfirmed Strathern DOI; unverified author and title details</td>
+<td>Removed or shortened</td>
+<td>HIB-3.3; sources log</td>
+</tr>
+<tr class="even">
+<td>Geopolitics-centered Week 8 (v1–v2)</td>
+<td>Retired by instructor decision, kept in version history</td>
+<td>HIB-4; <code>week-08/retired/</code></td>
+</tr>
+<tr class="odd">
+<td>Superseded pilot files in Drive</td>
+<td>Renamed, not deleted</td>
+<td>HIB-3.4</td>
+</tr>
+<tr class="even">
+<td>51 Draft 2 terms</td>
+<td>Replaced with plain wording</td>
+<td>HIB-5; word list</td>
+</tr>
+<tr class="odd">
+<td>Reading level as the main measure</td>
+<td>Demoted to a secondary check</td>
+<td>HIB-5</td>
+</tr>
+<tr class="even">
+<td>196 audit findings across all editions</td>
+<td>Fixed or explained in each week's audit</td>
+<td><code>content/weeks/*/audit*.md</code></td>
+</tr>
+<tr class="odd">
+<td>A planted instruction quoted in a handout</td>
+<td>Described instead</td>
+<td>HIB-6.2; Week 10 audit</td>
+</tr>
+<tr class="even">
+<td>Oversized archive upload</td>
+<td>Not uploaded; delivered directly</td>
+<td>HIB-6.3</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hib-8-what-has-not-been-checked-yet">HIB-8. What has not been
+checked yet</h2>
+<p>Being honest about limits is part of the policy.</p>
+<ul>
+<li><strong>Sources to re-check before teaching.</strong> Nine sources
+are flagged in the sources log, mostly product and policy facts that
+change month to month (the Week 5 agent products, the Week 4 capability
+snapshot, the Week 7 energy estimate, the Week 13 capability trend).
+Three are secondary summaries that should be confirmed against the
+original.</li>
+<li><strong>Placeholders.</strong> Grading weights, meeting times,
+accommodations, the models students will use in Week 9, the method for
+assigning examiners, and make-up policy are marked
+<strong>[PLACEHOLDER]</strong> for the instructor.</li>
+<li><strong>Human review.</strong> The instructor reviewed the pilot and
+directed every change. A full read-through of Draft 3 by the instructor,
+and by students, hasn't happened yet. That is what the draft editions
+and the feedback channel are for.</li>
+<li><strong>The oral examination.</strong> Weeks 14–15 are designed to
+test whether oral defense works as an assessment of competency. The
+evidence will come from the first time they are taught (see Week 15,
+"After the course").</li>
+</ul>
+<h2 id="hib-9-where-the-full-record-is">HIB-9. Where the full record
+is</h2>
+<table>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Every instruction from the instructor, word for word, and the
+decisions taken</td>
+<td><code>content/provenance/instructions-log.md</code></td>
+</tr>
+<tr class="even">
+<td>The instructor's original materials</td>
+<td><code>content/provenance/source-materials/</code></td>
+</tr>
+<tr class="odd">
+<td>Each week's prompts, drafts, audits, research notes and version
+history</td>
+<td><code>content/weeks/week-NN/</code> (<code>prompts/</code>,
+<code>versions/</code>, <code>audit.md</code>, <code>audit-d3.md</code>,
+<code>meta.json</code>); published as each week's Development
+Record</td>
+</tr>
+<tr class="even">
+<td>Prompt templates</td>
+<td><code>content/prompts/</code></td>
+</tr>
+<tr class="odd">
+<td>Sources and what each supports</td>
+<td><code>content/sources.json</code>; published as the Sources and
+Fact-Check Log</td>
+</tr>
+<tr class="even">
+<td>Word list and its check</td>
+<td><code>content/lexicon/lexicon.json</code>;
+<code>scripts/lint_lexicon.py</code></td>
+</tr>
+<tr class="odd">
+<td>Edition changelogs</td>
+<td><code>content/editions/*.json</code></td>
+</tr>
+<tr class="even">
+<td>Every change, in order</td>
+<td>The repository's git history (tags
+<code>edition-2026-draft-1</code>, <code>edition-2026-draft-2</code>,
+<code>edition-2026-draft-3</code>)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>To update this record:</strong> add a section for each new
+edition, with the same four parts and a new ID. Don't renumber existing
+sections, so citations keep working.</p>
+</body></html>

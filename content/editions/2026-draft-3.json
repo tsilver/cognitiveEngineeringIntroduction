@@ -2,7 +2,7 @@
   "edition": "2026-draft-3",
   "track": "honors-15wk",
   "audience": "Wilmington College Honors undergraduates",
-  "status": "planning",
+  "status": "draft",
   "created": "2026-11-22",
   "basedOn": "2026-draft-2",
   "siblingTracks": {
@@ -10,7 +10,6 @@
   },
   "lengthWeeks": 15,
   "lexicon": "content/lexicon/lexicon.json",
-  "weekPlan": "See draft3Plan in content/lexicon/lexicon.json until the schedule moves into course.json.",
   "weeks": {
     "1": "v4",
     "2": "v3",
@@ -33,6 +32,11 @@
       "date": "2026-11-22",
       "summary": "Fork created for plain language and a 15-week schedule: new Week 9 (Run Your Evaluation), Week 13 workshop, Weeks 14-15 oral defenses. Word list proposed for instructor review; no content rewritten yet.",
       "decidedBy": "Instructor, 2026-11-22"
+    },
+    {
+      "date": "2026-11-22",
+      "summary": "Word list approved. Syllabus and all 15 weeks rewritten in plain language: Weeks 1-8 rewritten; Draft 2 Weeks 9-12 moved to 10-13 and rewritten (Week 13 rebuilt as the workshop); new Week 9 (Run Your Evaluation) and Weeks 14-15 (oral defenses). Course Lexicon v1.0 added as a student addendum. How I Built This v1.0 added. All student material passes the strict word-list check.",
+      "decidedBy": "Instructor, 2026-11-22 (16:13 ET)"
     }
   ],
   "driveFolder": "Edition 2026-draft-3 – Honors 15-week (created 2026-11-22)"

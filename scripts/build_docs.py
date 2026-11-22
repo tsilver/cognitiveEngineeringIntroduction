@@ -96,6 +96,7 @@ write("continuity-log", continuity_md())
 write("sources", sources_md())
 write("product-spec", (ROOT / "docs" / "PRODUCT_SPEC.md").read_text())
 write("instructions-log", strip_frontmatter((C / "provenance" / "instructions-log.md").read_text()))
+write("how-i-built-this", strip_frontmatter((C / "provenance" / "how-i-built-this.md").read_text()))
 for n in range(1, 16):
     d = C / "weeks" / f"week-{n:02d}"
     if (d / "lesson.md").exists():

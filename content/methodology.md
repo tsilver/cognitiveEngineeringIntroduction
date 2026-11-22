@@ -1,6 +1,6 @@
 ---
 title: Reusable Lesson Design Methodology
-edition: 2026-draft-1
+edition: 2026-draft-1 (updated for 2026-draft-3)
 source: content/provenance/source-materials/reusable-lesson-design-methodology-gemini.pdf
 ---
 
@@ -19,7 +19,7 @@ This specification is the blueprint for every weekly lesson, derived from the We
 | 0:25–0:50 | 3. Subtle Applied Lab & Criteria Synthesis | 15-minute pair lab on three realistic artifacts comparing subtle failure modes with a well-engineered workflow, then a 10-minute whole-class synthesis into a 4-point checklist |
 | 0:50–1:00 | 4. Applied Exit Ticket & Next-Week Bridge | 7-minute, 3-line structured application to a real task, then a 3-minute bridge built on an unresolved question from the lab |
 
-Week 12 is the one planned exception: its capstone defense uses a gallery format described in the syllabus.
+In edition 2026-draft-1 and -2, Week 12 was the one planned exception (a gallery defense). In 2026-draft-3, Weeks 14 and 15 are the exceptions (oral defenses).
 
 ### Pedagogical and disciplinary principles
 
@@ -47,6 +47,15 @@ The original workflow ran one Gemini chat per week and carried continuity by pas
 4. **Module batching.** Lessons are drafted module by module so the bridge from week N matches the opening of week N+1.
 5. **Fact-checking.** Time-sensitive claims are searched before drafting and logged in `content/sources.json` with access dates.
 6. **Feedback and editions.** Student and instructor feedback is collected per week and per section in the course product. Between editions, feedback is triaged into revision proposals; accepted proposals produce a new version of the affected week, with the feedback items that motivated it linked in its changelog.
+
+### Changes in edition 2026-draft-3 (Honors, 15 weeks)
+
+7. **Plain language, checked by the build.** Student-facing text follows the approved course word list (`content/lexicon/lexicon.json`): 51 terms replaced with plain wording, 36 kept and defined once. `scripts/lint_lexicon.py --strict` fails the build if a replaced term appears in the syllabus, a lesson's student-facing text or a slide. Instructor-only notes may give the technical term once, in brackets.
+8. **Plain block names.** 1. Recap and Today's Question; 2. New Ideas; 3. Lab: Try It, Then Build a Checklist; 4. Exit Ticket and Next Week. Timings are unchanged.
+9. **Fifteen weeks.** Draft 2 Weeks 9–12 became Weeks 10–13. New weeks: 9 (Run Your Evaluation, a working session), 14 and 15 (oral defenses). Weeks 14–15 are the planned exceptions to the four-part session, replacing Draft 2's Week 12 gallery format.
+10. **Rewrite record.** A rewritten week saves a filled rewrite prompt (`content/prompts/plain-language-rewrite-template.md`), the draft, an audit (the instructor's audit prompt verbatim plus a plain-language criterion, in `audit-d3.md`) and the final. New weeks use the generation template with a dated Draft 3 addition.
+11. **Vary the strongest case.** Audits found that the well-designed lab case was always Case 3, which students can learn to expect. From Week 4 on, its position varies.
+12. **Student Lexicon.** `content/lexicon/student-lexicon.json` holds the student-facing glossary, FAQs and exploration prompts, versioned separately so terms can be added during the term.
 
 ## Part 3: Prompt templates
 

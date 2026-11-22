@@ -153,3 +153,12 @@ Content versions are referenced by `(week, version)` strings such as `(2, "v2")`
 - Whether students see instructor keys before the session.
 - Whether feedback authors are shown by name to the instructor (default yes) and to peers (default no).
 - Whether to collect exit tickets in the LMS only (recommended) or also here.
+
+## 11. Edition 2026-draft-3 additions (2026-11-22)
+
+- **Tracks.** Editions can belong to a track. `content/editions/2026-draft-3.json` has `"track": "honors-15wk"` and `"basedOn": "2026-draft-2"`; Draft 2 is the frozen practitioner baseline. The edition switcher should show tracks side by side, not as old and new.
+- **Variable length.** `course.json` `format.weeks` is 15. Week pages, the arc and navigation must read the week list from `course.json`, not assume 12.
+- **Course Lexicon page.** Render `content/lexicon/student-lexicon.json` as a searchable glossary: each term's meaning, "help me understand", questions, exploration prompts (with a copy button) and "see also" links. Show the version and changelog. Feedback on the Lexicon page can suggest a new term (kind: `term-suggestion`).
+- **Word list.** `content/lexicon/lexicon.json` drives the "If you see this word elsewhere" table and can power hover definitions on kept terms in lesson pages.
+- **How I Built This.** Publish `content/provenance/how-i-built-this.md` as its own page, with anchor links for each HIB section ID so citations resolve.
+- **Oral defense weeks.** Weeks 14–15 use a `blocks` override in `slides.json` (like Draft 2's Week 12). Defense rubrics and examiner sheets are instructor materials; show them to students (the rubric is public by design), but not the instructor's records.

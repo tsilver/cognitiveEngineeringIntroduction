@@ -47,8 +47,9 @@ whole-class synthesis into a 4-point checklist</td>
 </tr>
 </tbody>
 </table>
-<p>Week 12 is the one planned exception: its capstone defense uses a
-gallery format described in the syllabus.</p>
+<p>In edition 2026-draft-1 and -2, Week 12 was the one planned exception
+(a gallery defense). In 2026-draft-3, Weeks 14 and 15 are the exceptions
+(oral defenses).</p>
 <h3 id="pedagogical-and-disciplinary-principles">Pedagogical and
 disciplinary principles</h3>
 <ul>
@@ -116,6 +117,39 @@ feedback is collected per week and per section in the course product.
 Between editions, feedback is triaged into revision proposals; accepted
 proposals produce a new version of the affected week, with the feedback
 items that motivated it linked in its changelog.</li>
+</ol>
+<h3 id="changes-in-edition-2026-draft-3-honors-15-weeks">Changes in
+edition 2026-draft-3 (Honors, 15 weeks)</h3>
+<ol start="7" type="1">
+<li><strong>Plain language, checked by the build.</strong>
+Student-facing text follows the approved course word list
+(<code>content/lexicon/lexicon.json</code>): 51 terms replaced with
+plain wording, 36 kept and defined once.
+<code>scripts/lint_lexicon.py --strict</code> fails the build if a
+replaced term appears in the syllabus, a lesson's student-facing text or
+a slide. Instructor-only notes may give the technical term once, in
+brackets.</li>
+<li><strong>Plain block names.</strong> 1. Recap and Today's Question;
+2. New Ideas; 3. Lab: Try It, Then Build a Checklist; 4. Exit Ticket and
+Next Week. Timings are unchanged.</li>
+<li><strong>Fifteen weeks.</strong> Draft 2 Weeks 9–12 became Weeks
+10–13. New weeks: 9 (Run Your Evaluation, a working session), 14 and 15
+(oral defenses). Weeks 14–15 are the planned exceptions to the four-part
+session, replacing Draft 2's Week 12 gallery format.</li>
+<li><strong>Rewrite record.</strong> A rewritten week saves a filled
+rewrite prompt
+(<code>content/prompts/plain-language-rewrite-template.md</code>), the
+draft, an audit (the instructor's audit prompt verbatim plus a
+plain-language criterion, in <code>audit-d3.md</code>) and the final.
+New weeks use the generation template with a dated Draft 3
+addition.</li>
+<li><strong>Vary the strongest case.</strong> Audits found that the
+well-designed lab case was always Case 3, which students can learn to
+expect. From Week 4 on, its position varies.</li>
+<li><strong>Student Lexicon.</strong>
+<code>content/lexicon/student-lexicon.json</code> holds the
+student-facing glossary, FAQs and exploration prompts, versioned
+separately so terms can be added during the term.</li>
 </ol>
 <h2 id="part-3-prompt-templates">Part 3: Prompt templates</h2>
 <p>The generation and audit prompts are kept as standalone files so they

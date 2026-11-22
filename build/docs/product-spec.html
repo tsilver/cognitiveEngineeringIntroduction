@@ -359,4 +359,35 @@ instructor</h2>
 <li>Whether to collect exit tickets in the LMS only (recommended) or
 also here.</li>
 </ul>
+<h2 id="11-edition-2026-draft-3-additions-2026-11-22">11. Edition
+2026-draft-3 additions (2026-11-22)</h2>
+<ul>
+<li><strong>Tracks.</strong> Editions can belong to a track.
+<code>content/editions/2026-draft-3.json</code> has
+<code>"track": "honors-15wk"</code> and
+<code>"basedOn": "2026-draft-2"</code>; Draft 2 is the frozen
+practitioner baseline. The edition switcher should show tracks side by
+side, not as old and new.</li>
+<li><strong>Variable length.</strong> <code>course.json</code>
+<code>format.weeks</code> is 15. Week pages, the arc and navigation must
+read the week list from <code>course.json</code>, not assume 12.</li>
+<li><strong>Course Lexicon page.</strong> Render
+<code>content/lexicon/student-lexicon.json</code> as a searchable
+glossary: each term's meaning, "help me understand", questions,
+exploration prompts (with a copy button) and "see also" links. Show the
+version and changelog. Feedback on the Lexicon page can suggest a new
+term (kind: <code>term-suggestion</code>).</li>
+<li><strong>Word list.</strong>
+<code>content/lexicon/lexicon.json</code> drives the "If you see this
+word elsewhere" table and can power hover definitions on kept terms in
+lesson pages.</li>
+<li><strong>How I Built This.</strong> Publish
+<code>content/provenance/how-i-built-this.md</code> as its own page,
+with anchor links for each HIB section ID so citations resolve.</li>
+<li><strong>Oral defense weeks.</strong> Weeks 14–15 use a
+<code>blocks</code> override in <code>slides.json</code> (like Draft 2's
+Week 12). Defense rubrics and examiner sheets are instructor materials;
+show them to students (the rubric is public by design), but not the
+instructor's records.</li>
+</ul>
 </body></html>
