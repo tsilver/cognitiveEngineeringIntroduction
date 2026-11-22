@@ -289,22 +289,20 @@
     },
     {
       "week": 13,
-      "checklist": "Cognitive Agency Commitments: Keep the framing; Engineer the middle; Audit what comes back; Revisit the allocation",
+      "checklist": "Oral Defense: Lead with the why; Answer the question asked; Ask about reasoning; Follow up once",
       "domainsUsed": [
-        "Students' own capstone toolkits",
-        "METR time-horizon measurements",
-        "AI 2027 and AI as Normal Technology"
+        "Students' own toolkit drafts (practice defense)",
+        "AI capability forecasts (METR; AI 2027; AI as Normal Technology)"
       ],
       "keyTerms": [
-        "gallery defense",
-        "time horizon (50% task completion)",
-        "task-suite saturation",
-        "scenario vs. forecast vs. essay",
-        "normal technology",
-        "strong AGI",
-        "cognitive agency"
+        "oral defense",
+        "peer examiner",
+        "viva voce",
+        "the examiner's question types",
+        "time horizon",
+        "scenario vs. argument from history"
       ],
-      "closingBridge": "Twelve weeks ago we asked whether AI is an oracle or a partner. What is your answer now?",
+      "closingBridge": "Why is your workflow right-sized? (You will answer it out loud next week.)",
       "reconciles": [
         "Returns to Week 1's oracle-or-partner question",
         "Uses the Week 11 rubric for scoring",

@@ -2,51 +2,49 @@
   "week": 13,
   "module": 5,
   "slug": "week-13",
-  "title": "Capstone Portfolio Defense & Future Horizons",
-  "status": "pilot-review",
-  "currentVersion": "v3",
+  "title": "Workshop: Peer Review, Practice Questions, Looking Ahead",
+  "status": "draft-3-review",
+  "currentVersion": "v4",
   "format": "gallery-exception",
   "checklist": {
-    "name": "Cognitive Agency Commitments",
+    "name": "Oral Defense Checklist",
     "items": [
       {
-        "name": "Keep the framing",
-        "question": "Do the question, interpretation and argument stay human?"
+        "name": "Lead with the why",
+        "question": "Spend your 3 minutes on choices and reasons, not tools."
       },
       {
-        "name": "Engineer the middle",
-        "question": "Is delegated work bounded, checkable, harnessed, and done with the smallest adequate tool where it may run?"
+        "name": "Answer the question asked",
+        "question": "Don't know? Say so, and how you'd find out."
       },
       {
-        "name": "Audit what comes back",
-        "question": "Evidence before verdict, provenance on every claim, and someone accountable for every action?"
+        "name": "Ask about reasoning",
+        "question": "Why, what if, what can't it do; not memory."
       },
       {
-        "name": "Revisit the allocation",
-        "question": "Will you re-examine what you delegate as capabilities and costs change, and what thinking it would replace?"
+        "name": "Follow up once",
+        "question": "One follow-up on a vague answer, then let it go."
       }
     ]
   },
   "domainsUsed": [
-    "Students' own capstone toolkits",
-    "METR time-horizon measurements",
-    "AI 2027 and AI as Normal Technology"
+    "Students' own toolkit drafts (practice defense)",
+    "AI capability forecasts (METR; AI 2027; AI as Normal Technology)"
   ],
   "keyTerms": [
-    "gallery defense",
-    "time horizon (50% task completion)",
-    "task-suite saturation",
-    "scenario vs. forecast vs. essay",
-    "normal technology",
-    "strong AGI",
-    "cognitive agency"
+    "oral defense",
+    "peer examiner",
+    "viva voce",
+    "the examiner's question types",
+    "time horizon",
+    "scenario vs. argument from history"
   ],
   "reconciles": [
     "Returns to Week 1's oracle-or-partner question",
     "Uses the Week 11 rubric for scoring",
     "Final list synthesizes all checklists"
   ],
-  "closingBridge": "Twelve weeks ago we asked whether AI is an oracle or a partner. What is your answer now?",
+  "closingBridge": "Why is your workflow right-sized? (You will answer it out loud next week.)",
   "sources": [
     "metr-2025-time-horizons",
     "ai-2027",
@@ -84,6 +82,29 @@
         "Scoring sheet 'Evidence' level 4 and the 'Engineer the middle' commitment now include a task evaluation (Week 8)."
       ],
       "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
+    },
+    {
+      "version": "v4",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v4-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3: rebuilt from Draft 2 Week 12 as the workshop and oral-exam preparation week, in plain language.",
+      "changes": [
+        "The gallery defense is removed (defenses are oral examinations in Weeks 14-15); returns to the standard four parts.",
+        "New Part 2A: why examine out loud, and what makes it fair.",
+        "Look ahead (METR trend, AI 2027, AI as Normal Technology, Common Ground) kept and shortened.",
+        "New lab: peer review of toolkit drafts and a practice defense; new Oral Defense Checklist.",
+        "Draft 2's Cognitive Agency Commitments become four commitments students choose from in the exit ticket.",
+        "Final toolkits due; peer examiner assignments posted (placeholders)."
+      ],
+      "draft": "versions/v4-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/03-d3-rewrite-prompt.md",
+        "prompts/04-d3-audit-prompt.md"
+      ]
     }
   ],
   "draft2Week": 12

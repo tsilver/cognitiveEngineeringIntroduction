@@ -108,15 +108,40 @@
       "draft2Week": 11
     },
     "13": {
-      "title": "Week 12: Capstone Portfolio Defense & Future Horizons",
-      "focus": "Evaluating student-engineered AI toolkits and forecasting capability timelines.",
+      "title": "Week 13: Workshop: Peer Review, Practice Questions, Looking Ahead",
+      "focus": "Workshop before the oral defenses: why oral examination tests understanding (history, fairness, how it fits the AI use policy); pairs review toolkit drafts against the Deliberate Workflow Rubric and run a practice round of questioning; a short look ahead at AI capability trends and two opposing forecasts and their common ground.",
       "goals": [
-        "Defend the personal Deliberate AI Toolkit, demonstrating task-proportionality and ethical containment.",
-        "Assess emerging capability horizons (5- to 10-year timelines) and outline strategies for maintaining human cognitive agency."
+        "Explain why answering questions out loud shows understanding a written product may not, and what makes an oral exam fair.",
+        "Give and receive a practice defense: present a toolkit in 90 seconds and answer a partner's questions.",
+        "Weigh a capability trend and two forecasts, and state one commitment for keeping your own judgment in use as tools change."
       ],
-      "adjusted": "Planned exception to the four-block arc: gallery defense (three 13-minute rotations of four presenters) plus a horizons discussion, for 12 students.",
-      "boundary": "Capstone session; draws on all prior weeks.",
+      "adjusted": "2026-draft-3: rebuilt from Draft 2 Week 12 (gallery defense and future horizons). The defense moves to Weeks 14-15 as oral examinations; the look ahead stays, shortened.",
+      "boundary": "Final toolkits are due this week; do not run full defenses (Weeks 14-15).",
       "draft2Week": 12
+    },
+    "14": {
+      "title": "Week 14: Oral Defenses I",
+      "focus": "Six students defend their Deliberate AI Toolkits in ten-minute oral examinations: 3 minutes presenting, 5 minutes of questions from two assigned peer examiners and then the instructor, 1 minute scoring, 1 minute changeover.",
+      "goals": [
+        "Defend a toolkit out loud: explain it, justify its choices, answer a challenge and name its limits.",
+        "Examine two classmates with questions that test reasoning, not memory.",
+        "Score defenses consistently with a shared rubric."
+      ],
+      "adjusted": "New in 2026-draft-3 (instructor decision, 2026-11-22: final two sessions as oral examinations with peer examiners).",
+      "boundary": "No new content.",
+      "draft2Week": null
+    },
+    "15": {
+      "title": "Week 15: Oral Defenses II",
+      "focus": "The remaining six defenses in the same format, then a written final reflection after class and course feedback, including feedback on the oral examination itself.",
+      "goals": [
+        "Defend a toolkit out loud with the same rubric as Week 14.",
+        "Reflect in writing on what changed in your use of AI since Week 1.",
+        "Give feedback on the oral examination as a way to assess competency."
+      ],
+      "adjusted": "New in 2026-draft-3.",
+      "boundary": "No new content.",
+      "draft2Week": null
     }
   }
 }

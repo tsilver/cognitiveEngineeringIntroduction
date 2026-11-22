@@ -1,111 +1,115 @@
 ---
-week: 12
+week: 13
 module: 5
-version: v3
-status: pilot-review
-generatedBy: Claude Opus 5.5 (v1 from prompts/01-generation-prompt.md, revised per audit.md)
-date: 2026-11-16
+version: v4
+status: draft-3-review
+edition: 2026-draft-3
+title: "Workshop: Peer Review, Practice Questions, Looking Ahead"
 ---
 
-# Week 12: Capstone Portfolio Defense & Future Horizons
+# Week 13: Workshop: Peer Review, Practice Questions, Looking Ahead
 
 ## Session title options
 
-**Primary (syllabus):** Capstone Portfolio Defense & Future Horizons
+**Primary (syllabus):** Workshop: Peer Review, Practice Questions, Looking Ahead
 
 **Alternatives:**
 
-- Seminar: Defend the Allocation
-- LMS module: Week 12: Toolkit Defense and Capability Horizons
-- Discussion-led: Why Is This Proportional?
-- Short form: Agency, Five Years Out
+- Seminar: Say It Out Loud
+- LMS module: Week 13: Preparing for the Oral Defense
+- Discussion-led: Why Ask Out Loud?
+- Short form: Practice Round
 
 ## Session overview (60 minutes)
 
-This session is the planned exception to the four-block arc: twelve defenses cannot be heard one after another in an hour, so the class uses a gallery format.
-
-| Time | Duration | Block | Core activity and pedagogical focus |
+| Time | Duration | Part | What happens |
 |---|---|---|---|
-| 0:00–0:03 | 3 min | 1. Setup & Norms | Stations, roles, the rubric and the timer |
-| 0:03–0:42 | 39 min | 2. Gallery Defense | Three 13-minute rotations; four presenters per rotation, visitors in pairs |
-| 0:42–0:57 | 15 min | 3. Future Horizons | A capability trend with its caveats; two forecasts and their common ground; a class-built list of Cognitive Agency Commitments |
-| 0:57–1:00 | 3 min | 4. Closing | Final reflection, a return to Week 1's question, and course feedback |
+| 0:00–0:10 | 10 min | 1. Recap and Today's Question | Why is your workflow right-sized? How the oral defenses will work |
+| 0:10–0:25 | 15 min | 2. New Ideas | Why examine out loud, and what makes it fair; a look ahead: a capability trend and two forecasts |
+| 0:25–0:50 | 25 min | 3. Lab: Try It, Then Build a Checklist | Pairs review each other's toolkit drafts and run a practice defense (15 min); the class builds an Oral Defense Checklist (10 min) |
+| 0:50–1:00 | 10 min | 4. Exit Ticket and Next Week | One commitment for thinking for yourself; peer examiner assignments |
+
+Final toolkits are due at the end of this week, so peer examiners can read them before Weeks 14–15.
 
 ## Detailed instructor guide
 
-### Before class
+### Part 1. Recap and Today's Question (10 minutes)
 
-- Toolkits were submitted in Week 11. Grading basis **[PLACEHOLDER]**: the submitted toolkit carries most of the weight, informed by the peer scoring sheets and the instructor's partial observation. With four stations running at once, the instructor sees about three minutes of each defense. If you want to observe every defense in full, schedule 10-minute recorded or office-hour defenses instead and use this session for the horizons discussion and a shorter showcase.
-- Print a scoring sheet for every visitor and a station card for each of the four stations (below). Set up a visible timer.
+**Objective:** Connect last week's question to the defense, and make the defense format clear enough that nobody walks in surprised.
 
-### Block 1. Setup & Norms (3 minutes)
+- **The bridge (3 min).** Read last week's closing question: *Why is your workflow right-sized, and what would change your answer in five years?* Take two answers. Tell students that the first half is the question they will answer in their defense; the second half is today's look ahead.
+- **How the defense works (5 min).** Walk through the format from the syllabus: six defenses per session, 10 minutes each. You present for 3 minutes, then answer 5 minutes of questions from two assigned peer examiners and then the instructor; 1 minute for scoring; 1 minute to change over. Show the four rubric criteria now: **explain** the workflow, **justify** the choices, **answer a challenge**, **name the limits**. Say plainly that "I don't know, and here is how I would find out" can be a strong answer.
+- **Accommodations (2 min).** Invite anyone who would like a different format, or extra time, to talk to you this week. **[PLACEHOLDER: accommodations and an alternative format, set with the college's accessibility office.]**
 
-**Objective:** Make the format run itself.
+### Part 2. New Ideas: Examining Out Loud, and Looking Ahead (15 minutes)
 
-- Post the rotation plan: rotation 1 presenters are students 1–4, rotation 2 students 5–8, rotation 3 students 9–12. In each rotation the eight non-presenters visit in pairs, two per station, and move to a new station each rotation.
-- Each rotation: 5 minutes of defense, 5 minutes of questions, 2 minutes of scoring, 1 minute to move.
-- Norm: visitors ask the three station questions in every defense; the point is to test the reasoning, not to catch anyone out.
+**A. Why examine out loud (5 min)**
 
-### Block 2. Gallery Defense (39 minutes)
+- **An old practice.** Medieval universities examined students through disputation: defending a position against challenges, in public. Doctoral candidates still defend a thesis in an oral examination, the viva voce ("with the living voice"). Oral exams test something a written product can't: whether you can think on the spot about your own work.
+- **Why now.** AI can help write a product. It can't answer questions for you in the room. An oral defense is one way to see understanding directly, and it matches this course's AI use policy: the goal is to make your reasoning visible.
+- **What makes it fair.** Oral exams have known problems: nerves, accents, confidence mistaken for understanding, and examiners who ask different students very different questions. The course's answers: the rubric is public now; the kinds of questions are known in advance; every student gets a practice round today; examiners prepare from the written toolkit; and the instructor scores every defense, with peer scores as a second view. *Instructor note:* these are design choices to test, not settled solutions. Week 15 asks students what worked.
 
-**Objective:** Each student defends the allocation in their Deliberate AI Toolkit against the rubric the class built in Week 11.
+**B. Looking ahead (10 min)**
 
-#### Station card (print one per station)
+- **A capability trend, with caveats (4 min).** The research group METR measures a "time horizon": the length of task, counted in the working time of skilled people, that AI agents complete with 50 percent success. In March 2025 it reported that this horizon had doubled about every seven months since 2019. Updates in 2026, with a larger set of tasks, put the doubling at roughly four months since 2023, with a leading model at about 14.5 hours on METR's tasks in early 2026. State the caveats plainly: the tasks are software, machine-learning and cybersecurity work, not the reading, interpreting and arguing this course has studied; 50 percent success isn't dependable performance; and estimates above about 16 hours are unreliable because the task set runs out of longer tasks. Ask: what would a time horizon for humanities work even measure?
+- **Two forecasts and their common ground (6 min).** Students read these for today.
+  - **"AI 2027"** (Kokotajlo, Alexander, Larsen, Lifland and Dean, April 2025) is written as a scenario: a detailed story of very rapid progress toward AI that surpasses humans within a few years. Its authors present it as one plausible path, not a certainty.
+  - **"AI as Normal Technology"** (Narayanan and Kapoor, April 2025) argues that AI will spread the way earlier general-purpose technologies such as electricity and the internet did: transforming society, but over decades, slowed by the time institutions take to adopt it. The authors stress that "normal" doesn't mean minor.
+  - **Common ground.** In November 2025 the two sets of authors published a joint article noting that they agree AI behaves as a normal technology at least until what they call strong AGI (AI that can do most of what people can), and that many near-term policy priorities overlap.
+  - **One question for the room (if time allows).** A scenario persuades through detail; a forecast through probabilities; an essay through historical comparison. How does each form shape what readers come away believing?
 
-> **Every visitor asks:**
->
-> 1. Why is this proportional? Where did you choose *not* to use AI, and where did you choose to?
-> 2. Where could this workflow fail, and how would you know?
-> 3. Who else is affected by it, and were they asked?
+### Part 3. Lab: Try It, Then Build a Checklist (25 minutes)
 
-#### Scoring sheet (print one per visitor per defense)
+**Objective:** Review a partner's toolkit draft against the Deliberate Workflow Rubric, rehearse a short defense with real questions, and turn what the class learns into a checklist for defending and examining.
 
-| Criterion (from Week 11) | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|
-| **Allocation with reasons:** each phase assigned; reasons fit the learning goal; guards against over- and under-delegation | Phases unassigned or unexplained | Assigned; reasons generic | Reasons fit the goal | Can name the thinking each human-only phase protects and why each delegation is safe |
-| **Boundaries:** where tools run, what they may do, consent | Not stated | Partly stated | Stated for each tool | Includes host terms, permissions and the people affected |
-| **Evidence:** harness, provenance, external checks | None | Described, not shown | Sample checked against sources | A task evaluation for the model choice, plus error rate, correction log and an external check |
-| **Audit and disclosure:** methods note, failures, costs | None | AI use listed | Failures and AI use reported | Costs reported with their boundary and assumptions |
+**Practice round in pairs (15 min)**
 
-One sentence: the strongest part of this toolkit, and one question you still have.
+1. **Read (4 min).** Swap toolkit drafts. Read only your partner's who-does-what map and audit rubric, about a page each; the full toolkit comes 48 hours before the defense. Write two questions using the examiner's question types (below).
+2. **First practice defense (5 min).** Partner A presents for 90 seconds. Partner B asks questions for about 3 minutes. Thirty seconds of feedback: one strength, one thing to fix before the final.
+3. **Second practice defense (5 min).** Switch roles.
+4. **Note (1 min).** Each of you writes down the question that was hardest to answer.
 
-**Instructor during rotations:** circulate, spending about three minutes at each station per rotation. Note one strength and one question for each presenter to include in written feedback.
+**The examiner's question types (handout and slide)**
 
-### Block 3. Future Horizons (15 minutes)
+- **Explain:** "Walk me through what happens at step three."
+- **Justify:** "Why did you hand this step off and keep that one?"
+- **Challenge:** "What if your test items don't cover the material you'll actually process?"
+- **Limits:** "What can't your workflow guarantee?"
 
-**Objective:** Weigh evidence and forecasts about where AI capability is heading, and commit to practices that keep human judgment in use as it changes.
+**Whole-class checklist (10 min)**
 
-**Part A. A capability trend, with its caveats (5 min)**
+Ask three or four students for the question that was hardest to answer, and why (4 min). Then build the **Oral Defense Checklist**, with two points for defending and two for examining (6 min):
 
-- The research organization METR measures a "time horizon": the length of task, measured in the working time of skilled people, that AI agents complete with 50 percent success. In March 2025 it reported that this horizon had doubled about every seven months since 2019, possibly faster in 2024.
-- Updates in 2026, using a larger task suite, put the doubling at roughly four months since 2023, with a leading model at about 14.5 hours on METR's tasks in early 2026.
-- Caveats to state plainly: the tasks are software, machine-learning and cybersecurity work, not the reading, interpreting and arguing this course has studied; 50 percent success is not dependable performance; and estimates above about 16 hours are unreliable because the task suite saturates. Ask: what would a time horizon for humanities work even measure?
+1. **Lead with the why:** Spend your 3 minutes on your choices and their reasons, not on describing tools.
+2. **Answer the question asked:** If you don't know, say so, and say how you would find out. Naming a limit is a strength.
+3. **Ask about reasoning, not memory:** Good questions ask why, what if and what can't it do, not "what was the exact number?"
+4. **Follow up once:** If an answer is vague, ask one follow-up question. Then let it go.
 
-**Part B. Two forecasts and their common ground (5 min)**
+**Instructor key (circulate during practice)**
 
-- **"AI 2027"** (Kokotajlo, Alexander, Larsen, Lifland and Dean, April 2025) is written as a scenario: a detailed story of very rapid progress toward superhuman AI within a few years. Its authors present it as one plausible path, not a certainty.
-- **"AI as Normal Technology"** (Narayanan and Kapoor, April 2025) argues that AI will spread the way earlier general-purpose technologies such as electricity and the internet did: transformative, but over decades, slowed by the time institutions take to adopt it. The authors stress that "normal" does not mean minor.
-- **Common ground.** In November 2025 the two sets of authors published a joint article noting that they agree AI behaves as a normal technology at least until what they call strong AGI, and that many near-term policy priorities overlap.
-- **Genre (1 question for the room).** A scenario persuades through narrative detail; a forecast through probabilities and base rates; an essay through historical analogy. How does each form shape what readers come away believing?
+- **Listen for presentations that list tools.** Steer students toward choices and reasons; the rubric rewards justification.
+- **Listen for "gotcha" questions.** Remind examiners that the aim is to let classmates show what they understand, including where their workflow is weak.
+- **Listen for students who freeze.** Model a good "I don't know" answer for the class.
+- **The hardest questions are useful.** Collect a few, anonymously, to show next week as examples of good examining.
 
-**Part C. Cognitive Agency Commitments (5 min)**
+### Part 4. Exit Ticket and Next Week (10 minutes)
 
-Build the course's final four-point list with the class, drawing on the term's checklists:
+**Exit ticket: one commitment (7 min).** The slide shows four commitments drawn from the term. Pick the one that matters most for your own work, and write three lines:
 
-1. **Keep the framing:** The question, the interpretation and the argument stay human, whatever the tools can do (Weeks 1 and 11).
-2. **Engineer the middle:** Delegate bounded, checkable work through harnesses, with the smallest tool shown adequate by your own evaluation, where it is allowed to run (Weeks 2–4, 7, 8).
-3. **Audit what comes back:** Evidence before verdict, provenance on every claim, and someone accountable for every action taken in your name (Weeks 5, 6, 9, 10).
-4. **Revisit the allocation:** Capabilities and costs will change; re-run your task evaluations and re-examine what you delegate at least once a year, asking each time what thinking it would replace (Weeks 8, 12).
+1. **The commitment** you chose, in your own words.
+2. **Where it applies:** One task in the next year where it will matter.
+3. **What would change it:** What development in AI would make you revisit it?
 
-### Block 4. Closing (3 minutes)
+The four commitments:
 
-**Final reflection (2 min).** On paper or in the LMS, three lines:
+1. **Keep the framing:** The question, the interpretation and the argument stay yours, whatever the tools can do (Weeks 1 and 12).
+2. **Design the steps in between:** Hand off limited, checkable work with clear instructions, to the smallest tool your own evaluation shows is good enough, running where it is allowed to run (Weeks 2–4, 7–9).
+3. **Audit what comes back:** Evidence before verdict, a source for every claim, and someone answerable for every action taken in your name (Weeks 5, 6, 10, 11).
+4. **Revisit who does what:** Capabilities and costs will change. Re-run your evaluations and re-examine what you hand off at least once a year, asking each time what thinking it would replace (Weeks 9, 12).
 
-1. **Keep:** One allocation from your toolkit you are confident you will keep.
-2. **Revisit:** One you expect to change as capabilities change, and what would trigger the change.
-3. **Return to Week 1:** Twelve weeks ago we asked whether AI is an oracle or a partner. What is your answer now?
+**Next week (3 min).** Final toolkits are due by **[PLACEHOLDER: day and time]**. Post the defense order and the peer examiner assignments: each student examines two classmates and receives their final toolkits 48 hours before the defense. **[PLACEHOLDER: how examiners are assigned, e.g., at random, avoiding pairs who practiced together today.]**
 
-**Course feedback (1 min).** This course is published as a draft edition, with its prompts, drafts, audits and sources visible. Ask students to complete the end-of-course survey, including the question "Which week should change most, and how?", and invite them to apply their own audit rubric to the course's development record. Feedback that changes the next edition will be credited in that edition's changelog.
+**Closing bridge question:** Why is your workflow right-sized? (You will answer it out loud next week.)
 
 ## Sources
 
