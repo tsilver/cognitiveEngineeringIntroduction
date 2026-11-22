@@ -73,22 +73,20 @@
     },
     {
       "week": 4,
-      "checklist": "Deployment Fit: Data first; Host, not license; Capability where it matters; Inheritance",
+      "checklist": "Where Should It Run?: Data first; Host, not license; Quality where it matters; What it inherits",
       "domainsUsed": [
-        "Code-switched community interview transcripts under a review-board protocol (anthropology)",
-        "Town newspapers and donated family letters naming living descendants (local history, archives)",
-        "Morphological tagging of medieval Latin charters (classics)"
+        "Code-switched interview transcripts (anthropology)",
+        "Tagging medieval Latin charters (classics)",
+        "Town newspapers and donated family letters (local history)"
       ],
       "keyTerms": [
         "weights",
         "closed model",
-        "open-weights model",
-        "open weights vs. open source vs. open access",
-        "local inference",
-        "third-party hosting",
+        "open model (open-weights)",
+        "running a model on your own computer",
         "quantization",
         "distillation",
-        "gold-standard sample"
+        "host terms vs. license"
       ],
       "closingBridge": "What changes when a model no longer waits for a person to press enter?",
       "reconciles": [

@@ -2,45 +2,43 @@
   "week": 4,
   "module": 2,
   "slug": "week-04",
-  "title": "The Open-Weights Revolution & Local Infrastructure",
-  "status": "pilot-review",
-  "currentVersion": "v3",
+  "title": "Models You Can Run Yourself",
+  "status": "draft-3-review",
+  "currentVersion": "v4",
   "checklist": {
-    "name": "Deployment Fit Checklist",
+    "name": "Where Should It Run? Checklist",
     "items": [
       {
         "name": "Data first",
-        "question": "What obligations attach to this text, and where is it allowed to go?"
+        "question": "What duties come with this text, and where may it go?"
       },
       {
         "name": "Host, not license",
-        "question": "Who runs the model, and what do their terms say about retention and training?"
+        "question": "Who runs the model, and do their terms let them keep or train on your text?"
       },
       {
-        "name": "Capability where it matters",
-        "question": "Has the model been tested on a sample of your own hardest material?"
+        "name": "Quality where it matters",
+        "question": "Test on a sample of your own hardest material."
       },
       {
-        "name": "Inheritance",
-        "question": "What blind spots might a small or distilled model inherit from its teacher?"
+        "name": "What it inherits",
+        "question": "Small and distilled models inherit their teacher's blind spots."
       }
     ]
   },
   "domainsUsed": [
-    "Code-switched community interview transcripts under a review-board protocol (anthropology)",
-    "Town newspapers and donated family letters naming living descendants (local history, archives)",
-    "Morphological tagging of medieval Latin charters (classics)"
+    "Code-switched interview transcripts (anthropology)",
+    "Tagging medieval Latin charters (classics)",
+    "Town newspapers and donated family letters (local history)"
   ],
   "keyTerms": [
     "weights",
     "closed model",
-    "open-weights model",
-    "open weights vs. open source vs. open access",
-    "local inference",
-    "third-party hosting",
+    "open model (open-weights)",
+    "running a model on your own computer",
     "quantization",
     "distillation",
-    "gold-standard sample"
+    "host terms vs. license"
   ],
   "reconciles": [
     "Week 3 harness applies wherever the model runs",
@@ -81,6 +79,29 @@
         "Removed the forward reference to national strategies; Week 8 now returns to model origin as a selection constraint and to evaluating fit."
       ],
       "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
+    },
+    {
+      "version": "v4",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v4-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3 plain-language rewrite for the 15-week Honors edition.",
+      "changes": [
+        "All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 7.6).",
+        "Title: 'Models You Can Run Yourself'. 'Local inference', 'infrastructure', 'deployment' and 'frontier' replaced; 'API' and 'parameters' glossed.",
+        "Lab cases reordered so the strongest design is Case 2 (Week 3 audit: vary which case is strongest); bridge now builds on Case 2.",
+        "Checklist renamed 'Where Should It Run? Checklist'.",
+        "Forward reference now points to Weeks 8-9.",
+        "Audit fixes: Hinton et al. (2015) added to Sources; pacing note for Part 2A."
+      ],
+      "draft": "versions/v4-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/03-d3-rewrite-prompt.md",
+        "prompts/04-d3-audit-prompt.md"
+      ]
     }
   ]
 }
