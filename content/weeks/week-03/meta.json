@@ -1,0 +1,18 @@
+{
+  "week": 3, "module": 1, "slug": "week-03",
+  "title": "Interface Design: From Prompt Engineering to System Harnesses",
+  "status": "pilot-review", "currentVersion": "v2",
+  "checklist": { "name": "Harness Design Checklist", "items": [
+    { "name": "Separate rules from material", "question": "Are instructions and sources tagged, with an ID for every source?" },
+    { "name": "Examples illustrate, not define", "question": "Is there more than one example where variety matters, and a note on what not to copy?" },
+    { "name": "Every schema needs an exit", "question": "Can each field say none, unclear or not found, and do quote fields require verbatim text with a location?" },
+    { "name": "Evidence before verdict", "question": "Does the model show evidence first, and will a human spot-check it?" } ] },
+  "domainsUsed": ["Peer essay feedback with a rubric (education, writing)", "Framing in legislative floor speeches on a farm bill (political science)", "Provenance of a 19th-century painting with a 1938-1946 gap (art history)"],
+  "keyTerms": ["system prompt (standing instructions)", "tagged sections", "few-shot examples", "structured output / schema", "validation step", "harness", "schema exit value", "consistent in shape vs. deterministic"],
+  "reconciles": ["Week 1 negative constraints become one component of a harness", "Week 2 position effects become deliberate ordering and tagging", "Corrects the syllabus phrase 'deterministic constraints'"],
+  "closingBridge": "Where did the confidential letters go, and does a model have to run on someone else's computer?",
+  "sources": ["anthropic-prompt-engineering", "washington-principles-1998"],
+  "versions": [
+    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
+    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 9 findings, including a factual correction ('deterministic'), a live rewrite of Week 2's case, an instructor key, a flaw added to the model-good case, and a lab-based bridge." } ]
+}

@@ -1,0 +1,18 @@
+{
+  "week": 4, "module": 2, "slug": "week-04",
+  "title": "The Open-Weights Revolution & Local Infrastructure",
+  "status": "pilot-review", "currentVersion": "v2",
+  "checklist": { "name": "Deployment Fit Checklist", "items": [
+    { "name": "Data first", "question": "What obligations attach to this text, and where is it allowed to go?" },
+    { "name": "Host, not license", "question": "Who runs the model, and what do their terms say about retention and training?" },
+    { "name": "Capability where it matters", "question": "Has the model been tested on a sample of your own hardest material?" },
+    { "name": "Inheritance", "question": "What blind spots might a small or distilled model inherit from its teacher?" } ] },
+  "domainsUsed": ["Code-switched community interview transcripts under a review-board protocol (anthropology)", "Town newspapers and donated family letters naming living descendants (local history, archives)", "Morphological tagging of medieval Latin charters (classics)"],
+  "keyTerms": ["weights", "closed model", "open-weights model", "open weights vs. open source vs. open access", "local inference", "third-party hosting", "quantization", "distillation", "gold-standard sample"],
+  "reconciles": ["Week 3 harness applies wherever the model runs", "Week 2 training scale: smaller and distilled models trade breadth for fit"],
+  "closingBridge": "What changes when a model no longer waits for a person to press enter?",
+  "sources": ["ai2work-2026-open-gap", "ertas-2026-open-landscape"],
+  "versions": [
+    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
+    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 7 findings, including sourcing, removal of a Week 8 preview, a quantization calculation, research-ethics depth, a less obvious Case 2, and a lab-based bridge." } ]
+}

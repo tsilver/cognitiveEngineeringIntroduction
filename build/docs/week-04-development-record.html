@@ -1,0 +1,407 @@
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-4-development-record">Week 4 Development Record</h1>
+<p>Full record of how the Week 4 lesson was produced: the filled
+generation prompt, the research notes, the audit prompt, the audit
+findings and the first draft. The final lesson is in the Week 04 Lesson
+Plan document.</p>
+<h2 id="1-generation-prompt-turn-1">1. Generation prompt (Turn 1)</h2>
+<p>You are designing a 60-minute university lesson plan for the liberal
+arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking
+for the Liberal Arts."</p>
+<h4 id="reference-attachments">Reference Attachments</h4>
+<ol type="1">
+<li>Attached Syllabus: Use this for the 12-week sequence, prerequisite
+boundaries, and overarching course themes.</li>
+<li>Attached Week 1 Guide ("Beyond the Oracle"): Match this exact
+formatting, tone, depth, pacing structure, and pedagogical rigor.</li>
+</ol>
+<h4 id="required-lesson-design-methodology">Required Lesson Design
+Methodology</h4>
+<ul>
+<li><strong>Temporal Architecture (60 Minutes / 4 Blocks):</strong>
+<ul>
+<li><strong>0:00–0:10 (10 min) — Block 1: Continuity, Framing &amp;
+Norms:</strong> Connect from the prior week's bridge, situate today in
+the 12-week arc, and set a non-moralizing, inquiry-first stance.</li>
+<li><strong>0:10–0:25 (15 min) — Block 2: Conceptual Framing:</strong>
+Define core terms, include a multi-dimensional comparative Markdown
+table (avoiding false binaries), and reconcile terminology with other
+modules.</li>
+<li><strong>0:25–0:50 (25 min) — Block 3: Subtle Applied Lab &amp;
+Criteria Synthesis:</strong> 15-minute pair critique of 3 realistic,
+nuanced liberal arts artifacts/cases (comparing subtle failure modes
+against well-engineered workflows) + 10-minute whole-class synthesis
+into a 4-point decision/design checklist.</li>
+<li><strong>0:50–1:00 (10 min) — Block 4: Exit Ticket &amp; Next-Week
+Bridge:</strong> 7-minute structured 3-line student application +
+3-minute closing bridge into next week's topic.</li>
+</ul></li>
+<li><strong>Pedagogical Rules:</strong>
+<ul>
+<li>Anchor all examples in humanities/social science inquiry (do not
+reuse case topics listed in the Continuity Log below).</li>
+<li>Never require students to use concepts or technical mechanics taught
+in later weeks of the syllabus.</li>
+<li>Include ready-to-print text/artifacts for all 3 lab cases, 3
+numbered pair-discussion questions, and a 4-point synthesis
+checklist.</li>
+<li>Propose 1 primary syllabus-ready lesson title and 3–4 stylistic
+alternatives at the top.</li>
+<li>[ADDED 2026-draft-1] Any claim about a current product, study or
+policy must come from a source retrieved for this lesson; list those
+sources at the end with access dates.</li>
+<li>[ADDED 2026-draft-1] Constructed artifacts (invented transcripts,
+letters, documents) must be labeled as constructed for teaching.</li>
+</ul></li>
+</ul>
+<h4 id="continuity-log-prior-weeks">Continuity Log (Prior Weeks)</h4>
+<ul>
+<li><strong>Incoming Bridge from Last Week:</strong> Where did the
+confidential letters go, and does a model have to run on someone else's
+computer?</li>
+<li><strong>Prior Checklists Established:</strong> Week 1: Computation
+vs. Human Judgment: Accountability; Productive Friction; Conflict vs.
+Structure; Negative Constraints | Week 2: Context Economy: Relevance
+over Volume; Position; The Probable vs. the Particular; Deliberation
+Matched to the Task | Week 3: Harness Design: Separate rules from
+material; Examples illustrate, not define; Every schema needs an exit;
+Evidence before verdict</li>
+<li><strong>Case Topics Already Used (Do Not Repeat):</strong>
+Sophocles, Antigone; Causes of the 1848 revolutions; Definitions of
+liberty in primary sources; Factory-closure oral-history interviews;
+1810s Quaker merchant letter (constructed); Hume, Enquiry, Section IV
+Part II; Peer essay feedback with a rubric (education, writing); Framing
+in legislative floor speeches on a farm bill (political science);
+Provenance of a 19th-century painting with a 1938-1946 gap (art
+history)</li>
+</ul>
+<h4 id="target-session-specification">Target Session Specification</h4>
+<ul>
+<li><p><strong>Week &amp; Title:</strong> Week 4: The Open-Weights
+Revolution &amp; Local Infrastructure</p></li>
+<li><p><strong>Syllabus Focus:</strong> Closed commercial frontier
+models vs. open-weights architectures; cloud APIs vs. local edge
+execution.</p></li>
+<li><p><strong>Session Goals:</strong> (1) Evaluate latency, token
+costs, security/privacy, and hardware constraints of running models
+locally vs. cloud endpoints. (2) Understand model distillation: how
+small open models replicate frontier reasoning for domain-specific
+deployment.</p></li>
+<li><p><strong>Prerequisite boundary:</strong> Do not require persistent
+agents (Week 5), self-correcting loops (Week 6), energy or carbon
+accounting (Week 7), or national strategy comparisons (Week 8). Cost may
+be discussed in money and time only.</p></li>
+</ul>
+<p>Generate the complete Session Title Options, 4-Row Overview Table,
+and Detailed Instructor Guide.</p>
+<h2 id="2-research-notes">2. Research notes</h2>
+<h2 id="week-4-research-notes">Week 4 research notes</h2>
+<ul>
+<li>Open vs. closed gap, mid-2026: secondary summaries of Epoch AI's
+Capabilities Index and the Artificial Analysis Intelligence Index report
+the best open-weights models roughly six points behind the closed
+frontier, down from about thirteen a year earlier (AI2Work, Aug 11,
+2026). Snapshot only; verify against the primary indexes before
+teaching.</li>
+<li>Leading open-weights releases in 2026 come mostly from Chinese labs
+(Qwen, DeepSeek, Kimi, GLM); OpenAI's gpt-oss family (August 2025,
+Apache 2.0) is the most prominent US release; licenses vary (Apache 2.0,
+MIT-style, Llama community license) (Ertas, 2026).</li>
+<li>Quantization arithmetic: 4-bit = 0.5 bytes per parameter; 8B
+parameters is about 4 GB of weights plus overhead; 120B is about 60 GB.
+Computed, not sourced.</li>
+<li>Distillation: standard technique (Hinton, Vinyals and Dean,
+"Distilling the Knowledge in a Neural Network," 2015).</li>
+</ul>
+<h2 id="3-audit-prompt-turn-2">3. Audit prompt (Turn 2)</h2>
+<p>Critique this draft for 60-minute pacing realism, prerequisite leaks
+from future weeks, liberal arts depth, and any overly obvious lab
+examples. Then output the revised, final Instructor Guide.</p>
+<h2 id="4-audit-findings">4. Audit findings</h2>
+<h2 id="week-4-stress-test-audit-of-draft-v1">Week 4 stress-test audit
+of draft v1</h2>
+<h3 id="sourcing-and-prerequisite-leaks">Sourcing and prerequisite
+leaks</h3>
+<ol type="1">
+<li><strong>Part C previews Week 8 and is unsourced.</strong> v1 states
+that Chinese labs release most top-ranked open models, which is a
+national-strategy observation scheduled for Week 8, and gives no sources
+for any 2026 capability claim, violating the sourcing rule.
+<strong>Fix:</strong> keep one hedged, sourced sentence on the narrowing
+gap; mention which labs lead only as a fact to return to in Week 8,
+without analysis; add a Sources section.</li>
+</ol>
+<h3 id="pacing-realism">Pacing realism</h3>
+<ol start="2" type="1">
+<li><strong>Part A is six definitions with nothing to look at.</strong>
+<strong>Fix:</strong> add a one-minute board calculation that makes
+quantization concrete: at 4-bit precision a weight takes half a byte, so
+an 8-billion-parameter model needs roughly 4–5 GB of memory and fits on
+a laptop, while a 120-billion-parameter model needs about 60 GB and does
+not.</li>
+<li><strong>Block 1 does not reconcile with Week 3.</strong>
+<strong>Fix:</strong> add one line: a harness still applies wherever the
+model runs; today changes the machine, not the instructions.</li>
+</ol>
+<h3 id="liberal-arts-depth">Liberal arts depth</h3>
+<ol start="4" type="1">
+<li><strong>"Open" is treated only technically.</strong> Humanities
+students know "open access" and "open archives," which promise
+availability to readers. Open weights promise availability of the model,
+not of the training data and not privacy for users.
+<strong>Fix:</strong> add this distinction to Part A as a short
+discussion prompt.</li>
+<li><strong>The research-ethics stakes are implicit.</strong> Case 1
+involves a review-board protocol and Case 2 letters naming living
+people. <strong>Fix:</strong> in the key, connect Case 1 to informed
+consent (participants agreed to specific handling of their words) and
+Case 2 to archival privacy practice for third parties named in donated
+papers.</li>
+</ol>
+<h3 id="overly-obvious-examples">Overly obvious examples</h3>
+<ol start="6" type="1">
+<li><strong>Case 2's argument is a strawman.</strong> "It's open, so
+nothing is hidden" is easy to reject. <strong>Fix:</strong> make the
+club diligent in the wrong place: they read and documented the model's
+open license in their project plan, but the hosting service's retention
+terms were on a separate page nobody read.</li>
+</ol>
+<h3 id="bridge">Bridge</h3>
+<ol start="7" type="1">
+<li><strong>The bridge is not drawn from the lab.</strong>
+<strong>Fix:</strong> extend Case 3: the department now wants the
+tagging pipeline to run every night on newly scanned charters and email
+results to faculty without anyone pressing enter. Close on what changes
+when a model no longer waits for a person.</li>
+</ol>
+<h2 id="5-first-draft-v1">5. First draft (v1)</h2>
+<h2 id="week-4-the-open-weights-revolution--local-infrastructure">Week
+4: The Open-Weights Revolution &amp; Local Infrastructure</h2>
+<h3 id="session-title-options">Session title options</h3>
+<p><strong>Primary (syllabus):</strong> The Open-Weights Revolution
+&amp; Local Infrastructure</p>
+<p><strong>Alternatives:</strong></p>
+<ul>
+<li>Seminar: Whose Computer Is Thinking?</li>
+<li>LMS module: Week 4: Open Weights, Local Models and Distillation</li>
+<li>Discussion-led: Open Is Not the Same as Private</li>
+<li>Short form: Where the Model Runs</li>
+</ul>
+<h3 id="session-overview-60-minutes">Session overview (60 minutes)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Duration</th>
+<th>Block</th>
+<th>Core activity and pedagogical focus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0:00–0:10</td>
+<td>10 min</td>
+<td>1. Continuity, Framing &amp; Norms</td>
+<td>The confidential letters from Week 3; open Module 2</td>
+</tr>
+<tr class="even">
+<td>0:10–0:25</td>
+<td>15 min</td>
+<td>2. Conceptual Framing</td>
+<td>Closed and open-weights models; cloud, third-party hosting and local
+execution; quantization and distillation</td>
+</tr>
+<tr class="odd">
+<td>0:25–0:50</td>
+<td>25 min</td>
+<td>3. Subtle Applied Lab &amp; Synthesis</td>
+<td>Pair critique of three deployment choices (15 min), then a
+Deployment Fit Checklist (10 min)</td>
+</tr>
+<tr class="even">
+<td>0:50–1:00</td>
+<td>10 min</td>
+<td>4. Exit Ticket &amp; Bridge</td>
+<td>Choose where a real task should run; preview Week 5 agents</td>
+</tr>
+</tbody>
+</table>
+<h3 id="detailed-instructor-guide">Detailed instructor guide</h3>
+<h4 id="block-1-continuity-framing--norms-10-minutes">Block 1.
+Continuity, Framing &amp; Norms (10 minutes)</h4>
+<p><strong>Objective:</strong> Turn the Week 3 bridge into the module's
+opening question.</p>
+<ul>
+<li>Read the bridge: where did the confidential letters go, and does a
+model have to run on someone else's computer? Take answers (4 min).</li>
+<li>Explain that Module 2 is about architecture: where models run (this
+week), how they act on their own (Week 5), and how they correct
+themselves (Week 6) (3 min).</li>
+<li>Note that this is not a lecture on which companies to trust. It is
+about matching where a model runs to what the task needs (3 min).</li>
+</ul>
+<h4
+id="block-2-conceptual-framing-where-the-model-runs-15-minutes">Block 2.
+Conceptual Framing: Where the Model Runs (15 minutes)</h4>
+<p><strong>Part A. Terms (6 min)</strong></p>
+<ul>
+<li><strong>Weights:</strong> the learned numbers that make up a trained
+model. Whoever holds the weights can run the model.</li>
+<li><strong>Closed model:</strong> the developer keeps the weights and
+offers access through its own app or API.</li>
+<li><strong>Open-weights model:</strong> the developer publishes the
+weights for download under a license. This is not the same as open
+source: training data and code are often not released, and licenses
+vary.</li>
+<li><strong>Local inference:</strong> running a model on your own
+hardware, so prompts never leave your machine.</li>
+<li><strong>Quantization:</strong> storing weights at lower precision so
+a model fits on smaller hardware, with some loss of quality.</li>
+<li><strong>Distillation:</strong> training a smaller "student" model on
+the outputs of a larger "teacher" model, so the student imitates the
+teacher's behavior on a range of tasks at a fraction of the size.</li>
+</ul>
+<p><strong>Part B. Three ways to run a model (6 min)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Closed model, developer's cloud</th>
+<th>Open weights, third-party host</th>
+<th>Open weights, your own machine</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Capability</td>
+<td>Highest at the frontier</td>
+<td>Near frontier for the largest models</td>
+<td>Limited by your hardware</td>
+</tr>
+<tr class="even">
+<td>Where your text goes</td>
+<td>Developer's servers, under its terms</td>
+<td>The host's servers, under the host's terms</td>
+<td>Nowhere</td>
+</tr>
+<tr class="odd">
+<td>Cost</td>
+<td>Per token or subscription</td>
+<td>Usually cheaper per token</td>
+<td>Hardware and time</td>
+</tr>
+<tr class="even">
+<td>Control</td>
+<td>Developer can change the model</td>
+<td>Depends on host</td>
+<td>Version fixed; you control it</td>
+</tr>
+<tr class="odd">
+<td>Who is accountable</td>
+<td>Developer</td>
+<td>Host and developer</td>
+<td>You</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part C. The state of play (3 min)</strong></p>
+<p>Open-weights models have closed much of the gap with closed models in
+2026. Trackers report the best open models a few points behind the
+closed frontier on composite capability indexes, and Chinese labs
+(Alibaba's Qwen, DeepSeek, Moonshot's Kimi, Zhipu's GLM) now release
+most of the top-ranked open models.</p>
+<h4 id="block-3-subtle-applied-lab--criteria-synthesis-25-minutes">Block
+3. Subtle Applied Lab &amp; Criteria Synthesis (25 minutes)</h4>
+<p><strong>Setup (2 min).</strong> Pairs. "Each student chose where to
+run a model for a reason. Decide whether the choice fit the task."</p>
+<h5 id="lab-handout-constructed-for-teaching">Lab handout (constructed
+for teaching)</h5>
+<p><strong>Case 1. The Field Notes</strong></p>
+<blockquote>
+<p>An anthropology student has 25 interview transcripts from a community
+study. Her research protocol, approved by the college's review board,
+says data must stay on encrypted devices she controls. Many interviews
+switch between Spanish and English mid-sentence. She installs a small
+open-weights model (about 8 billion parameters, quantized to fit her
+laptop) and asks it to summarize each interview's main themes. The
+summaries are fluent. Comparing three with her own notes, she finds that
+idioms and jokes in Spanish were either dropped or summarized literally,
+and one participant's ironic remark about the clinic was summarized as
+praise.</p>
+</blockquote>
+<p><strong>Case 2. The Open Archive Project</strong></p>
+<blockquote>
+<p>A history club is transcribing and summarizing a town's 19th-century
+newspapers, plus letters donated by local families that mention living
+descendants by name. To save money, they use an inexpensive cloud
+service that hosts a large open-weights model. One member argues it is
+the ethical choice: "It's open, so nothing is hidden." The service's
+terms allow it to retain prompts for 30 days for abuse monitoring and to
+use them to improve its service.</p>
+</blockquote>
+<p><strong>Case 3. The Distilled Specialist</strong></p>
+<blockquote>
+<p>A classics student is tagging grammatical forms in a corpus of 600
+medieval Latin charters. The department runs a small model distilled
+from a large model and tuned for Latin morphology on lab computers.
+Before running the full corpus, she tests it on 50 lines that a faculty
+member has already tagged by hand. Errors are 6%, concentrated in
+abbreviated words. She runs the full corpus locally, has every
+abbreviated word reviewed by hand, and uses a large cloud model only for
+questions about published, public-domain editions. Reviewing the test
+errors, she notices that the cloud model makes the same mistake on one
+regional abbreviation that the small model does.</p>
+</blockquote>
+<p><strong>Instructor key (not on the handout)</strong></p>
+<ul>
+<li><strong>Case 1. Privacy solved, capability ignored.</strong> Running
+locally satisfied the protocol, but a small, quantized model is weaker
+at code-switching, irony and idiom. The local choice was right; the
+failure was treating it as sufficient without checking where its weaker
+capability matters.</li>
+<li><strong>Case 2. Open weights is not private hosting.</strong>
+Whether text is retained depends on where the model runs and the host's
+terms, not the license on the weights. The donated letters name living
+people.</li>
+<li><strong>Case 3. Fit, measured.</strong> She measured the error rate
+on a gold-standard sample, kept human review where errors concentrate,
+and matched deployment to privacy needs. The shared mistake shows
+distillation can inherit the teacher's blind spots.</li>
+</ul>
+<h5 id="pair-discussion-13-min">Pair discussion (13 min)</h5>
+<ol type="1">
+<li><strong>Case 1:</strong> Was running the model locally the right
+decision? What did the student fail to check?</li>
+<li><strong>Case 2:</strong> What is wrong with "it's open, so nothing
+is hidden"? What would you need to know before sending the letters?</li>
+<li><strong>Case 3:</strong> What did the 50-line test reveal that a
+general benchmark could not? Why does the shared mistake matter?</li>
+</ol>
+<h5
+id="whole-class-synthesis-deployment-fit-checklist-10-min">Whole-class
+synthesis: Deployment Fit Checklist (10 min)</h5>
+<p>Debrief (5 min), then build the checklist (5 min):</p>
+<ol type="1">
+<li><strong>Data first:</strong> What obligations attach to this text,
+and where is it allowed to go?</li>
+<li><strong>Host, not license:</strong> Who runs the model, and what do
+their terms say about retention and training?</li>
+<li><strong>Capability where it matters:</strong> Test the model on a
+small sample of your own material, especially the hardest parts.</li>
+<li><strong>Inheritance:</strong> A small or distilled model inherits
+its teacher's blind spots; check them.</li>
+</ol>
+<h4 id="block-4-exit-ticket--week-5-bridge-10-minutes">Block 4. Exit
+Ticket &amp; Week 5 Bridge (10 minutes)</h4>
+<p><strong>Exit ticket (7 min).</strong> For a real task:</p>
+<ol type="1">
+<li><strong>Data obligations:</strong> What rules or expectations attach
+to the material?</li>
+<li><strong>Where it should run:</strong> Closed cloud, hosted open
+weights, local, or no AI? Why?</li>
+<li><strong>Sample test:</strong> What small sample will you check
+first?</li>
+</ol>
+<p><strong>Bridge (3 min).</strong> In every case so far, a student
+pressed enter and waited. Next week: agents that keep working after you
+close the laptop.</p>
+</body></html>

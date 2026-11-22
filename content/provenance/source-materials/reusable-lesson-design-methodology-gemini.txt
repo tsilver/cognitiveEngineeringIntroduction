@@ -1,0 +1,156 @@
+Part 1: Reusable Lesson Design Methodology
+This methodology encapsulates the pedagogical architecture, disciplinary framing, and
+structural conventions established in the Week 1 exemplar. Use this specification as the
+instructional blueprint for Weeks 2 through 12.
+1. Temporal Architecture (The 60-Minute 4-Block Arc)
+Every 60-minute session is divided into four time-boxed blocks to minimize transition friction
+while balancing conceptual framing with active liberal arts inquiry:
+  ●​ Block 1 — Continuity, Framing & Norms (10 Minutes): Connect the previous week's
+      closing bridge to today's topic, situate the session within the 12-week course arc, and
+      establish an inquiry-driven, non-moralizing learning stance.
+  ●​ Block 2 — Conceptual Framing & Analytical Distinctions (15 Minutes): Deliver a
+      focused mini-lecture that defines core terminology, introduces a multi-dimensional
+      comparative table (avoiding false binaries while sharpening functional trade-offs), and
+      clarifies how terms connect to past or future modules.
+  ●​ Block 3 — Subtle Applied Lab & Criteria Synthesis (25 Minutes):
+  ○​ Pair/Small-Group Lab (15 min): Students inspect three realistic, nuanced artifacts (e.g.,
+       transcripts, system prompts, agent traces, or policy scenarios) comparing subtle failure
+       modes against well-engineered workflows.
+  ○​ Whole-Class Synthesis (10 min): Debrief findings and co-construct a concrete, 4-point
+       decision checklist or design heuristic on the board.
+  ●​ Block 4 — Applied Exit Ticket & Next-Week Bridge (10 Minutes):
+  ○​ Exit Ticket (7 min): Students apply the day's framework to a concrete task, artifact, or
+       assignment via a 3-line structured reflection.
+  ○​ Bridge (3 min): Close with an unresolved question or failure mode from today's lab that
+       directly motivates the technical or conceptual focus of the next week.
+
+2. Core Pedagogical & Disciplinary Principles
+  ●​ Liberal Arts Grounding: Anchor all examples, case studies, and lab artifacts in
+     humanities, social science, and critical inquiry contexts (e.g., textual interpretation,
+     historiography, ethics, governance) rather than purely software-engineering scenarios.
+  ●​ Engineering Mindset Over Academic Scolding: Treat flawed AI usage as a design,
+     interface, or cognitive allocation failure rather than a moral failing, maintaining
+     psychological safety so students examine real habits candidly.
+  ●​ Subtle Failure Modes Over Caricatures: Never use obvious "good vs. bad" strawmen in
+     hands-on labs; construct realistic edge cases where well-intentioned users lose agency,
+     overlook epistemic distortion, or miscalibrate automation.
+  ●​ Strict Prerequisite Discipline: Design lab exercises using only concepts and tools
+     introduced up to the current week in the syllabus sequence—never ask students to build
+     or critique mechanics scheduled for future weeks.
+  ●​ Terminological & Conceptual Continuity: Explicitly track and reconcile recurring
+     concepts across modules (such as distinguishing Week 1 cognitive proportionality from
+      Week 7 compute proportionality) so vocabulary remains coherent across the semester.
+
+3. Standardized Deliverable Format
+Each weekly lesson output must include:
+  1.​ Session Title Options: One primary syllabus-ready title plus brief alternatives tailored to
+      seminar or LMS contexts.
+  2.​ Session Overview Table: A 4-row Markdown table mapping timestamps (0:00–0:10,
+      0:10–0:25, 0:25–0:50, 0:50–1:00), durations, block names, and core pedagogical
+      activities.
+  3.​ Detailed Instructor Guide: Minute-by-minute facilitation notes organized under the four
+      blocks, including explicit learning objectives, board tables, ready-to-print lab artifacts (3
+      cases), 3 targeted pair-discussion prompts, a 4-point synthesis checklist, a 3-line exit
+      ticket, and a closing preview of the next session.
+
+
+
+Part 2: Implementing This Workflow Across Separate
+Gemini Chats
+Running a distinct Gemini chat session for each week prevents context bloat and keeps model
+attention sharp, but isolated sessions introduce two risks: narrative amnesia (forgetting prior
+checklists or repeating case-study domains) and first-draft complacency (skipping the critical
+audit that strengthened Week 1). Use the four-step approach below to prevent both issues.
+
+1. Standardize Your Session Attachments
+In every new weekly chat session, attach the exact same two baseline documents alongside
+your prompt:
+   ●​ Attachment A (Cognitive Engineering I Syllabus): Gives Gemini full visibility into the
+      12-week sequence, module boundaries, prerequisite order, and weekly session goals.
+   ●​ Attachment B (Week 1: Beyond the Oracle Guide): Serves as a structural and stylistic
+      gold-standard exemplar so Gemini matches the exact tone, depth, pacing, and formatting
+      of Week 1.
+
+2. Maintain a Lightweight "Continuity Handoff Log"
+Because Chat 4 cannot see Chat 3, keep a short plain-text note (8–12 lines) in your own course
+folder and paste it into each new chat. Update it after each session with three items:
+   ●​ Prior Frameworks Built: A one-line summary of the 4-point checklists created in earlier
+       weeks (e.g., Week 1 Checklist: Accountability, Productive Friction, Conflict vs. Structure,
+       Negative Constraints).
+   ●​ Domains Already Used: A running list of texts/topics used in labs (e.g., Week 1:
+       Antigone, 1848 Revolutions, Liberty primary sources) so Gemini generates fresh liberal
+       arts scenarios every week.
+   ●​ Incoming Bridge: The exact closing question from the end of the previous week's guide.
+3. Use a Two-Pass Self-Audit Prompting Loop
+The Week 1 guide reached its final quality only after auditing the first draft for pacing
+bottlenecks, prerequisite leaks, and overly obvious examples. Build that critique directly into
+your weekly workflow:
+  ●​ Turn 1 (Generation): Paste the Master Prompt Template (below) with the target week's
+      syllabus focus, session goals, and continuity log.
+  ●​ Turn 2 (Stress-Test Audit): Reply with: "Critique this draft for 60-minute pacing realism,
+      prerequisite leaks from future weeks, liberal arts depth, and any overly obvious lab
+      examples. Then output the revised, final Instructor Guide."
+
+
+
+4. Batch by Course Module for Cohesion
+While each week gets its own chat, draft lessons in module batches (Weeks 2–3 together,
+Weeks 4–6 together, etc.) during a single planning sitting. This ensures the closing bridge of
+Week 𝑁 aligns seamlessly with the opening hook of Week 𝑁 + 1 while the module's themes are
+fresh in your mind.
+
+
+Part 3: Copy-Paste Prompt Template for Weeks 2–12
+Start each new Gemini chat by attaching the 12-Week Syllabus and the Week 1 Instructor
+Guide, then paste and fill in the bracketed fields below:
+
+
+
+
+    Markdown
+    You are designing a 60-minute university lesson plan for the liberal arts course "Cognitive
+    Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts."​
+    ​
+    ### Reference Attachments​
+    1. Attached Syllabus: Use this for the 12-week sequence, prerequisite boundaries, and
+    overarching course themes.​
+    2. Attached Week 1 Guide ("Beyond the Oracle"): Match this exact formatting, tone, depth,
+    pacing structure, and pedagogical rigor.​
+    ​
+    ### Required Lesson Design Methodology​
+    - **Temporal Architecture (60 Minutes / 4 Blocks):**​
+      - **0:00–0:10 (10 min) — Block 1: Continuity, Framing & Norms:** Connect from the prior
+    week's bridge, situate today in the 12-week arc, and set a non-moralizing, inquiry-first
+    stance.​
+      - **0:10–0:25 (15 min) — Block 2: Conceptual Framing:** Define core terms, include a
+multi-dimensional comparative Markdown table (avoiding false binaries), and reconcile
+terminology with other modules.​
+  - **0:25–0:50 (25 min) — Block 3: Subtle Applied Lab & Criteria Synthesis:** 15-minute pair
+critique of 3 realistic, nuanced liberal arts artifacts/cases (comparing subtle failure modes
+against well-engineered workflows) + 10-minute whole-class synthesis into a 4-point
+decision/design checklist.​
+  - **0:50–1:00 (10 min) — Block 4: Exit Ticket & Next-Week Bridge:** 7-minute structured
+3-line student application + 3-minute closing bridge into next week's topic.​
+- **Pedagogical Rules:**​
+  - Anchor all examples in humanities/social science inquiry (do not reuse case topics listed
+in the Continuity Log below).​
+  - Never require students to use concepts or technical mechanics taught in later weeks of
+the syllabus.​
+  - Include ready-to-print text/artifacts for all 3 lab cases, 3 numbered pair-discussion
+questions, and a 4-point synthesis checklist.​
+  - Propose 1 primary syllabus-ready lesson title and 3–4 stylistic alternatives at the top.​
+​
+### Continuity Log (Prior Weeks)​
+- **Incoming Bridge from Last Week:** [Paste the closing 3-minute bridge from Week N-1]​
+- **Prior Checklists Established:** [List 1-line summaries of prior weeks' 4-point checklists]​
+- **Case Topics Already Used (Do Not Repeat):** [e.g., Antigone, 1848 Revolutions, Liberty
+primary sources]​
+​
+### Target Session Specification​
+- **Week & Title:** [Paste Week N Title from Syllabus]​
+- **Syllabus Focus:** [Paste Week N Syllabus Focus]​
+- **Session Goals:** [Paste Week N Session Goals]​
+​
+Generate the complete Session Title Options, 4-Row Overview Table, and Detailed
+Instructor Guide.​
+

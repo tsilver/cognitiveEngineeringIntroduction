@@ -1,0 +1,18 @@
+{
+  "week": 9, "module": 4, "slug": "week-09",
+  "title": "Agentic Failure Modes, Drift & Compounding Vulnerabilities",
+  "status": "pilot-review", "currentVersion": "v2",
+  "checklist": { "name": "Trace Audit & Containment Checklist", "items": [
+    { "name": "Find the first divergence", "question": "Where does the record first depart from the truth, and what downstream shares the error?" },
+    { "name": "Provenance travels with claims", "question": "Does every handoff carry the source and date of each claim?" },
+    { "name": "Content is data, not instructions", "question": "Is retrieved text quoted and attributed, never obeyed, with judgments attributed to whoever made them?" },
+    { "name": "Check across the whole run", "question": "Is there validation at each handoff and sampling of the beginning, middle and end?" } ] },
+  "domainsUsed": ["Annual report of a community history nonprofit (public history)", "Disputed origin of a town's name from genealogy sources (local history)", "Metadata for 400 folk song recordings (ethnomusicology)"],
+  "keyTerms": ["execution trace", "hallucination", "drift", "cascade", "first divergence", "MAST taxonomy", "specification issues", "inter-agent misalignment", "task verification", "prompt injection", "provenance", "containment", "stratified sampling", "textual criticism", "circular reporting"],
+  "reconciles": ["Week 2 context explains drift", "Week 5 permissions and Meta's prompt-injection acknowledgment", "Week 6 compounding extended across agents"],
+  "closingBridge": "Who is responsible when an agent acts in someone's name, and how would anyone know it was an agent?",
+  "sources": ["cemri-2025-mast", "owasp-llm01"],
+  "versions": [
+    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
+    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 9 findings, including sources, a textual-criticism framing, a drift explanation, a second error in Case 1, a less obvious Case 2, and a bridge to responsibility and identity." } ]
+}

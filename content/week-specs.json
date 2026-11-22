@@ -1,0 +1,69 @@
+{
+  "note": "Target session specifications used to fill the generation prompt. Focus and goals come from the instructor's revised syllabus (source-materials/syllabus-revision-gemini.pdf), with the 2026-draft-1 adjustments noted in 'adjusted'.",
+  "weeks": {
+    "3": {
+      "title": "Week 3: Interface Design: From Prompt Engineering to System Harnesses",
+      "focus": "System prompts, few-shot examples, deterministic constraints, and structured schema outputs.",
+      "goals": ["Build system prompts using tagged sections (XML/JSON-style) to control model output structures.", "Implement guardrails that force models to show intermediate validation before returning final outputs."],
+      "boundary": "Do not require open-weights or local models (Week 4), agents, tool calling or background execution (Weeks 5-6), or energy accounting (Week 7). Students write instructions by hand; no code required."
+    },
+    "4": {
+      "title": "Week 4: The Open-Weights Revolution & Local Infrastructure",
+      "focus": "Closed commercial frontier models vs. open-weights architectures; cloud APIs vs. local edge execution.",
+      "goals": ["Evaluate latency, token costs, security/privacy, and hardware constraints of running models locally vs. cloud endpoints.", "Understand model distillation: how small open models replicate frontier reasoning for domain-specific deployment."],
+      "boundary": "Do not require persistent agents (Week 5), self-correcting loops (Week 6), energy or carbon accounting (Week 7), or national strategy comparisons (Week 8). Cost may be discussed in money and time only."
+    },
+    "5": {
+      "title": "Week 5: Always-On Agents: Muse, Dots, and Grok Bot",
+      "focus": "Evolution from single-turn chat assistants to always-on, persistent cloud agents.",
+      "goals": ["Deconstruct the architectures of three 2026 always-on agents (Meta Muse, OpenAI Dots, xAI Grok Bot) as of the course date.", "Analyze permission models: autonomous execution vs. mandatory human-in-the-loop approvals."],
+      "adjusted": "Grok Bot described per xAI's positioning (teammate agents mostly for non-engineers, learning tasks by demonstration), not as a developer codebase tool.",
+      "boundary": "Do not require the internals of self-critique loops (Week 6), multi-agent trace auditing (Week 9), or identity verification and liability policy (Week 10)."
+    },
+    "6": {
+      "title": "Week 6: Self-Improving Feedback Loops & Agentic Orchestration",
+      "focus": "Multi-step agent planning, tool calling, execution environments, and recursive self-reflection within a single agent.",
+      "goals": ["Diagram recursive feedback loops: Generator -> Critic -> Refiner.", "Identify points where self-improving loops stall, circle, or compound an initial error."],
+      "adjusted": "Scoped to a single agent; auditing full multi-agent traces and containment moved to Week 9.",
+      "boundary": "Do not require multi-agent containment (Week 9), energy accounting (Week 7), or governance (Week 10)."
+    },
+    "7": {
+      "title": "Week 7: Compute Proportionality & \"Green AI\"",
+      "focus": "Matching task difficulty to model size and reasoning effort; energy footprints and Software Carbon Intensity.",
+      "goals": ["Contrast \"Red AI\" (brute-force scaling) with \"Green AI\" (compact, efficient models).", "Estimate token-level energy and carbon trade-offs, including continuous background agent loops."],
+      "boundary": "Do not require national strategy comparisons (Week 8) or governance and labor analysis (Week 10). Reconcile explicitly with Week 1 cognitive proportionality and Week 2 answer-time reasoning."
+    },
+    "8": {
+      "title": "Week 8: Contested Paradigms: Frontier AGI and Industrial AI Strategies",
+      "focus": "Geopolitical strategies and philosophical divergences in artificial intelligence.",
+      "goals": ["Examine the claim that US investment concentrates on general-purpose frontier models while Chinese policy emphasizes industrial deployment, robotics and open-weights models; test where the contrast holds and where it breaks down.", "Debate whether technological leadership is better measured by frontier benchmark records or by industrial adoption density."],
+      "adjusted": "Reframed from a fixed binary to a contested claim tested against sources from several vantage points.",
+      "boundary": "Do not require governance, identity or labor analysis (Week 10). Present positions with evidence; do not editorialize for either country."
+    },
+    "9": {
+      "title": "Week 9: Agentic Failure Modes, Drift & Compounding Vulnerabilities",
+      "focus": "Hallucinations, stochastic drift, and cascading failure states in multi-step and multi-agent autonomous workflows.",
+      "goals": ["Audit execution traces of multi-step autonomous workflows to isolate root-cause errors.", "Design containment strategies for drift and error propagation when agents communicate in multi-agent environments."],
+      "boundary": "Do not require identity verification, liability or labor analysis (Week 10), or full personal workflow design (Week 11)."
+    },
+    "10": {
+      "title": "Week 10: Governance, Agent Identity & Societal Implications",
+      "focus": "Data sovereignty, training consent, labor disruption, and agent verification.",
+      "goals": ["Analyze identity verification challenges for autonomous agents (proof of human, agent attribution on the open web).", "Evaluate the macroeconomic impact of agentic automation across knowledge sectors, examining the Jevons paradox in cognitive work."],
+      "boundary": "Do not require students to design their capstone workflow (Week 11)."
+    },
+    "11": {
+      "title": "Week 11: Designing a Deliberate Cognitive Engineering Workflow",
+      "focus": "Synthesizing tool selection, privacy safeguards, and proportional compute into a unified workflow.",
+      "goals": ["Construct an end-to-end research or analytical workflow that balances local vs. cloud tools, autonomous agents, and human checkpoints.", "Document failure modes and establish an auditing rubric for personal AI systems."],
+      "boundary": "All prior weeks are available. Do not preview capstone defense logistics beyond the bridge."
+    },
+    "12": {
+      "title": "Week 12: Capstone Portfolio Defense & Future Horizons",
+      "focus": "Evaluating student-engineered AI toolkits and forecasting capability timelines.",
+      "goals": ["Defend the personal Deliberate AI Toolkit, demonstrating task-proportionality and ethical containment.", "Assess emerging capability horizons (5- to 10-year timelines) and outline strategies for maintaining human cognitive agency."],
+      "adjusted": "Planned exception to the four-block arc: gallery defense (three 13-minute rotations of four presenters) plus a horizons discussion, for 12 students.",
+      "boundary": "Capstone session; draws on all prior weeks."
+    }
+  }
+}

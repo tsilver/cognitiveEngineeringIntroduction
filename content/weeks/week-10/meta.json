@@ -1,0 +1,18 @@
+{
+  "week": 10, "module": 4, "slug": "week-10",
+  "title": "Governance, Agent Identity & Societal Implications",
+  "status": "pilot-review", "currentVersion": "v2",
+  "checklist": { "name": "Agent Accountability Checklist", "items": [
+    { "name": "Identity is not permission", "question": "Beyond knowing which agent this is, should it be doing this, at this scale?" },
+    { "name": "A human behind it is not a human deciding", "question": "Does each delegated action trace back to a person's actual decision?" },
+    { "name": "Consent travels with data", "question": "Does permission for one use extend to this one, and were the people affected asked?" },
+    { "name": "Count total effects", "question": "Does efficiency per task raise total demand, and who bears the costs of the change?" } ] },
+  "domainsUsed": ["Class trip tickets with proof-of-human limits (theater studies)", "Downloading a county historical society's newsletters for model training (digital humanities)", "AI drafting in a city housing office (sociology of work, public administration)"],
+  "keyTerms": ["agent identity", "Web Bot Auth", "proof of human", "World ID / AgentKit", "accountable delegation", "authorization", "liability positions", "consent for a specific use", "early-career employment effects", "automation vs. augmentation", "Jevons paradox", "rebound effect", "confound"],
+  "reconciles": ["Week 4 consent attaches to a specific use", "Week 5 agency law and permissions", "Week 7 energy rebound, named here as Jevons"],
+  "closingBridge": "If you had to design the workflow, where would the human checkpoints go?",
+  "sources": ["brynjolfsson-2025-canaries", "jevons-1865", "world-2026-agentkit", "webbotauth-2026", "dock-2026-world-id"],
+  "versions": [
+    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
+    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 8 findings, including sourced figures with the working paper's revision, critics of proof of human, neutral liability positions, a harder Case 2 and a bridge into workflow design." } ]
+}

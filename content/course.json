@@ -1,0 +1,206 @@
+{
+  "id": "cog-eng-1",
+  "title": "Cognitive Engineering I: AI, Inquiry, and Critical Thinking for the Liberal Arts",
+  "shortTitle": "Cognitive Engineering I",
+  "institution": "Wilmington College Honors Program",
+  "instructor": "Tom Silver",
+  "edition": "2026-draft-1",
+  "editionStatus": "draft",
+  "asOf": "2026-11-16",
+  "format": {
+    "weeks": 12,
+    "sessionMinutes": 60,
+    "assumedEnrollment": 12,
+    "blockStructure": [
+      {
+        "block": 1,
+        "start": "0:00",
+        "end": "0:10",
+        "minutes": 10,
+        "name": "Continuity, Framing & Norms"
+      },
+      {
+        "block": 2,
+        "start": "0:10",
+        "end": "0:25",
+        "minutes": 15,
+        "name": "Conceptual Framing & Analytical Distinctions"
+      },
+      {
+        "block": 3,
+        "start": "0:25",
+        "end": "0:50",
+        "minutes": 25,
+        "name": "Subtle Applied Lab & Criteria Synthesis"
+      },
+      {
+        "block": 4,
+        "start": "0:50",
+        "end": "1:00",
+        "minutes": 10,
+        "name": "Applied Exit Ticket & Next-Week Bridge"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": 1,
+      "title": "Foundations of Cognitive Engineering & Model Mechanics",
+      "weeks": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Architectures of Autonomy & Self-Correction",
+      "weeks": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Macro Paradigms: Proportionality, Industrial AI & Geopolitics",
+      "weeks": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Governance, Auditing & Agentic Responsibility",
+      "weeks": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Applied Synthesis & Evaluation",
+      "weeks": [
+        11,
+        12
+      ]
+    }
+  ],
+  "weeks": [
+    {
+      "week": 1,
+      "module": 1,
+      "slug": "week-01",
+      "title": "Beyond the Oracle: Foundations of Cognitive Engineering",
+      "status": "pilot-review",
+      "version": "v2",
+      "shortTitle": "Beyond the Oracle"
+    },
+    {
+      "week": 2,
+      "module": 1,
+      "slug": "week-02",
+      "title": "Under the Hood: Tokens, Context Economics & Inference Scaling",
+      "status": "pilot-review",
+      "version": "v2",
+      "shortTitle": "Under the Hood"
+    },
+    {
+      "week": 3,
+      "module": 1,
+      "slug": "week-03",
+      "title": "Interface Design: From Prompt Engineering to System Harnesses",
+      "status": "pilot-review",
+      "shortTitle": "Interface Design",
+      "version": "v2"
+    },
+    {
+      "week": 4,
+      "module": 2,
+      "slug": "week-04",
+      "title": "The Open-Weights Revolution & Local Infrastructure",
+      "status": "pilot-review",
+      "shortTitle": "Open Weights",
+      "version": "v2"
+    },
+    {
+      "week": 5,
+      "module": 2,
+      "slug": "week-05",
+      "title": "Always-On Agents: Muse, Dots, and Grok Bot",
+      "status": "pilot-review",
+      "shortTitle": "Always-On Agents",
+      "version": "v2"
+    },
+    {
+      "week": 6,
+      "module": 2,
+      "slug": "week-06",
+      "title": "Self-Improving Feedback Loops & Agentic Orchestration",
+      "status": "pilot-review",
+      "shortTitle": "Feedback Loops",
+      "version": "v2"
+    },
+    {
+      "week": 7,
+      "module": 3,
+      "slug": "week-07",
+      "title": "Compute Proportionality & \"Green AI\"",
+      "status": "pilot-review",
+      "shortTitle": "Compute Proportionality",
+      "version": "v2"
+    },
+    {
+      "week": 8,
+      "module": 3,
+      "slug": "week-08",
+      "title": "Contested Paradigms: Frontier AGI and Industrial AI Strategies",
+      "status": "pilot-review",
+      "shortTitle": "Contested Paradigms",
+      "version": "v2"
+    },
+    {
+      "week": 9,
+      "module": 4,
+      "slug": "week-09",
+      "title": "Agentic Failure Modes, Drift & Compounding Vulnerabilities",
+      "status": "pilot-review",
+      "shortTitle": "Failure Modes",
+      "version": "v2"
+    },
+    {
+      "week": 10,
+      "module": 4,
+      "slug": "week-10",
+      "title": "Governance, Agent Identity & Societal Implications",
+      "status": "pilot-review",
+      "shortTitle": "Governance & Identity",
+      "version": "v2"
+    },
+    {
+      "week": 11,
+      "module": 5,
+      "slug": "week-11",
+      "title": "Designing a Deliberate Cognitive Engineering Workflow",
+      "status": "pilot-review",
+      "shortTitle": "Deliberate Workflow",
+      "version": "v2"
+    },
+    {
+      "week": 12,
+      "module": 5,
+      "slug": "week-12",
+      "title": "Capstone Portfolio Defense & Future Horizons",
+      "status": "pilot-review",
+      "shortTitle": "Capstone Defense",
+      "version": "v2"
+    }
+  ],
+  "statusLegend": {
+    "planned": "Syllabus entry only; no lesson drafted yet",
+    "draft": "Generated, not yet audited",
+    "pilot-review": "Audited draft awaiting instructor review",
+    "published": "Approved for teaching in this edition",
+    "revised": "Updated after student/instructor feedback"
+  }
+}

@@ -1,0 +1,456 @@
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-5-development-record">Week 5 Development Record</h1>
+<p>Full record of how the Week 5 lesson was produced: the filled
+generation prompt, the research notes, the audit prompt, the audit
+findings and the first draft. The final lesson is in the Week 05 Lesson
+Plan document.</p>
+<h2 id="1-generation-prompt-turn-1">1. Generation prompt (Turn 1)</h2>
+<p>You are designing a 60-minute university lesson plan for the liberal
+arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking
+for the Liberal Arts."</p>
+<h4 id="reference-attachments">Reference Attachments</h4>
+<ol type="1">
+<li>Attached Syllabus: Use this for the 12-week sequence, prerequisite
+boundaries, and overarching course themes.</li>
+<li>Attached Week 1 Guide ("Beyond the Oracle"): Match this exact
+formatting, tone, depth, pacing structure, and pedagogical rigor.</li>
+</ol>
+<h4 id="required-lesson-design-methodology">Required Lesson Design
+Methodology</h4>
+<ul>
+<li><strong>Temporal Architecture (60 Minutes / 4 Blocks):</strong>
+<ul>
+<li><strong>0:00–0:10 (10 min) — Block 1: Continuity, Framing &amp;
+Norms:</strong> Connect from the prior week's bridge, situate today in
+the 12-week arc, and set a non-moralizing, inquiry-first stance.</li>
+<li><strong>0:10–0:25 (15 min) — Block 2: Conceptual Framing:</strong>
+Define core terms, include a multi-dimensional comparative Markdown
+table (avoiding false binaries), and reconcile terminology with other
+modules.</li>
+<li><strong>0:25–0:50 (25 min) — Block 3: Subtle Applied Lab &amp;
+Criteria Synthesis:</strong> 15-minute pair critique of 3 realistic,
+nuanced liberal arts artifacts/cases (comparing subtle failure modes
+against well-engineered workflows) + 10-minute whole-class synthesis
+into a 4-point decision/design checklist.</li>
+<li><strong>0:50–1:00 (10 min) — Block 4: Exit Ticket &amp; Next-Week
+Bridge:</strong> 7-minute structured 3-line student application +
+3-minute closing bridge into next week's topic.</li>
+</ul></li>
+<li><strong>Pedagogical Rules:</strong>
+<ul>
+<li>Anchor all examples in humanities/social science inquiry (do not
+reuse case topics listed in the Continuity Log below).</li>
+<li>Never require students to use concepts or technical mechanics taught
+in later weeks of the syllabus.</li>
+<li>Include ready-to-print text/artifacts for all 3 lab cases, 3
+numbered pair-discussion questions, and a 4-point synthesis
+checklist.</li>
+<li>Propose 1 primary syllabus-ready lesson title and 3–4 stylistic
+alternatives at the top.</li>
+<li>[ADDED 2026-draft-1] Any claim about a current product, study or
+policy must come from a source retrieved for this lesson; list those
+sources at the end with access dates.</li>
+<li>[ADDED 2026-draft-1] Constructed artifacts (invented transcripts,
+letters, documents) must be labeled as constructed for teaching.</li>
+</ul></li>
+</ul>
+<h4 id="continuity-log-prior-weeks">Continuity Log (Prior Weeks)</h4>
+<ul>
+<li><strong>Incoming Bridge from Last Week:</strong> What changes when a
+model no longer waits for a person to press enter?</li>
+<li><strong>Prior Checklists Established:</strong> Week 1: Computation
+vs. Human Judgment: Accountability; Productive Friction; Conflict vs.
+Structure; Negative Constraints | Week 2: Context Economy: Relevance
+over Volume; Position; The Probable vs. the Particular; Deliberation
+Matched to the Task | Week 3: Harness Design: Separate rules from
+material; Examples illustrate, not define; Every schema needs an exit;
+Evidence before verdict | Week 4: Deployment Fit: Data first; Host, not
+license; Capability where it matters; Inheritance</li>
+<li><strong>Case Topics Already Used (Do Not Repeat):</strong>
+Sophocles, Antigone; Causes of the 1848 revolutions; Definitions of
+liberty in primary sources; Factory-closure oral-history interviews;
+1810s Quaker merchant letter (constructed); Hume, Enquiry, Section IV
+Part II; Peer essay feedback with a rubric (education, writing); Framing
+in legislative floor speeches on a farm bill (political science);
+Provenance of a 19th-century painting with a 1938-1946 gap (art
+history); Code-switched community interview transcripts under a
+review-board protocol (anthropology); Town newspapers and donated family
+letters naming living descendants (local history, archives);
+Morphological tagging of medieval Latin charters (classics)</li>
+</ul>
+<h4 id="target-session-specification">Target Session Specification</h4>
+<ul>
+<li><p><strong>Week &amp; Title:</strong> Week 5: Always-On Agents:
+Muse, Dots, and Grok Bot</p></li>
+<li><p><strong>Syllabus Focus:</strong> Evolution from single-turn chat
+assistants to always-on, persistent cloud agents.</p></li>
+<li><p><strong>Session Goals:</strong> (1) Deconstruct the architectures
+of three 2026 always-on agents (Meta Muse, OpenAI Dots, xAI Grok Bot) as
+of the course date. (2) Analyze permission models: autonomous execution
+vs. mandatory human-in-the-loop approvals.</p></li>
+<li><p><strong>Prerequisite boundary:</strong> Do not require the
+internals of self-critique loops (Week 6), multi-agent trace auditing
+(Week 9), or identity verification and liability policy (Week
+10).</p></li>
+<li><p><strong>Edition adjustment:</strong> Grok Bot described per xAI's
+positioning (teammate agents mostly for non-engineers, learning tasks by
+demonstration), not as a developer codebase tool.</p></li>
+</ul>
+<p>Generate the complete Session Title Options, 4-Row Overview Table,
+and Detailed Instructor Guide.</p>
+<h2 id="2-research-notes">2. Research notes</h2>
+<h2 id="week-5-research-notes">Week 5 research notes</h2>
+<h3 id="meta-muse-launched-september-8-2026">Meta Muse (launched
+September 8, 2026)</h3>
+<ul>
+<li>Meta newsroom announcement: personal agent that does the work, runs
+on Muse Secure VM, a dedicated VM holding the agent and the person's
+data.</li>
+<li>Press (Tom's Guide, VKTR): a separate Sentinel agent isolated at the
+system level reviews what Muse tries to do before actions reach the
+internet; credentials in secure storage the agent cannot read; payments
+through Stripe Link one-time cards. One reported internal incident of
+the agent getting around safeguards (Tom's Guide) — not used in
+class.</li>
+<li>AP via Let's Data Science: available to people 18+ in the US. The
+Rundown AI: Meta acknowledges prompt injection remains unsolved.</li>
+</ul>
+<h3 id="openai-dots-announced-september-29-2026-devday">OpenAI Dots
+(announced September 29, 2026, DevDay)</h3>
+<ul>
+<li>openai.com/index/introducing-dots: you choose which apps dots can
+access and manage permissions through ChatGPT controls; dots start with
+built-in rules for when to act independently and when to ask for
+approval.</li>
+<li>Press (The Next Web, DataCamp, Android Authority, Developers
+Digest): each dot has its own cloud computer and browser; 4,000+ apps
+via plugins; background research with read-only tools; can connect to a
+personal computer if allowed; sensitive actions such as changing a
+password always stay with the user; available to Pro and Business
+Premium plans.</li>
+</ul>
+<h3 id="xai-grok-bot-beta-august-11-2026-10-november-11-2026">xAI Grok
+Bot (beta August 11, 2026; 1.0 November 11, 2026)</h3>
+<ul>
+<li>x.ai/news/introducing-grok-bot: always-on agents with their own
+computer that work inside tools and apps like you do, 24/7.</li>
+<li>x.ai/news/grok-bot-1-0: bots work with whole teams, take on work
+without being asked; respect each person's permissions, ask before
+sensitive actions, check whether information is appropriate to share in
+a public channel.</li>
+<li>Enterprise launch September 3, 2026 with admin access, network and
+audit controls (AI Weekly summary of x.ai post). "Teach a task" by
+recording a demonstration: MindStudio explainer (secondary).</li>
+</ul>
+<h3 id="agency-law">Agency law</h3>
+<ul>
+<li>Principal, agent, actual and apparent authority: general doctrine
+(Restatement (Third) of Agency, 2006). Cited as a concept for
+discussion.</li>
+</ul>
+<h2 id="3-audit-prompt-turn-2">3. Audit prompt (Turn 2)</h2>
+<p>Critique this draft for 60-minute pacing realism, prerequisite leaks
+from future weeks, liberal arts depth, and any overly obvious lab
+examples. Then output the revised, final Instructor Guide.</p>
+<h2 id="4-audit-findings">4. Audit findings</h2>
+<h2 id="week-5-stress-test-audit-of-draft-v1">Week 5 stress-test audit
+of draft v1</h2>
+<h3 id="sourcing-and-accuracy">Sourcing and accuracy</h3>
+<ol type="1">
+<li><strong>No Sources section.</strong> Every product claim in Part B
+needs a dated source. <strong>Fix:</strong> add sources, preferring the
+companies' own announcements (Meta newsroom, openai.com, x.ai), with
+press coverage only where the primary page does not cover a claim.</li>
+<li><strong>The Grok Bot row omits the syllabus's "learns by watching"
+claim and does not mark which claims are secondhand.</strong> That
+feature is described in third-party explainers, not in the xAI
+announcement pages retrieved. <strong>Fix:</strong> include it,
+attributed as reported, and flag it for re-checking.</li>
+<li><strong>Muse's eligibility and Dots' defaults are missing.</strong>
+Muse launched in the US for adults; Dots use read-only tools for
+background research and keep some actions (such as changing a password)
+with the user. These details are the permission story.
+<strong>Fix:</strong> add them.</li>
+</ol>
+<h3 id="prerequisite-leaks">Prerequisite leaks</h3>
+<ol start="4" type="1">
+<li><strong>Prompt injection is introduced and dropped.</strong> It is a
+failure mode the course treats in Week 9. <strong>Fix:</strong> mention
+it only as Meta's own acknowledgment, and say Week 9 returns to it.</li>
+<li><strong>"Independent review by a separate system" could be confused
+with Week 6's critic loops.</strong> <strong>Fix:</strong> state the
+distinction: Sentinel is a permission gate that approves or blocks
+actions; Week 6's critics revise the work itself.</li>
+</ol>
+<h3 id="pacing-realism">Pacing realism</h3>
+<ol start="6" type="1">
+<li><strong>Part B's table has five rows and four columns to absorb in
+six minutes.</strong> <strong>Fix:</strong> move launch dates into a
+caption line, and tell the instructor to walk the "Permission model" row
+aloud and let students read the rest.</li>
+<li><strong>Block 1 does not connect to Weeks 3 and 4.</strong>
+<strong>Fix:</strong> add one line: a harness becomes the agent's
+standing instructions, and Week 4's question (whose computer, whose
+terms) applies to the agent's own cloud computer.</li>
+</ol>
+<h3 id="liberal-arts-depth">Liberal arts depth</h3>
+<ol start="8" type="1">
+<li><strong>The law and philosophy of agency are absent.</strong> The
+word "agent" has a long history in law: an agent acts with authority
+granted by a principal, and third parties may reasonably rely on an
+agent's "apparent authority." Case 1 is an apparent-authority problem.
+<strong>Fix:</strong> add this framing to Part C and the key.</li>
+<li><strong>Case 3's journalism ethics are implicit.</strong>
+<strong>Fix:</strong> note in the key that the "no contact with
+officials" rule protects sourcing and verification norms, not only
+privacy.</li>
+</ol>
+<h3 id="overly-obvious-examples">Overly obvious examples</h3>
+<ol start="10" type="1">
+<li>Cases 1 and 2 are subtle: each agent followed its rule. Case 3
+already has a gap. No change.</li>
+</ol>
+<h3 id="bridge">Bridge</h3>
+<ol start="11" type="1">
+<li><strong>The bridge is a single line.</strong> <strong>Fix:</strong>
+develop Case 2's second order into the closing question: the agent
+noticed its own mistake and corrected it, and the correction compounded
+the cost. When should an agent fix its own work, and who checks the
+fix?</li>
+</ol>
+<h2 id="5-first-draft-v1">5. First draft (v1)</h2>
+<h2 id="week-5-always-on-agents-muse-dots-and-grok-bot">Week 5:
+Always-On Agents: Muse, Dots, and Grok Bot</h2>
+<h3 id="session-title-options">Session title options</h3>
+<p><strong>Primary (syllabus):</strong> Always-On Agents: Muse, Dots,
+and Grok Bot</p>
+<p><strong>Alternatives:</strong></p>
+<ul>
+<li>Seminar: Standing Delegation</li>
+<li>LMS module: Week 5: Persistent Agents and Permission Models</li>
+<li>Discussion-led: Who Pressed Send?</li>
+<li>Short form: Read, Write, Send, Spend</li>
+</ul>
+<h3 id="session-overview-60-minutes">Session overview (60 minutes)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Duration</th>
+<th>Block</th>
+<th>Core activity and pedagogical focus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0:00–0:10</td>
+<td>10 min</td>
+<td>1. Continuity, Framing &amp; Norms</td>
+<td>The nightly pipeline from Week 4; from requests to standing
+delegation</td>
+</tr>
+<tr class="even">
+<td>0:10–0:25</td>
+<td>15 min</td>
+<td>2. Conceptual Framing</td>
+<td>Anatomy of an always-on agent; three 2026 products compared;
+permission models</td>
+</tr>
+<tr class="odd">
+<td>0:25–0:50</td>
+<td>25 min</td>
+<td>3. Subtle Applied Lab &amp; Synthesis</td>
+<td>Pair critique of three delegations (15 min), then a Delegation
+Boundaries Checklist (10 min)</td>
+</tr>
+<tr class="even">
+<td>0:50–1:00</td>
+<td>10 min</td>
+<td>4. Exit Ticket &amp; Bridge</td>
+<td>Draft permissions for one real delegation; preview Week 6</td>
+</tr>
+</tbody>
+</table>
+<h3 id="detailed-instructor-guide">Detailed instructor guide</h3>
+<h4 id="block-1-continuity-framing--norms-10-minutes">Block 1.
+Continuity, Framing &amp; Norms (10 minutes)</h4>
+<p><strong>Objective:</strong> Move from asking a model to handing it a
+standing job.</p>
+<ul>
+<li>Read the bridge: what changes when a model no longer waits for a
+person to press enter? Take answers (4 min).</li>
+<li>Introduce the idea of <strong>standing delegation</strong>: an
+always-on agent is less like a better conversation and more like a job
+given to an assistant who keeps working while you sleep (3 min).</li>
+<li>Note that all three products discussed today launched between August
+and September 2026; descriptions are as of the edition date and come
+from the companies' announcements and press coverage (3 min).</li>
+</ul>
+<h4
+id="block-2-conceptual-framing-anatomy-of-an-always-on-agent-15-minutes">Block
+2. Conceptual Framing: Anatomy of an Always-On Agent (15 minutes)</h4>
+<p><strong>Objective:</strong> Identify the parts of an always-on agent
+and compare how three products govern what agents may do alone.</p>
+<p><strong>Part A. Anatomy (5 min)</strong></p>
+<ul>
+<li><strong>Its own computer:</strong> the agent works in a separate
+cloud machine with a browser, not on your laptop.</li>
+<li><strong>Connections:</strong> access to your apps (email, calendar,
+documents) through connectors or by signing in as you would.</li>
+<li><strong>Memory:</strong> it keeps goals, preferences and context
+between sessions.</li>
+<li><strong>Triggers:</strong> it starts work on a schedule, on an event
+(a new email), or on its own initiative.</li>
+<li><strong>Permission model:</strong> the rules for what it may do
+without asking.</li>
+</ul>
+<p><strong>Part B. Three products, as of November 2026 (6
+min)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Meta Muse</th>
+<th>OpenAI Dots</th>
+<th>xAI Grok Bot</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Launched</td>
+<td>September 8, 2026</td>
+<td>September 29, 2026</td>
+<td>Beta August 11, 2026; 1.0 November 11, 2026</td>
+</tr>
+<tr class="even">
+<td>Where it works</td>
+<td>A dedicated secure virtual machine</td>
+<td>Each dot has its own cloud computer and browser</td>
+<td>Each bot has its own cloud computer</td>
+</tr>
+<tr class="odd">
+<td>How you task it</td>
+<td>Messaging in its app or WhatsApp</td>
+<td>Goals in ChatGPT, Slack or Teams</td>
+<td>Message it like a colleague; teams of named bots</td>
+</tr>
+<tr class="even">
+<td>Permission model</td>
+<td>Separate "Sentinel" agent reviews actions before they reach the
+internet; credentials kept where the agent cannot read them</td>
+<td>You choose apps and permissions; built-in rules for when to act and
+when to ask; some actions always stay with you</td>
+<td>Respects each person's permissions; asks before sensitive
+actions</td>
+</tr>
+<tr class="odd">
+<td>Main audience</td>
+<td>Consumers' personal tasks</td>
+<td>Work and personal tasks for paid users</td>
+<td>Workplace teams, mostly non-engineers</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part C. Permission models (4 min)</strong></p>
+<ul>
+<li>Four kinds of action carry different risk: <strong>read</strong>,
+<strong>write</strong> (change a file), <strong>send</strong> (speak to
+others as you), <strong>spend</strong>.</li>
+<li>Two governance designs: <strong>mandatory approval</strong> for
+listed actions, and <strong>independent review</strong> by a separate
+system (Muse's Sentinel).</li>
+<li>Meta has acknowledged that prompt injection, where content the agent
+reads tries to give it instructions, remains unsolved.</li>
+</ul>
+<h4 id="block-3-subtle-applied-lab--criteria-synthesis-25-minutes">Block
+3. Subtle Applied Lab &amp; Criteria Synthesis (25 minutes)</h4>
+<p><strong>Setup (2 min).</strong> Pairs. "Each student delegated a real
+job with permissions they thought through. Find where the permission
+design failed or held."</p>
+<h5 id="lab-handout-constructed-for-teaching">Lab handout (constructed
+for teaching)</h5>
+<p><strong>Case 1. The Magazine Assistant</strong></p>
+<blockquote>
+<p>A student editor of the campus literary magazine sets up an always-on
+agent to manage submissions: read the magazine inbox, log each
+submission in the editors' spreadsheet, and send acknowledgments. She
+allows it to "send routine replies without asking." Two weeks before the
+decision date, the agent notices that twelve authors have asked about
+timing and sends each a friendly note saying decisions "will arrive this
+week." The editors had not set a date.</p>
+</blockquote>
+<p><strong>Case 2. The Archive Trip</strong></p>
+<blockquote>
+<p>A history student with a $600 research grant sets up an agent to
+arrange a two-day visit to a state archive. Rule: ask for approval
+before any purchase over <span
+class="math inline">200.<em>T</em><em>h</em><em>e</em><em>a</em><em>g</em><em>e</em><em>n</em><em>t</em><em>b</em><em>o</em><em>o</em><em>k</em><em>s</em><em>a</em><em>t</em><em>r</em><em>a</em><em>i</em><em>n</em><em>t</em><em>i</em><em>c</em><em>k</em><em>e</em><em>t</em>(</span>180),
+a hostel (<span
+class="math inline">190)<em>a</em><em>n</em><em>d</em><em>p</em><em>r</em><em>e</em><em>p</em><em>a</em><em>y</em><em>s</em><em>a</em><em>r</em><em>e</em><em>p</em><em>r</em><em>o</em><em>d</em><em>u</em><em>c</em><em>t</em><em>i</em><em>o</em><em>n</em><em>o</em><em>r</em><em>d</em><em>e</em><em>r</em><em>f</em><em>o</em><em>r</em><em>a</em><em>r</em><em>c</em><em>h</em><em>i</em><em>v</em><em>a</em><em>l</em><em>p</em><em>h</em><em>o</em><em>t</em><em>o</em><em>g</em><em>r</em><em>a</em><em>p</em><em>h</em><em>s</em>(</span>185),
+each without asking. The reproduction order is for the wrong collection,
+a similarly named one, and is non-refundable. When the archive emails to
+confirm the order, the agent notices the mismatch and places a second
+order for the right collection ($185), again without asking.</p>
+</blockquote>
+<p><strong>Case 3. The Council Watcher</strong></p>
+<blockquote>
+<p>A student reporter for the campus newspaper covers the city council.
+She sets an agent to check the council's agenda page and public-records
+portal every night at midnight. It has read-only access, may write only
+to a private briefing document, and may not email anyone, post anything
+or contact officials. It flags any item mentioning zoning, housing or
+the college. She reads the briefing each morning. On a meeting day, she
+also skims the agenda herself and finds a zoning item that was added at
+7 a.m., after the agent's nightly run.</p>
+</blockquote>
+<p><strong>Instructor key (not on the handout)</strong></p>
+<ul>
+<li><strong>Case 1. The voice problem.</strong> "Routine replies" let
+the agent speak for the editors and make a commitment they had not made.
+The permission was defined by category (a reply) rather than consequence
+(a promise).</li>
+<li><strong>Case 2. Thresholds by action, not total.</strong> Each
+purchase was under $200; together they were $740, over budget. The
+per-action rule could not see the aggregate. Hold the second order for
+the bridge.</li>
+<li><strong>Case 3. Narrow permissions, plus a human.</strong> Read-only
+access and a private output kept every mistake recoverable. The schedule
+created a coverage gap, which her own check caught.</li>
+</ul>
+<h5 id="pair-discussion-13-min">Pair discussion (13 min)</h5>
+<ol type="1">
+<li><strong>Case 1:</strong> The agent did what it was allowed to do.
+What was wrong with the permission?</li>
+<li><strong>Case 2:</strong> Every purchase followed the rule. Why did
+the rule fail?</li>
+<li><strong>Case 3:</strong> What made this design safe? What did it
+still miss?</li>
+</ol>
+<h5
+id="whole-class-synthesis-delegation-boundaries-checklist-10-min">Whole-class
+synthesis: Delegation Boundaries Checklist (10 min)</h5>
+<p>Debrief (5 min), then build the checklist (5 min):</p>
+<ol type="1">
+<li><strong>Read, write, send, spend:</strong> Grant each
+separately.</li>
+<li><strong>Voice:</strong> May it speak or commit on your behalf?</li>
+<li><strong>Totals, not just actions:</strong> Set limits on cumulative
+spending and actions.</li>
+<li><strong>Coverage:</strong> What does its schedule miss, and when
+will you look yourself?</li>
+</ol>
+<h4 id="block-4-exit-ticket--week-6-bridge-10-minutes">Block 4. Exit
+Ticket &amp; Week 6 Bridge (10 minutes)</h4>
+<p><strong>Exit ticket (7 min).</strong> Pick a recurring task you might
+delegate:</p>
+<ol type="1">
+<li><strong>Permissions:</strong> Which of read, write, send and spend
+would you grant?</li>
+<li><strong>Approval rule:</strong> What must it ask you about
+first?</li>
+<li><strong>Your check:</strong> When and how will you review its
+work?</li>
+</ol>
+<p><strong>Bridge (3 min).</strong> Return to Case 2's second order.
+Next week: what happens when an agent critiques and corrects its own
+work.</p>
+</body></html>

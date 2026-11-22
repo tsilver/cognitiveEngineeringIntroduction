@@ -1,0 +1,18 @@
+{
+  "week": 6, "module": 2, "slug": "week-06",
+  "title": "Self-Improving Feedback Loops & Agentic Orchestration",
+  "status": "pilot-review", "currentVersion": "v2",
+  "checklist": { "name": "Feedback Loop Design Checklist", "items": [
+    { "name": "External grounding", "question": "Does the critic check specific claims against something outside the model?" },
+    { "name": "Proxy watch", "question": "What does the critic reward, and what does it ignore?" },
+    { "name": "Stop rules", "question": "Is there an iteration limit, and does non-converging work go to a human?" },
+    { "name": "Change log", "question": "Is every revision recorded with its reason?" } ] },
+  "domainsUsed": ["Translating Montaigne's Essais (French literature, translation studies)", "Annotated bibliography on rural broadband and civic participation (sociology)", "1880s wheat price tables from market reports (economic history)"],
+  "keyTerms": ["planning", "tool call", "execution environment", "generator-critic-refiner loop", "internal (intrinsic) feedback", "external (grounded) feedback", "compounding error", "proxy optimization / Goodhart's law", "reward hacking / specification gaming", "circling", "RLAIF", "editing vs. revision"],
+  "reconciles": ["Week 3 examples-become-rubric reappears as critic-becomes-target", "Week 4 inherited blind spots apply to self-critique", "Week 5 gates vs. this week's critics"],
+  "closingBridge": "Was the computation proportional to what it gained?",
+  "sources": ["madaan-2023-self-refine", "shinn-2023-reflexion", "huang-2024-self-correct", "lee-2023-rlaif", "strathern-1997", "sommers-1980"],
+  "versions": [
+    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
+    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 8 findings, including a corrected Goodhart/Strathern attribution, composition-studies depth, a harder Case 2, debrief structure and a quantified bridge." } ]
+}

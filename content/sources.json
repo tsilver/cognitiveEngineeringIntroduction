@@ -1,0 +1,524 @@
+{
+  "updated": "2026-11-16",
+  "sources": [
+    {
+      "id": "liu-2024-lost-in-the-middle",
+      "type": "journal",
+      "citation": "Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F., and Liang, P. \"Lost in the Middle: How Language Models Use Long Contexts.\" Transactions of the Association for Computational Linguistics 12 (2024): 157-173.",
+      "url": "https://arxiv.org/abs/2307.03172",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        2
+      ],
+      "claims": [
+        "Models use information at the start and end of long inputs better than the middle; performance falls as inputs grow, including for long-context models."
+      ]
+    },
+    {
+      "id": "hong-2025-context-rot",
+      "type": "technical-report",
+      "citation": "Hong, K., Troynikov, A., and Huber, J. \"Context Rot: How Increasing Input Tokens Impacts LLM Performance.\" Chroma, July 2025.",
+      "url": "https://research.trychroma.com/context-rot",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        2
+      ],
+      "claims": [
+        "Across 18 models, reliability declines unevenly with input length even on simple tasks; lower question-answer similarity and distractors worsen it."
+      ]
+    },
+    {
+      "id": "roberts-2026-t2-scaling",
+      "type": "preprint",
+      "citation": "Roberts, N., et al. \"Test-Time Scaling Makes Overtraining Compute-Optimal.\" arXiv:2604.01411 (2026); COLM 2026.",
+      "url": "https://arxiv.org/abs/2604.01411",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        2
+      ],
+      "claims": [
+        "Pretraining and test-time scaling are coupled; counting inference cost shifts optimal choices toward smaller models trained on more data."
+      ]
+    },
+    {
+      "id": "hume-1748-enquiry",
+      "type": "primary",
+      "citation": "Hume, D. An Enquiry Concerning Human Understanding (1748), Section IV.",
+      "url": "https://www.gutenberg.org/ebooks/9662",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        2
+      ],
+      "claims": [
+        "Lab text for Case 3."
+      ]
+    },
+    {
+      "id": "meta-2026-muse",
+      "type": "press-release",
+      "citation": "Meta. \"Introducing Muse: The World's First Personal AI Agent Built for Everyone.\" September 8, 2026.",
+      "url": "https://about.fb.com/newsroom/2026/09/introducing-muse-personal-ai-agent/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        5
+      ],
+      "claims": [
+        "Muse runs in a dedicated secure VM; a separate Sentinel agent reviews actions before they reach the internet."
+      ],
+      "checkBeforeTeaching": true,
+      "secondary": [
+        "https://www.tomsguide.com/ai/meta-just-launched-an-ai-that-can-actually-run-your-life-online-heres-what-muse-can-do",
+        "https://www.vktr.com/ai-platforms/meta-launches-muse-a-personal-ai-agent-that-browses-the-web-makes-purchases/"
+      ]
+    },
+    {
+      "id": "openai-2026-dots",
+      "type": "press-release",
+      "citation": "OpenAI. \"Introducing dots.\" September 29, 2026.",
+      "url": "https://openai.com/index/introducing-dots/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        5
+      ],
+      "claims": [
+        "You choose which apps dots can access; built-in rules for when to act independently and when to ask for approval."
+      ],
+      "checkBeforeTeaching": true,
+      "secondary": [
+        "https://thenextweb.com/news/openai-dots-always-on-ai-agents-cloud-computers-devday",
+        "https://www.datacamp.com/blog/openai-dots"
+      ]
+    },
+    {
+      "id": "xai-2026-grok-bot",
+      "type": "press-release",
+      "citation": "xAI. \"Introducing Grok Bot.\" August 11, 2026; \"Introducing Grok Bot 1.0.\" November 11, 2026.",
+      "url": "https://x.ai/news/introducing-grok-bot",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        5
+      ],
+      "claims": [
+        "Always-on agents with their own computer working inside apps; 1.0 adds team work, respects each person's permissions, asks before sensitive actions."
+      ],
+      "checkBeforeTeaching": true,
+      "todo": "'Learns by watching' is from secondary explainers; confirm.",
+      "secondary": [
+        "https://x.ai/news/grok-bot-1-0",
+        "https://www.mindstudio.ai/blog/grok-bot-ai-agent-fleet/"
+      ]
+    },
+    {
+      "id": "anthropic-prompt-engineering",
+      "type": "documentation",
+      "citation": "Anthropic. \"Prompt engineering overview.\" Claude documentation.",
+      "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        3
+      ],
+      "claims": [
+        "Background on system prompts, examples, tags and structured outputs."
+      ]
+    },
+    {
+      "id": "washington-principles-1998",
+      "type": "primary",
+      "citation": "U.S. Department of State. \"Washington Conference Principles on Nazi-Confiscated Art.\" December 3, 1998; Best Practices, March 5, 2024.",
+      "url": "https://www.state.gov/washington-conference-principles-on-nazi-confiscated-art/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        3
+      ],
+      "claims": [
+        "Eleven non-binding principles endorsed by 44 governments in 1998 for addressing Nazi-confiscated art; 2024 Best Practices."
+      ]
+    },
+    {
+      "id": "ai2work-2026-open-gap",
+      "type": "secondary",
+      "citation": "AI2Work. \"Open-Weight Models Close the Gap: GLM, DeepSeek, Qwen, Mistral.\" August 11, 2026.",
+      "url": "https://ai2.work/blog/open-weight-models-close-the-gap-glm-deepseek-qwen-mistral",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        4
+      ],
+      "claims": [
+        "Best open-weights models about six points behind the closed frontier on Epoch and Artificial Analysis indexes, mid-2026."
+      ],
+      "checkBeforeTeaching": true,
+      "todo": "Confirm against Epoch AI's ECI page."
+    },
+    {
+      "id": "ertas-2026-open-landscape",
+      "type": "secondary",
+      "citation": "Ertas. \"The 2026 Open Source AI Model Landscape.\" 2026.",
+      "url": "https://www.ertas.ai/blog/the-2026-open-source-ai-model-landscape",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        4,
+        8
+      ],
+      "claims": [
+        "Leading open-weights models largely from Chinese labs; licenses of major families; gpt-oss as leading US open release."
+      ],
+      "checkBeforeTeaching": true
+    },
+    {
+      "id": "hinton-2015-distillation",
+      "type": "paper",
+      "citation": "Hinton, G., Vinyals, O., and Dean, J. \"Distilling the Knowledge in a Neural Network.\" arXiv:1503.02531 (2015).",
+      "url": "https://arxiv.org/abs/1503.02531",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        4
+      ],
+      "claims": [
+        "Origin of knowledge distillation."
+      ]
+    },
+    {
+      "id": "madaan-2023-self-refine",
+      "type": "paper",
+      "citation": "Madaan, A., et al. \"Self-Refine: Iterative Refinement with Self-Feedback.\" NeurIPS 2023.",
+      "url": "https://arxiv.org/abs/2303.17651",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        6
+      ],
+      "claims": [
+        "Background research cited in Week 6."
+      ]
+    },
+    {
+      "id": "shinn-2023-reflexion",
+      "type": "paper",
+      "citation": "Shinn, N., et al. \"Reflexion: Language Agents with Verbal Reinforcement Learning.\" NeurIPS 2023.",
+      "url": "https://arxiv.org/abs/2303.11366",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        6
+      ],
+      "claims": [
+        "Background research cited in Week 6."
+      ]
+    },
+    {
+      "id": "huang-2024-self-correct",
+      "type": "paper",
+      "citation": "Huang, J., et al. \"Large Language Models Cannot Self-Correct Reasoning Yet.\" ICLR 2024.",
+      "url": "https://arxiv.org/abs/2310.01798",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        6
+      ],
+      "claims": [
+        "Background research cited in Week 6."
+      ]
+    },
+    {
+      "id": "lee-2023-rlaif",
+      "type": "paper",
+      "citation": "Lee, H., et al. \"RLAIF: Scaling Reinforcement Learning from Human Feedback with AI Feedback.\" 2023.",
+      "url": "https://arxiv.org/abs/2309.00267",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        6
+      ],
+      "claims": [
+        "Background research cited in Week 6."
+      ]
+    },
+    {
+      "id": "strathern-1997",
+      "type": "paper",
+      "citation": "Strathern, M. \"'Improving ratings': audit in the British University system.\" European Review 5 (1997): 305-321; after Goodhart, C. (1975).",
+      "url": null,
+      "accessed": "2026-11-16",
+      "usedIn": [
+        6
+      ],
+      "claims": [
+        "Background research cited in Week 6."
+      ],
+      "note": "DOI to be confirmed"
+    },
+    {
+      "id": "sommers-1980",
+      "type": "paper",
+      "citation": "Sommers, N. \"Revision Strategies of Student Writers and Experienced Adult Writers.\" College Composition and Communication 31, no. 4 (1980): 378-388.",
+      "url": "https://doi.org/10.2307/356588",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        6
+      ],
+      "claims": [
+        "Background research cited in Week 6."
+      ]
+    },
+    {
+      "id": "schwartz-2020-green-ai",
+      "type": "paper",
+      "citation": "Schwartz, R., Dodge, J., Smith, N. A., and Etzioni, O. \"Green AI.\" Communications of the ACM 63, no. 12 (2020).",
+      "url": "https://arxiv.org/abs/1907.10597",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        7
+      ],
+      "claims": [
+        "Red AI vs. Green AI; efficiency as an evaluation criterion."
+      ]
+    },
+    {
+      "id": "google-2025-gemini-energy",
+      "type": "technical-report",
+      "citation": "Google. Measuring the energy, emissions and water of serving Gemini. arXiv:2508.15734 (August 2025).",
+      "url": "https://arxiv.org/abs/2508.15734",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        7
+      ],
+      "claims": [
+        "0.24 Wh / 0.03 gCO2e / 0.26 mL per median Gemini Apps text prompt; 0.10 Wh active-chip boundary; 33x energy reduction in 12 months."
+      ]
+    },
+    {
+      "id": "msr-2026-joule-energy",
+      "type": "secondary",
+      "citation": "Microsoft Research study in Joule (2026), as summarized by IntuitionLabs (Sept 2026) and Global Footprint Network (Aug 2026).",
+      "url": "https://intuitionlabs.ai/articles/ai-inference-energy-joules-per-task",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        7
+      ],
+      "claims": [
+        "Median 0.31 Wh per typical frontier query (IQR 0.16-0.60); ~3.91 Wh for long reasoning."
+      ],
+      "checkBeforeTeaching": true
+    },
+    {
+      "id": "iso-21031-sci",
+      "type": "standard",
+      "citation": "ISO/IEC 21031:2024 Software Carbon Intensity (SCI) specification; Green Software Foundation, SCI for AI (ratified 2026).",
+      "url": "https://greensoftware.foundation/standards/sci-ai/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        7
+      ],
+      "claims": [
+        "SCI = ((E*I)+M) per R; SCI for AI extends to the AI lifecycle."
+      ]
+    },
+    {
+      "id": "us-2025-ai-action-plan",
+      "type": "primary",
+      "citation": "The White House. \"Winning the Race: America's AI Action Plan.\" July 23, 2025.",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2025/07/Americas-AI-Action-Plan.pdf",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        8
+      ],
+      "claims": [
+        "103 recommendations under three pillars; race for global dominance; encourages open-source and open-weight AI; exports of the American AI stack."
+      ]
+    },
+    {
+      "id": "wilson-2026-action-plan-audit",
+      "type": "analysis",
+      "citation": "Wilson Center. \"America's AI Action Plan After One Year.\" 2026.",
+      "url": "https://www.wilsoncenter.org/article/americas-ai-action-plan-after-one-year-what-administration-has-done-and-what-comes-next",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        8
+      ],
+      "claims": [
+        "Majority of recommendations in progress as of Aug 2026; tangible delivery in infrastructure and energy slower."
+      ]
+    },
+    {
+      "id": "china-2025-ai-plus",
+      "type": "primary",
+      "citation": "State Council. Opinions on Deepening the Implementation of the \"Artificial Intelligence+\" Action (Guo Fa [2025] No. 11), Aug 2025.",
+      "url": "https://www.gov.cn/zhengce/content/202508/content_7037861.htm",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        8
+      ],
+      "claims": [
+        "Six areas; phased goals 2027/2030/2035; foundations include fundamental models."
+      ]
+    },
+    {
+      "id": "cset-ai-plus-translations",
+      "type": "translation",
+      "citation": "CSET (Georgetown). English translations of the AI+ Opinions and the AI + Manufacturing implementation opinions.",
+      "url": "https://cset.georgetown.edu/publication/china-ai-plus-manufacturing-initiative-opinions/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        8
+      ],
+      "claims": [
+        "Translator's note: 安全 rendered safety, security, or safety and security at translator's discretion."
+      ]
+    },
+    {
+      "id": "fourweekmba-2026-npf",
+      "type": "secondary",
+      "citation": "FourWeekMBA. \"China Orders Full AI+ Rollout, Warns on Blind Investment.\" Oct 2026, on Xinhua text of Oct 9, 2026.",
+      "url": "https://fourweekmba.com/ai-china-orders-full-ai-rollout-warns-on-blind-investment/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        8
+      ],
+      "claims": [
+        "Opinions on new quality productive forces warn against herd and blind investment."
+      ],
+      "checkBeforeTeaching": true
+    },
+    {
+      "id": "cemri-2025-mast",
+      "type": "paper",
+      "citation": "Cemri, M., Pan, M. Z., Yang, S., et al. \"Why Do Multi-Agent LLM Systems Fail?\" NeurIPS 2025.",
+      "url": "https://arxiv.org/abs/2503.13657",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        9
+      ],
+      "claims": [
+        "MAST: 14 failure modes in 3 categories; 1,600+ annotated traces across 7 frameworks."
+      ]
+    },
+    {
+      "id": "owasp-llm01",
+      "type": "standard",
+      "citation": "OWASP. Top 10 for LLM Applications, LLM01: Prompt Injection.",
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        9
+      ],
+      "claims": [
+        "Prompt injection listed first among LLM application risks."
+      ],
+      "checkBeforeTeaching": true
+    },
+    {
+      "id": "brynjolfsson-2025-canaries",
+      "type": "working-paper",
+      "citation": "Brynjolfsson, E., Chandar, B., and Chen, R. \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence.\" Stanford Digital Economy Lab, Aug 2025; updated Nov 2025.",
+      "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        10
+      ],
+      "claims": [
+        "Early-career workers in most AI-exposed occupations: 13% (Aug 2025) / 16% (Nov 2025) relative employment decline."
+      ]
+    },
+    {
+      "id": "jevons-1865",
+      "type": "primary",
+      "citation": "Jevons, W. S. The Coal Question. London: Macmillan, 1865.",
+      "url": "https://www.gutenberg.org/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        10
+      ],
+      "claims": [
+        "Efficiency in coal use increases total consumption."
+      ]
+    },
+    {
+      "id": "world-2026-agentkit",
+      "type": "news",
+      "citation": "TechCrunch. \"World launches tool to verify humans behind AI shopping agents.\" March 17, 2026.",
+      "url": "https://techcrunch.com/2026/03/17/world-launches-tool-to-verify-humans-behind-ai-shopping-agents/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        10
+      ],
+      "claims": [
+        "AgentKit beta lets agents carry proof a verified human backs them via World ID."
+      ]
+    },
+    {
+      "id": "webbotauth-2026",
+      "type": "explainer",
+      "citation": "WorkOS. \"Web Bot Auth: How to identify AI agents and set policy for them.\" Oct 19, 2026.",
+      "url": "https://workos.com/blog/web-bot-auth-identify-ai-agents",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        10
+      ],
+      "claims": [
+        "IETF draft by Cloudflare and Google authors; signed agents; RFC 9421."
+      ]
+    },
+    {
+      "id": "dock-2026-world-id",
+      "type": "analysis",
+      "citation": "Dock Labs. \"Inside World ID: How 'Proof of Human' Works.\" Feb 23, 2026.",
+      "url": "https://www.dock.io/post/inside-world-id-how-proof-of-human-works-video-and-takeaways",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        10
+      ],
+      "claims": [
+        "Agents need accountable delegation more than proof of human; match credential to context."
+      ]
+    },
+    {
+      "id": "metr-2025-time-horizons",
+      "type": "research",
+      "citation": "METR. \"Measuring AI Ability to Complete Long Tasks.\" March 19, 2025; Time Horizon 1.1 (2026).",
+      "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        12
+      ],
+      "claims": [
+        "50% time horizon doubling ~7 months 2019-2025; 2026 updates ~4 months since 2023 (secondary)."
+      ],
+      "checkBeforeTeaching": true
+    },
+    {
+      "id": "ai-2027",
+      "type": "scenario",
+      "citation": "Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E., and Dean, R. \"AI 2027.\" April 2025.",
+      "url": "https://ai-2027.com/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        12
+      ],
+      "claims": [
+        "Scenario of rapid progress toward superhuman AI."
+      ]
+    },
+    {
+      "id": "narayanan-kapoor-2025-normal-tech",
+      "type": "essay",
+      "citation": "Narayanan, A., and Kapoor, S. \"AI as Normal Technology.\" Knight First Amendment Institute, April 15, 2025.",
+      "url": "https://knightcolumbia.org/content/ai-as-normal-technology",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        12
+      ],
+      "claims": [
+        "AI as a general-purpose technology diffusing over decades."
+      ]
+    },
+    {
+      "id": "asterisk-2025-common-ground",
+      "type": "article",
+      "citation": "Kapoor, S., Narayanan, A., Kokotajlo, D., Lifland, E., et al. \"Common Ground between AI 2027 & AI as Normal Technology.\" Asterisk Magazine, Nov 12, 2025.",
+      "url": "https://asteriskmag.substack.com/",
+      "accessed": "2026-11-16",
+      "usedIn": [
+        12
+      ],
+      "claims": [
+        "Both agree AI is a normal technology prior to strong AGI; near-term priorities overlap."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Feedback item (export format)",
+  "description": "Shape of a feedback item when exported from the app for a revision proposal brief.",
+  "type": "object",
+  "required": ["id", "kind", "week", "version", "anchor", "body", "status", "createdAt"],
+  "properties": {
+    "id": { "type": "string" },
+    "kind": { "enum": ["comment", "fact-challenge", "pulse", "survey"] },
+    "category": { "enum": ["clarity", "pacing", "accuracy", "case-realism", "suggestion", "other"] },
+    "week": { "type": "integer" },
+    "version": { "type": "string" },
+    "anchor": { "type": "object", "properties": { "type": { "enum": ["week", "section", "slide"] }, "id": { "type": "string", "description": "heading slug or slide index" } } },
+    "body": { "type": "string" },
+    "sourceUrl": { "type": "string" },
+    "visibility": { "enum": ["instructor", "cohort-anonymous", "cohort-named", "public-anonymous"] },
+    "votes": { "type": "integer" },
+    "status": { "enum": ["open", "accepted", "declined", "merged", "addressed"] },
+    "instructorNote": { "type": "string" },
+    "createdAt": { "type": "string", "format": "date-time" }
+  }
+}

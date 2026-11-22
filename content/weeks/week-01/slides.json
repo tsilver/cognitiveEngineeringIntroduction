@@ -1,0 +1,63 @@
+{
+  "week": 1,
+  "version": "v2",
+  "sourceLesson": "lesson.md",
+  "slides": [
+    { "type": "title", "kicker": "Week 1 · Module 1: Foundations", "title": "Beyond the Oracle", "subtitle": "Foundations of Cognitive Engineering",
+      "notes": "Welcome. Today is orientation plus the first lab. Keep Block 1 to 10 minutes; the lab is the heart of the session." },
+    { "type": "statement", "block": 1, "heading": "How this course treats AI", "text": "Neither banned nor an autopilot.", "caption": "Every assignment documents how a tool was engineered, constrained and audited.",
+      "notes": "0:00–0:06. Syllabus walkthrough: expectations, grading weights (placeholders in this edition), Week 12 capstone. State the AI policy plainly and without moralizing. The aim is honest examination of real habits." },
+    { "type": "arc", "block": 1, "heading": "The 12-week arc",
+      "notes": "0:06–0:10. Walk the five modules quickly. Core premise: from AI as an answer-dispensing oracle to AI as a task-proportional cognitive partner." },
+    { "type": "terms", "block": 2, "heading": "Cognitive engineering", "items": [
+        { "term": "Cognitive engineering", "def": "The deliberate design of mental models, task boundaries, system constraints and verification checkpoints that allocate work between human judgment and computational tools." },
+        { "term": "Passive reliance", "def": "Outsourcing inquiry and accepting fluent prose at face value." },
+        { "term": "Intentional tool engineering", "def": "Structuring inputs, roles and outputs so the tool amplifies human analysis." } ],
+      "notes": "0:10–0:14 (Part A). Define, then contrast passive reliance with intentional engineering. Ask: which describes your last chatbot session?" },
+    { "type": "table", "block": 2, "heading": "Two kinds of processing", "columns": ["Dimension", "Biological cognition", "Statistical token generation"], "rows": [
+        ["Operational basis", "Embodied experience, social context, causal reasoning, lived memory", "Probabilistic next-token prediction over patterns in training text"],
+        ["Relationship to meaning", "Intentionality, values, recognizing genuine uncertainty", "Fluency and plausibility without lived stakes or accountability"],
+        ["Comparative advantage", "Framing novel questions, moral ambiguity, interpretation", "Structural extraction, pattern comparison, formatting, scale"] ],
+      "notes": "0:14–0:20 (Part B). Frame as functional mechanisms and epistemic stakes, not a rigid binary. Invite pushback: where does the line blur?" },
+    { "type": "statement", "block": 2, "heading": "Algorithmic proportionality", "text": "Calibrate the degree and type of automation to the stakes, ambiguity and learning goals of the task.", "caption": "Week 1: cognitive proportionality. Week 7 extends the idea to compute and energy.",
+      "notes": "0:20–0:25 (Part C). Name the curriculum bridge explicitly so the vocabulary stays coherent when Week 7 returns to it." },
+    { "type": "lab-setup", "block": 3, "heading": "Audit lab: where is agency lost?", "quote": "None of these students is trying to cheat. Two are trying to be efficient; one is engineering a workflow.", "steps": ["Work in pairs", "Read the three transcripts", "Answer the three questions", "13 minutes"],
+      "notes": "0:25–0:27. Pair students and hand out the transcripts. Read the quote aloud." },
+    { "type": "case", "block": 3, "label": "Case 1", "title": "The Helpful Brainstormer", "context": "A philosophy seminar paper.", "turns": [
+        { "who": "Student", "text": "I need to write a 5-page paper on power and silence in Antigone for my philosophy seminar. Give me four strong thesis angles I could explore." },
+        { "who": "Chatbot", "text": "Here are four compelling angles: (1) State authority vs. divine law, (2) Gender and political voice in ancient Greece, (3) Civil disobedience as moral duty, (4) Pride (hubris) as tragic flaw." },
+        { "who": "Student", "text": "Great, #3 sounds easiest to argue. Build me a 5-paragraph outline for that one." } ],
+      "notes": "Instructor key: interpretive narrowing. The thesis-forming work disappeared before the student read the play. Do not reveal the label until the debrief." },
+    { "type": "case", "block": 3, "label": "Case 2", "title": "The Smooth Synthesizer", "context": "An intro paragraph from reading notes.", "turns": [
+        { "who": "Student", "text": "Here are my rough reading notes from two historians on the causes of the 1848 revolutions. One emphasizes economic crop failures; the other argues liberal nationalist print culture was decisive. Smooth these notes into a cohesive background paragraph for my intro." },
+        { "who": "Chatbot", "text": "(A polished paragraph claiming that crop failures directly caused the rise of liberal nationalist print culture, merging two competing arguments into one invented causal chain.)" } ],
+      "notes": "Instructor key: sycophancy and false coherence. Harder to catch than a factual error because every sentence sounds right." },
+    { "type": "case", "block": 3, "label": "Case 3", "title": "The Structured Comparator", "context": "Two primary-source excerpts the student has already read.", "turns": [
+        { "who": "Student", "text": "I have read both attached primary source excerpts. Do not summarize them or write prose for me. Extract a 3-column Markdown table comparing how each author defines \"liberty,\" using only verbatim quotes with paragraph numbers. Flag any section where the term is implied rather than explicitly defined so I can re-read those passages myself." } ],
+      "notes": "Instructor key: intentional tool engineering. Listen for: read first, negative constraints, verbatim quotes with locations, flags that send the student back to the text." },
+    { "type": "prompts", "block": 3, "heading": "Pair questions", "items": [
+        "Hidden surrender (Case 1): What intellectual work disappeared before the student ever opened the text?",
+        "Plausibility trap (Case 2): Why did statistical token generation distort the historical disagreement, and why is this harder to catch than an obvious factual error?",
+        "Engineering mechanics (Case 3): Identify three specific constraints the student used to keep human judgment in control." ],
+      "notes": "0:27–0:40. Circulate. Leave this slide up while pairs work." },
+    { "type": "checklist", "block": 3, "blank": true, "heading": "Computation vs. Human Judgment", "items": [
+        { "name": "Accountability", "question": "Can the human verify and defend every claim?" },
+        { "name": "Productive friction", "question": "Is the cognitive struggle the actual point of the task?" },
+        { "name": "Conflict vs. structure", "question": "Unresolved human disagreement, or bounded text to organize?" },
+        { "name": "Negative constraints", "question": "Did the user say what the model must not do?" } ],
+      "notes": "0:40–0:45 debrief the cases, then 0:45–0:50 build the checklist with the class. Show this blank version first and fill the board from student language." },
+    { "type": "checklist", "block": 3, "heading": "Computation vs. Human Judgment", "items": [
+        { "name": "Accountability", "question": "Can the human verify and defend every claim?" },
+        { "name": "Productive friction", "question": "Is the cognitive struggle the actual point of the task?" },
+        { "name": "Conflict vs. structure", "question": "Unresolved human disagreement, or bounded text to organize?" },
+        { "name": "Negative constraints", "question": "Did the user say what the model must not do?" } ],
+      "notes": "Reveal after the class version is on the board. Compare wording; keep the class's wording where it is better." },
+    { "type": "exit", "block": 4, "heading": "Exit ticket", "intro": "Personal Proportionality Protocol. Pick one real assignment due in another class in the next two weeks.", "items": [
+        { "label": "Human-only phase", "prompt": "What part of the inquiry, reading or framing gets no AI involvement?" },
+        { "label": "Engineered compute phase", "prompt": "What bounded, verifiable task (if any) will you delegate, with what negative constraints?" },
+        { "label": "Audit step", "prompt": "How will you check the output against primary sources?" } ],
+      "notes": "0:50–0:57. Paper or LMS. Collect before students leave." },
+    { "type": "bridge", "block": 4, "label": "Next week", "text": "Why did the chatbot invent a causal link the student never asked for?", "next": "Week 2: Tokens, Context Economics & Inference Scaling",
+      "notes": "0:57–1:00. Point back to Case 2. Next week looks under the hood: tokens, next-token prediction, attention and context windows." }
+  ]
+}

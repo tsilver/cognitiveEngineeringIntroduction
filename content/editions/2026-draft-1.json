@@ -1,0 +1,29 @@
+{
+  "edition": "2026-draft-1",
+  "status": "draft",
+  "created": "2026-11-16",
+  "weeks": {
+    "1": "v2",
+    "2": "v2",
+    "3": "v2",
+    "4": "v2",
+    "5": "v2",
+    "6": "v2",
+    "7": "v2",
+    "8": "v2",
+    "9": "v2",
+    "10": "v2",
+    "11": "v2",
+    "12": "v2"
+  },
+  "changelog": [
+    {
+      "date": "2026-11-16",
+      "summary": "Pilot: planning documents, Week 1 reformatted (v2), Week 2 generated and audited (v2), slide decks for Weeks 1-2."
+    },
+    {
+      "date": "2026-11-16",
+      "summary": "Weeks 3-12 generated module by module with the two-pass audit (v1 draft, audit, v2), sourced research notes, slide decks; Week 12 uses the gallery format."
+    }
+  ]
+}

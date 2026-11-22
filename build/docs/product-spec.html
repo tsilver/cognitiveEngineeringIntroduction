@@ -1,0 +1,351 @@
+<html><head><meta charset=utf-8></head><body><h1 id="product-spec-cognitive-engineering-i-an-open-course">Product
+Spec: Cognitive Engineering I, an Open Course</h1>
+<p>Status: draft for build in Claude Code. Owner: Tom Silver. Target:
+Vercel.</p>
+<h2 id="1-what-the-product-is">1. What the product is</h2>
+<p>A website that publishes the Cognitive Engineering I course as a
+living, versioned artifact. Students and visitors can read every lesson,
+see the slides, and see exactly how each lesson was made: the
+instructor's original materials, the prompts given to the AI, every
+draft, the audit that critiqued it, and the sources it was checked
+against. Enrolled students can give feedback on any part of any lesson,
+and that feedback feeds the next version of the course.</p>
+<p>The design follows from the course's own AI policy. Students in the
+course must document how they engineered, constrained and audited any AI
+tool they used. The course documents its own construction to the same
+standard, and invites students to audit it.</p>
+<h2 id="2-principles">2. Principles</h2>
+<ol type="1">
+<li><strong>The repository is the source of truth for content.</strong>
+Lessons, slides, prompts, drafts, audits and sources live as files in
+<code>content/</code>. The app reads them at build time. The app never
+edits content files; changes arrive as new versions committed to the
+repo.</li>
+<li><strong>Nothing is hidden about how content was made.</strong> Every
+AI-generated version shows its model, prompt, inputs and audit. Every
+version that followed feedback links to the feedback items that
+motivated it.</li>
+<li><strong>Feedback is anchored.</strong> Feedback attaches to a
+specific week, version and section (or slide), so it stays meaningful
+after the content changes.</li>
+<li><strong>Student privacy by default.</strong> Feedback is shown to
+other users without names unless the student chooses otherwise. Exit
+tickets and graded work are never collected in this product.</li>
+<li><strong>Editions, not churn.</strong> Content changes during a term
+are versioned per week. An edition is a frozen set of week versions (for
+example <code>2026-draft-1</code>, <code>2027-spring</code>), so a
+cohort always knows what it was taught.</li>
+</ol>
+<h2 id="3-users-and-roles">3. Users and roles</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Role</th>
+<th>Can do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Visitor</td>
+<td>Read published lessons, slides and provenance (if the instructor
+makes the edition public)</td>
+</tr>
+<tr class="even">
+<td>Student</td>
+<td>Everything a visitor can, plus join a cohort with a class code,
+leave feedback, vote on feedback, answer session pulse checks and the
+end-of-course survey, and see which of their feedback changed the
+course</td>
+</tr>
+<tr class="odd">
+<td>Instructor</td>
+<td>Everything, plus triage feedback, create revision proposals, publish
+versions, freeze editions, manage cohorts, and moderate</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-pages">4. Pages</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Route</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>/</code></td>
+<td>Course overview, current edition, module arc (from
+<code>course.json</code>), status of each week</td>
+</tr>
+<tr class="even">
+<td><code>/syllabus</code></td>
+<td>Rendered <code>syllabus.md</code></td>
+</tr>
+<tr class="odd">
+<td><code>/weeks/[n]</code></td>
+<td>Week page with tabs: <strong>Lesson</strong> (rendered
+<code>lesson.md</code>), <strong>Slides</strong> (web renderer for
+<code>slides.json</code>, plus .pptx download and Google Slides link),
+<strong>Lab handout</strong> (print view of the three cases only,
+without the instructor key), <strong>How this was made</strong>,
+<strong>Feedback</strong></td>
+</tr>
+<tr class="even">
+<td><code>/weeks/[n]/versions/[v]</code></td>
+<td>Any past version, with a diff against the next version</td>
+</tr>
+<tr class="odd">
+<td><code>/provenance</code></td>
+<td>Source materials (original PDFs), instructions log, methodology,
+prompt templates, sources and fact-check log</td>
+</tr>
+<tr class="even">
+<td><code>/editions</code></td>
+<td>Editions with their week-version maps and changelogs</td>
+</tr>
+<tr class="odd">
+<td><code>/me</code></td>
+<td>A student's feedback, its status, and the versions it
+influenced</td>
+</tr>
+<tr class="even">
+<td><code>/instructor</code></td>
+<td>Triage queue, revision proposals, cohort management, edition
+builder</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-this-was-made-tab">"How this was made" tab</h3>
+<p>A vertical timeline built from <code>meta.json.versions</code>:</p>
+<ol type="1">
+<li>Source: the instructor's original material, if any (Week 1 v1 is the
+instructor's Gemini-produced PDF).</li>
+<li>Generation: the filled prompt
+(<code>prompts/01-generation-prompt.md</code>), its inputs, and the
+research notes.</li>
+<li>Draft v1, viewable in full.</li>
+<li>Audit: the audit prompt and the findings (<code>audit.md</code>),
+each finding linkable.</li>
+<li>Revision v2, with a diff from v1 and each change mapped to the audit
+finding that caused it where possible.</li>
+<li>Later versions: the feedback items and revision proposal that
+produced them.</li>
+</ol>
+<p>Every AI-produced version carries a disclosure line: model, date,
+prompt file, and who reviewed it.</p>
+<h3 id="instructor-key-visibility">Instructor key visibility</h3>
+<p>The lesson files contain "Instructor key" subsections. In the
+<strong>Lab handout</strong> tab and in slides, keys are hidden. In the
+<strong>Lesson</strong> tab they are visible, since the product
+discloses everything; the instructor can set a per-week flag to hide
+keys from students until after the session runs (<code>meta.json</code>
+field <code>hideKeysUntil</code>, to add).</p>
+<h2 id="5-feedback">5. Feedback</h2>
+<h3 id="kinds">Kinds</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Kind</th>
+<th>Anchor</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Comment</td>
+<td>Week, version, section heading id or slide index</td>
+<td>Categories: clarity, pacing, accuracy, case realism, suggestion,
+other</td>
+</tr>
+<tr class="even">
+<td>Fact challenge</td>
+<td>Week, version, section, optional source URL</td>
+<td>Routed to the instructor with priority; resolution recorded in
+<code>sources.json</code></td>
+</tr>
+<tr class="odd">
+<td>Session pulse</td>
+<td>Week, cohort</td>
+<td>Two 1–5 ratings (usefulness, pace) and one optional sentence, open
+for 7 days after the session</td>
+</tr>
+<tr class="even">
+<td>End-of-course survey</td>
+<td>Cohort</td>
+<td>Fixed questions plus "which week should change most, and how?"</td>
+</tr>
+<tr class="odd">
+<td>Vote</td>
+<td>Feedback item</td>
+<td>One per student per item; used to rank the triage queue</td>
+</tr>
+</tbody>
+</table>
+<h3 id="visibility">Visibility</h3>
+<p>Each item is visible to: the instructor only, the cohort (anonymous),
+the cohort (named), or public (anonymous). Default: cohort, anonymous.
+Students can edit or delete their own items until the instructor links
+them to a proposal; after that they can still withdraw their name.</p>
+<h3 id="from-feedback-to-a-new-version">From feedback to a new
+version</h3>
+<ol type="1">
+<li>Instructor triages items: accept, decline (with a short reason shown
+to the author), or merge.</li>
+<li>Accepted items are grouped into a <strong>revision proposal</strong>
+for one week.</li>
+<li>The revision is drafted, either by hand or with AI. AI-drafted
+revisions use the same prompt templates, with the proposal and linked
+feedback added as inputs; the filled prompt, the draft and the audit are
+saved into the week folder like any other version. (In the first
+release, this step happens in Claude Code against the repo, not inside
+the app.)</li>
+<li>The instructor commits the new version. The app reads the new
+<code>meta.json</code> entry, which lists <code>feedbackIds</code>, and
+notifies the authors of those items.</li>
+<li>At the end of a term the instructor freezes an edition.</li>
+</ol>
+<h2 id="6-data">6. Data</h2>
+<h3 id="static-content-repository-read-at-build-time">Static content
+(repository, read at build time)</h3>
+<pre><code>content/
+  course.json                 modules, weeks, statuses, block structure
+  syllabus.md  methodology.md
+  continuity-log.json  sources.json  drive-manifest.json
+  prompts/                    generation and audit templates
+  editions/&lt;edition&gt;.json     week -&gt; version map, changelog
+  provenance/                 instructions log; source PDFs and extracted text
+  weeks/week-NN/
+    meta.json                 status, checklist, domains, bridge, versions[]
+    lesson.md                 current version
+    slides.json               deck spec (rendered by web and by scripts/build_slides.js)
+    research-notes.md  audit.md
+    prompts/                  filled prompts for this week
+    versions/                 every draft, immutable</code></pre>
+<p>Schemas are in <code>schemas/</code>. Validate in CI.</p>
+<h3 id="dynamic-data-postgres">Dynamic data (Postgres)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Table</th>
+<th>Key columns</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>users</code></td>
+<td>id, email, display_name, role</td>
+</tr>
+<tr class="even">
+<td><code>cohorts</code></td>
+<td>id, edition, name, join_code, starts_on, ends_on</td>
+</tr>
+<tr class="odd">
+<td><code>enrollments</code></td>
+<td>user_id, cohort_id</td>
+</tr>
+<tr class="even">
+<td><code>feedback_items</code></td>
+<td>id, author_id, cohort_id, kind, category, week, version, anchor_type
+(section/slide/week), anchor_id, body, source_url, visibility, status
+(open/accepted/declined/merged/addressed), instructor_note,
+created_at</td>
+</tr>
+<tr class="odd">
+<td><code>feedback_votes</code></td>
+<td>feedback_id, user_id</td>
+</tr>
+<tr class="even">
+<td><code>pulse_responses</code></td>
+<td>id, user_id, cohort_id, week, usefulness, pace, comment</td>
+</tr>
+<tr class="odd">
+<td><code>survey_responses</code></td>
+<td>id, user_id, cohort_id, answers (jsonb)</td>
+</tr>
+<tr class="even">
+<td><code>revision_proposals</code></td>
+<td>id, week, base_version, title, rationale, status
+(draft/in-progress/merged/abandoned), resulting_version</td>
+</tr>
+<tr class="odd">
+<td><code>proposal_feedback</code></td>
+<td>proposal_id, feedback_id</td>
+</tr>
+<tr class="even">
+<td><code>events</code></td>
+<td>id, actor_id, type, payload (jsonb), created_at (audit trail of
+instructor actions)</td>
+</tr>
+</tbody>
+</table>
+<p>Content versions are referenced by <code>(week, version)</code>
+strings such as <code>(2, "v2")</code>, matching
+<code>meta.json</code>.</p>
+<h2 id="7-suggested-stack">7. Suggested stack</h2>
+<ul>
+<li>Next.js (App Router) with TypeScript, deployed on Vercel.</li>
+<li>Content: read Markdown with <code>gray-matter</code>, render with
+<code>remark-gfm</code> and <code>rehype-slug</code> so every heading
+gets a stable anchor id for feedback.</li>
+<li>Slides: one React component per slide type in
+<code>slides.json</code>
+(<code>title, statement, arc, terms, table, lab-setup, case, prompts, checklist, exit, bridge, sources</code>),
+mirroring <code>scripts/build_slides.js</code>, with the same palette
+and the four-block indicator. Keyboard navigation and a presenter view
+that shows <code>notes</code>.</li>
+<li>Diffs: <code>diff</code> (jsdiff) word-level diff between version
+files.</li>
+<li>Database: Postgres through the Vercel Marketplace (Neon or Supabase)
+with Drizzle ORM.</li>
+<li>Auth: magic-link email (Auth.js or Clerk). Students join a cohort
+with a join code.</li>
+<li>Files: original PDFs and built .pptx files served from
+<code>public/</code> or Vercel Blob.</li>
+<li>Optional, later: an instructor-only "summarize feedback for this
+week" action using the Anthropic API through the Vercel AI SDK. Any such
+summary is stored with its prompt and model, like all other AI
+output.</li>
+</ul>
+<h2 id="8-milestones">8. Milestones</h2>
+<ol type="1">
+<li><strong>Read-only course site.</strong> Home, syllabus, week pages
+(Lesson, Slides, Lab handout, How this was made), provenance, editions.
+Static build from <code>content/</code>. No auth.</li>
+<li><strong>Students and feedback.</strong> Auth, cohorts and join
+codes, anchored comments on sections and slides, fact challenges, votes,
+pulse checks, <code>/me</code>.</li>
+<li><strong>Instructor workflow.</strong> Triage queue, revision
+proposals, export of a proposal as a Markdown brief for Claude Code,
+notifications when a version addressing a student's feedback is
+published, edition freezing.</li>
+<li><strong>End-of-course survey and analytics.</strong> Survey,
+per-week dashboards of pulse ratings and feedback categories.</li>
+</ol>
+<h2 id="9-acceptance-criteria-for-milestone-1">9. Acceptance criteria
+for milestone 1</h2>
+<ul>
+<li>Every week with status other than <code>planned</code> renders all
+five tabs.</li>
+<li>The Slides tab renders every slide in <code>slides.json</code> with
+speaker notes in presenter view, and the deck matches the .pptx in
+content and order.</li>
+<li>The How this was made tab shows every entry in
+<code>meta.json.versions</code>, opens any version, and shows a diff
+between consecutive versions.</li>
+<li><code>/provenance</code> links the three original PDFs and the
+instructions log.</li>
+<li>Lighthouse accessibility score of 95 or higher; all slide components
+readable at 200% zoom.</li>
+</ul>
+<h2 id="10-open-decisions-for-the-instructor">10. Open decisions for the
+instructor</h2>
+<ul>
+<li>Public or cohort-only visibility for each edition.</li>
+<li>Whether students see instructor keys before the session.</li>
+<li>Whether feedback authors are shown by name to the instructor
+(default yes) and to peers (default no).</li>
+<li>Whether to collect exit tickets in the LMS only (recommended) or
+also here.</li>
+</ul>
+</body></html>

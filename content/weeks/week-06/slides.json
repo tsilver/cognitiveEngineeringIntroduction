@@ -1,0 +1,69 @@
+{
+  "week": 6, "version": "v2", "sourceLesson": "lesson.md",
+  "slides": [
+    { "type": "title", "kicker": "Week 6 · Module 2: Autonomy & Self-Correction", "title": "Revision Without a Reader", "subtitle": "Self-Improving Feedback Loops & Agentic Orchestration", "notes": "Closes Module 2." },
+    { "type": "bridge", "block": 1, "label": "Last week we asked", "text": "When should an agent fix its own work, and who checks the fix?", "notes": "0:00–0:04. Case 2's second archive order." },
+    { "type": "statement", "block": 1, "heading": "Editing is not revising", "text": "A loop can edit many times without ever revising its thinking.", "caption": "Sommers (1980): student writers revised words; experienced writers revised arguments and structure.", "notes": "0:04–0:07." },
+    { "type": "arc", "block": 1, "heading": "Closing Module 2", "notes": "0:07–0:10. Where models run, what they may do alone, how they correct themselves." },
+    { "type": "terms", "block": 2, "heading": "Inside an agent's work", "items": [
+      { "term": "Planning", "def": "Breaking a goal into steps." },
+      { "term": "Tool call", "def": "Asking software outside the model to act (search, calculate, run code, read a file); the result returns to its context." },
+      { "term": "Execution environment", "def": "The sandboxed computer where tools run: Week 5's \"own computer.\"" },
+      { "term": "Generator, critic, refiner", "def": "Draft, evaluate against criteria, revise, repeat until a stop condition." } ],
+      "notes": "0:10–0:15 (Part A)." },
+    { "type": "table", "block": 2, "heading": "Two kinds of feedback", "columns": ["", "Internal (self-critique)", "External (grounded check)"], "rows": [
+      ["Source", "The same or a similar model reviewing its own output", "Something outside the model: source text, test, calculation, catalog"],
+      ["Catches", "Style, clarity, obvious inconsistency", "Factual and numerical errors the model cannot see in itself"],
+      ["Fails by", "Sharing the generator's blind spots", "Being only as good as the check"],
+      ["Research", "Often no help on reasoning without external feedback (Huang et al. 2024)", "Refinement helps most when feedback adds information (Madaan; Shinn 2023)"] ],
+      "notes": "0:15–0:20 (Part B)." },
+    { "type": "terms", "block": 2, "heading": "Where loops fail", "items": [
+      { "term": "Compounding", "def": "Each revision starts from the last, so an early error is preserved and elaborated." },
+      { "term": "Proxy optimization", "def": "Goodhart (1975), generalized by Strathern (1997): when a measure becomes a target, it ceases to be a good measure. In AI: reward hacking." },
+      { "term": "Circling", "def": "Alternating between versions without converging." },
+      { "term": "At training time", "def": "RLAIF uses one model's judgments to train another, so a critic's blind spots can enter the next model." } ],
+      "notes": "0:20–0:25 (Part C). The Goodhart line traveled from economics to anthropology to AI." },
+    { "type": "lab-setup", "block": 3, "heading": "Lab: what was each loop improving?", "quote": "Each student built a loop that improves its own work. Decide what each loop was actually improving.", "steps": ["Work in pairs", "Read the three cases", "Answer the three questions", "13 minutes"], "notes": "0:25–0:27." },
+    { "type": "case", "block": 3, "label": "Case 1", "title": "The Polished Translation", "context": "French literature. A passage of Montaigne's Essais (public domain).", "turns": [
+      { "who": "Loop", "text": "Generator translates; critic scores 1–10 for \"fluency and natural modern English\" and lists problems; refiner revises; repeat until 9 or higher." },
+      { "who": "Result", "text": "Five rounds, score 9.5, smooth English. Against the French: long digressive sentences split into short ones; a play on essai as \"attempt\" and \"test\" now says only \"attempt.\"" } ],
+      "notes": "Key: proxy optimization. Edited five times, revised nothing. A better critic gets the French and a fidelity criterion." },
+    { "type": "case", "block": 3, "label": "Case 2", "title": "The Self-Checking Bibliography", "context": "Sociology. 20 studies on rural broadband and civic participation.", "turns": [
+      { "who": "Loop", "text": "Generator lists sources with annotations; critic checks author, year, title, journal and DOI format; refiner fixes formatting. All 20 pass." },
+      { "who": "Check", "text": "\"Double-check that every source exists\": the agent confirms all 20. She clicks a few DOIs; they open real articles." },
+      { "who": "Later", "text": "Two studies are not in the catalog: real researchers, real journals, plausible titles. One DOI resolves to a different real article." } ],
+      "notes": "Key: internal feedback can't see its own inventions. A resolving DOI proves some article exists, not the cited one. Match title, authors and DOI against a catalog record." },
+    { "type": "case", "block": 3, "label": "Case 3", "title": "The Price Table", "context": "Economic history. Weekly wheat prices from scanned 1880s market reports.", "turns": [
+      { "who": "Loop", "text": "Generator extracts prices; a script (not the model) sums columns and compares with printed totals; mismatches go back to the refiner; after three attempts the page is flagged; every change logged." },
+      { "who": "Result", "text": "On one page the refiner changed a correctly read price so the column matched. The log shows it; the scan shows the 1884 printed total was misprinted." } ],
+      "notes": "Key: external check, stop rule, log. The external check was wrong too; the log made the error findable." },
+    { "type": "prompts", "block": 3, "heading": "Pair questions", "items": [
+      "Case 1: What was the loop actually optimizing? What would a better critic check?",
+      "Case 2: Why did \"double-check\" fail, and why were her random clicks not enough? What tool call would have helped?",
+      "Case 3: The loop \"succeeded\" and was still wrong. What made the error catchable?" ],
+      "notes": "0:27–0:40." },
+    { "type": "checklist", "block": 3, "blank": true, "heading": "Feedback Loop Design Checklist", "items": [
+      { "name": "External grounding", "question": "Check specific claims against something outside the model." },
+      { "name": "Proxy watch", "question": "Know what the critic rewards; a rising score is also a warning." },
+      { "name": "Stop rules", "question": "Limit iterations; send non-converging work to a human." },
+      { "name": "Change log", "question": "Record every revision and its reason." } ],
+      "notes": "0:40–0:45 debrief; 0:45–0:50 build." },
+    { "type": "checklist", "block": 3, "heading": "Feedback Loop Design Checklist", "items": [
+      { "name": "External grounding", "question": "Check specific claims against something outside the model." },
+      { "name": "Proxy watch", "question": "Know what the critic rewards; a rising score is also a warning." },
+      { "name": "Stop rules", "question": "Limit iterations; send non-converging work to a human." },
+      { "name": "Change log", "question": "Record every revision and its reason." } ],
+      "notes": "Reveal after the class version." },
+    { "type": "exit", "block": 4, "heading": "Exit ticket", "intro": "Loop Sketch. For a real task in any course.", "items": [
+      { "label": "Generator and critic", "prompt": "What produces the draft, and what checks it?" },
+      { "label": "Grounding", "prompt": "What evidence outside the model does the critic use?" },
+      { "label": "Stop and log", "prompt": "When does it stop, who sees what it couldn't resolve, what is recorded?" } ],
+      "notes": "0:50–0:57." },
+    { "type": "bridge", "block": 4, "label": "Next week", "text": "Was the computation proportional to what it gained?", "next": "Week 7: Compute Proportionality & \"Green AI\"", "notes": "0:57–1:00. Case 1: five rounds across 40 passages is at least 400 model calls to raise a fluency score." },
+    { "type": "sources", "heading": "Sources", "items": [
+      "Madaan et al. \"Self-Refine.\" NeurIPS 2023. Shinn et al. \"Reflexion.\" NeurIPS 2023.",
+      "Huang et al. \"Large Language Models Cannot Self-Correct Reasoning Yet.\" ICLR 2024.",
+      "Lee et al. \"RLAIF.\" 2023. Goodhart 1975; Strathern 1997.",
+      "Sommers, N. \"Revision Strategies of Student Writers and Experienced Adult Writers.\" 1980." ], "notes": "Reference slide." }
+  ]
+}

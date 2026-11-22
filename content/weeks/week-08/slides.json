@@ -1,0 +1,65 @@
+{
+  "week": 8, "version": "v2", "sourceLesson": "lesson.md",
+  "slides": [
+    { "type": "title", "kicker": "Week 8 · Module 3: Macro Paradigms", "title": "Contested Paradigms", "subtitle": "Frontier AGI and Industrial AI Strategies", "notes": "We are testing a claim, not choosing a side." },
+    { "type": "bridge", "block": 1, "label": "Last week we asked", "text": "Does it matter who built a model, and what do national strategies say AI is for?", "notes": "0:00–0:04. Whether to use a model can be answered with Week 4's questions for any model." },
+    { "type": "statement", "block": 1, "heading": "Ground rules", "text": "Every claim about a country's strategy points to a document, a figure or a named analyst.", "caption": "Separate what a document says from how analysts characterize it.", "notes": "0:04–0:07." },
+    { "type": "arc", "block": 1, "heading": "Closing Module 3", "notes": "0:07–0:10. Week 7 counted the cost; Week 8 asks why nations spend so differently." },
+    { "type": "terms", "block": 2, "heading": "Two primary documents", "items": [
+      { "term": "US, July 23, 2025", "def": "\"Winning the Race: America's AI Action Plan.\" 103 recommendations; innovation, infrastructure, diplomacy and security; deregulation, data centers, exporting the \"American AI stack\"; encourages open-weight models." },
+      { "term": "China, August 2025", "def": "State Council Opinions on \"AI+\" (Doc. No. 11). Goals for 2027, 2030, 2035 across six areas: science, industry, consumption, livelihoods, governance, cooperation; includes fundamental models. AI + Manufacturing follow-on, Dec 2025." } ],
+      "notes": "0:10–0:15 (Part A)." },
+    { "type": "table", "block": 2, "heading": "The popular contrast", "columns": ["", "Frontier-first (US emphasis)", "Diffusion-first (China emphasis)", "Complicating evidence"], "rows": [
+      ["Aim", "Lead in the most capable systems", "Integrate AI across economy and society", "US plan pushes adoption; China funds fundamental models"],
+      ["Driver", "Private capital, federal support", "State guidance, private firms", "Both rely on large private firms"],
+      ["Success", "Capability, benchmarks", "Adoption targets by date", "Chinese labs compete on benchmarks"],
+      ["Open weights", "Encouraged; flagships mostly closed", "Most leading 2026 releases", "US open-weights families exist"] ],
+      "notes": "0:15–0:20 (Part B)." },
+    { "type": "terms", "block": 2, "heading": "Vantage points and metaphors", "items": [
+      { "term": "Analysts differ", "def": "US security outlet: AI+ is \"a whole-of-society mobilization directive.\" Chinese financial press: a plan for a \"smart economy.\" Think-tank audit: US plan mostly in progress, infrastructure slower." },
+      { "term": "Reported restraint", "def": "An October 2026 Chinese policy document reportedly warns against herd and \"blind\" investment in AI (secondary)." },
+      { "term": "Metaphors", "def": "\"Race\" and \"dominance\" vs. \"AI plus\" and \"new quality productive forces.\" What does each make visible, and what does it hide?" } ],
+      "notes": "0:20–0:25 (Part C). Description or evaluation, and from where? The contrast describes emphasis, not exclusive paths." },
+    { "type": "lab-setup", "block": 3, "heading": "Lab: judge the analysis", "quote": "Each student is analyzing national AI strategy. Judge the analysis, not the countries.", "steps": ["Work in pairs", "Read the three cases", "Answer the three questions", "13 minutes"], "notes": "0:25–0:27." },
+    { "type": "case", "block": 3, "label": "Case 1", "title": "The Crisp Op-Ed", "context": "Campus newspaper op-ed.", "turns": [
+      { "who": "Chatbot", "text": "\"The US is building minds; China is building factories.\"" },
+      { "who": "Check", "text": "Two US think-tank commentaries make the same contrast in nearly the same words. Three sources agree; she builds her piece on the line." } ],
+      "notes": "Key: agreement is not corroboration. Probable text plus one vantage point; no primary documents." },
+    { "type": "case", "block": 3, "label": "Case 2", "title": "Safety or Security?", "context": "Political science. China's AI+ document in machine translation.", "turns": [
+      { "who": "Count", "text": "\"Security\" 31 times, \"safety\" twice (counts constructed). Argument: state security over public safety." },
+      { "who": "Note", "text": "A published translation notes that 安全 (ānquán) is rendered \"safety,\" \"security\" or \"safety and security\" at the translator's discretion." } ],
+      "notes": "Key: the argument is about the translator. Week 2 tokens; Week 3 forms shape what can be recorded." },
+    { "type": "case", "block": 3, "label": "Case 3", "title": "The Indicator Table", "context": "Debate: \"Technological leadership is measured by benchmark records, not adoption.\"", "turns": [
+      { "who": "Method", "text": "Benchmark scores, open-weights downloads, enterprise adoption surveys, industrial robot installations: each sourced, dated, with what it measures and misses." },
+      { "who": "Gap", "text": "The \"adoption\" column uses model downloads from a popular hosting site." } ],
+      "notes": "Key: good method, one proxy (Week 6). Downloads measure developer interest, not economic adoption." },
+    { "type": "prompts", "block": 3, "heading": "Pair questions", "items": [
+      "Case 1: Three sources agree. What would you need to check before publishing the line?",
+      "Case 2: What does her count actually measure? How would you test her argument?",
+      "Case 3: What do downloads measure? What would better measure adoption, and what would it miss?" ],
+      "notes": "0:27–0:40." },
+    { "type": "checklist", "block": 3, "blank": true, "heading": "Strategy Claims Checklist", "items": [
+      { "name": "Primary documents first", "question": "What the strategy says before what others say." },
+      { "name": "Vantage points", "question": "Whose analysis, from where, describing or evaluating?" },
+      { "name": "Translation", "question": "Original text or documented translation choices." },
+      { "name": "Indicators", "question": "What it measures, what it misses, when it was taken." } ],
+      "notes": "0:40–0:45 debrief; 0:45–0:50 build." },
+    { "type": "checklist", "block": 3, "heading": "Strategy Claims Checklist", "items": [
+      { "name": "Primary documents first", "question": "What the strategy says before what others say." },
+      { "name": "Vantage points", "question": "Whose analysis, from where, describing or evaluating?" },
+      { "name": "Translation", "question": "Original text or documented translation choices." },
+      { "name": "Indicators", "question": "What it measures, what it misses, when it was taken." } ],
+      "notes": "Reveal after the class version." },
+    { "type": "exit", "block": 4, "heading": "Exit ticket", "intro": "Test a Claim. One claim about AI leadership you have heard this term.", "items": [
+      { "label": "Claim", "prompt": "State it precisely." },
+      { "label": "Evidence", "prompt": "Which document or indicator supports it, and which complicates it?" },
+      { "label": "Vantage", "prompt": "Whose view does it reflect, and where would you find another?" } ],
+      "notes": "0:50–0:57." },
+    { "type": "bridge", "block": 4, "label": "Next week", "text": "How do errors travel between agents, and where should you look to find where one began?", "next": "Week 9: Agentic Failure Modes, Drift & Compounding Vulnerabilities", "notes": "0:57–1:00. Case 3's research agent passed a 2023 figure labeled 2026 to a drafting agent, which made it the headline." },
+    { "type": "sources", "heading": "Sources", "items": [
+      "The White House. \"Winning the Race: America's AI Action Plan.\" July 23, 2025.",
+      "State Council. Opinions on Deepening the Implementation of \"AI+\" (Doc. No. 11, 2025); CSET translations.",
+      "Wilson Center. \"America's AI Action Plan After One Year.\" 2026.",
+      "OODA Loop (2025); Caixin (Aug 29, 2025); FourWeekMBA on Xinhua text (Oct 2026)." ], "notes": "Reference slide." }
+  ]
+}

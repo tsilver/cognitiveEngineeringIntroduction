@@ -1,0 +1,10 @@
+{
+  "name": "cognitive-engineering-course",
+  "private": true,
+  "description": "Content and build scripts for Cognitive Engineering I (open course). The web app is to be added per docs/PRODUCT_SPEC.md.",
+  "scripts": {
+    "build:docs": "python3 scripts/build_docs.py",
+    "build:slides": "node scripts/build_slides.js 1 build/week-01-slides.pptx && node scripts/build_slides.js 2 build/week-02-slides.pptx"
+  },
+  "dependencies": { "pptxgenjs": "^4.0.1" }
+}

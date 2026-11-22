@@ -1,0 +1,414 @@
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-3-development-record">Week 3 Development Record</h1>
+<p>Full record of how the Week 3 lesson was produced: the filled
+generation prompt, the research notes, the audit prompt, the audit
+findings and the first draft. The final lesson is in the Week 03 Lesson
+Plan document.</p>
+<h2 id="1-generation-prompt-turn-1">1. Generation prompt (Turn 1)</h2>
+<p>You are designing a 60-minute university lesson plan for the liberal
+arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking
+for the Liberal Arts."</p>
+<h4 id="reference-attachments">Reference Attachments</h4>
+<ol type="1">
+<li>Attached Syllabus: Use this for the 12-week sequence, prerequisite
+boundaries, and overarching course themes.</li>
+<li>Attached Week 1 Guide ("Beyond the Oracle"): Match this exact
+formatting, tone, depth, pacing structure, and pedagogical rigor.</li>
+</ol>
+<h4 id="required-lesson-design-methodology">Required Lesson Design
+Methodology</h4>
+<ul>
+<li><strong>Temporal Architecture (60 Minutes / 4 Blocks):</strong>
+<ul>
+<li><strong>0:00–0:10 (10 min) — Block 1: Continuity, Framing &amp;
+Norms:</strong> Connect from the prior week's bridge, situate today in
+the 12-week arc, and set a non-moralizing, inquiry-first stance.</li>
+<li><strong>0:10–0:25 (15 min) — Block 2: Conceptual Framing:</strong>
+Define core terms, include a multi-dimensional comparative Markdown
+table (avoiding false binaries), and reconcile terminology with other
+modules.</li>
+<li><strong>0:25–0:50 (25 min) — Block 3: Subtle Applied Lab &amp;
+Criteria Synthesis:</strong> 15-minute pair critique of 3 realistic,
+nuanced liberal arts artifacts/cases (comparing subtle failure modes
+against well-engineered workflows) + 10-minute whole-class synthesis
+into a 4-point decision/design checklist.</li>
+<li><strong>0:50–1:00 (10 min) — Block 4: Exit Ticket &amp; Next-Week
+Bridge:</strong> 7-minute structured 3-line student application +
+3-minute closing bridge into next week's topic.</li>
+</ul></li>
+<li><strong>Pedagogical Rules:</strong>
+<ul>
+<li>Anchor all examples in humanities/social science inquiry (do not
+reuse case topics listed in the Continuity Log below).</li>
+<li>Never require students to use concepts or technical mechanics taught
+in later weeks of the syllabus.</li>
+<li>Include ready-to-print text/artifacts for all 3 lab cases, 3
+numbered pair-discussion questions, and a 4-point synthesis
+checklist.</li>
+<li>Propose 1 primary syllabus-ready lesson title and 3–4 stylistic
+alternatives at the top.</li>
+<li>[ADDED 2026-draft-1] Any claim about a current product, study or
+policy must come from a source retrieved for this lesson; list those
+sources at the end with access dates.</li>
+<li>[ADDED 2026-draft-1] Constructed artifacts (invented transcripts,
+letters, documents) must be labeled as constructed for teaching.</li>
+</ul></li>
+</ul>
+<h4 id="continuity-log-prior-weeks">Continuity Log (Prior Weeks)</h4>
+<ul>
+<li><strong>Incoming Bridge from Last Week:</strong> How could you
+design instructions that make a model show what it used before it
+answers?</li>
+<li><strong>Prior Checklists Established:</strong> Week 1: Computation
+vs. Human Judgment: Accountability; Productive Friction; Conflict vs.
+Structure; Negative Constraints | Week 2: Context Economy: Relevance
+over Volume; Position; The Probable vs. the Particular; Deliberation
+Matched to the Task</li>
+<li><strong>Case Topics Already Used (Do Not Repeat):</strong>
+Sophocles, Antigone; Causes of the 1848 revolutions; Definitions of
+liberty in primary sources; Factory-closure oral-history interviews;
+1810s Quaker merchant letter (constructed); Hume, Enquiry, Section IV
+Part II</li>
+</ul>
+<h4 id="target-session-specification">Target Session Specification</h4>
+<ul>
+<li><p><strong>Week &amp; Title:</strong> Week 3: Interface Design: From
+Prompt Engineering to System Harnesses</p></li>
+<li><p><strong>Syllabus Focus:</strong> System prompts, few-shot
+examples, deterministic constraints, and structured schema
+outputs.</p></li>
+<li><p><strong>Session Goals:</strong> (1) Build system prompts using
+tagged sections (XML/JSON-style) to control model output structures. (2)
+Implement guardrails that force models to show intermediate validation
+before returning final outputs.</p></li>
+<li><p><strong>Prerequisite boundary:</strong> Do not require
+open-weights or local models (Week 4), agents, tool calling or
+background execution (Weeks 5-6), or energy accounting (Week 7).
+Students write instructions by hand; no code required.</p></li>
+<li><p><strong>Forward commitment from earlier weeks:</strong> Open with
+the Week 2 bridge (Case 1: unseen evidence). Teach system instructions,
+examples, constraints and required output formats.</p></li>
+</ul>
+<p>Generate the complete Session Title Options, 4-Row Overview Table,
+and Detailed Instructor Guide.</p>
+<h2 id="2-research-notes">2. Research notes</h2>
+<h2 id="week-3-research-notes">Week 3 research notes</h2>
+<ul>
+<li>Concepts (system prompts, few-shot examples, tagged sections,
+structured outputs) are stable practice; background from Anthropic's
+prompt engineering documentation. No time-sensitive product claims are
+made in the lesson.</li>
+<li>Washington Conference Principles on Nazi-Confiscated Art: eleven
+non-binding principles endorsed by 44 governments on 3 December 1998 at
+the Washington Conference on Holocaust-Era Assets; the State Department
+published Best Practices for implementing them on 5 March 2024. <a
+href="https://www.state.gov/washington-conference-principles-on-nazi-confiscated-art/">https://www.state.gov/washington-conference-principles-on-nazi-confiscated-art/</a>
+(verified 2026-11-16).</li>
+<li>Census and form categories as a subject of historical and
+sociological study: cited as a general scholarly theme for discussion,
+not a specific claim.</li>
+</ul>
+<h2 id="3-audit-prompt-turn-2">3. Audit prompt (Turn 2)</h2>
+<p>Critique this draft for 60-minute pacing realism, prerequisite leaks
+from future weeks, liberal arts depth, and any overly obvious lab
+examples. Then output the revised, final Instructor Guide.</p>
+<h2 id="4-audit-findings">4. Audit findings</h2>
+<h2 id="week-3-stress-test-audit-of-draft-v1">Week 3 stress-test audit
+of draft v1</h2>
+<h3 id="accuracy">Accuracy</h3>
+<ol type="1">
+<li><strong>"Deterministic" is wrong.</strong> v1 says a structured
+output "makes the output deterministic." Week 2 taught that generation
+is probabilistic; a required format makes outputs more consistent in
+shape, not fixed in content. The syllabus phrase "deterministic
+constraints" invites the same misreading. <strong>Fix:</strong> say
+"consistent in shape," and add a sentence in Block 2 that explicitly
+corrects the word.</li>
+</ol>
+<h3 id="pacing-realism">Pacing realism</h3>
+<ol start="2" type="1">
+<li><strong>Part A lists seven terms in seven minutes with no
+demonstration.</strong> <strong>Fix:</strong> group the components into
+three (standing instructions, examples, required output with a
+validation step) and add a 3-minute live rewrite of Week 2's archive
+request as a harness, which also serves continuity.</li>
+<li><strong>Block 3 has no debrief plan or instructor key.</strong> The
+Week 1 exemplar and Week 2 both split the synthesis 5/5 with listening
+cues. <strong>Fix:</strong> add the key and the split.</li>
+</ol>
+<h3 id="prerequisite-leaks">Prerequisite leaks</h3>
+<ol start="4" type="1">
+<li>None found. JSON-style schemas and tags are this week's subject; no
+tool calling, agents or local models are required. Keep the exit ticket
+explicitly code-free.</li>
+</ol>
+<h3 id="liberal-arts-depth">Liberal arts depth</h3>
+<ol start="5" type="1">
+<li><strong>Case 3's 1938–1946 gap is presented without its
+significance.</strong> Ownership gaps in those years are the central
+problem of Nazi-era provenance research, which museums address under the
+1998 Washington Conference Principles. <strong>Fix:</strong> give the
+instructor that context in the key, so the gap reads as the most
+consequential line rather than a technicality.</li>
+<li><strong>The "standardized form" analogy is undeveloped.</strong>
+Historians and sociologists have long examined how forms and census
+categories shape what can be recorded. Case 2's schema does the same
+thing. <strong>Fix:</strong> make this connection in Block 2 and in the
+Case 2 key.</li>
+</ol>
+<h3 id="overly-obvious-examples">Overly obvious examples</h3>
+<ol start="7" type="1">
+<li><strong>Case 3 is flawless.</strong> A perfect example teaches that
+a validation step guarantees accuracy. <strong>Fix:</strong> one of the
+two citations she checks points to the wrong page; the evidence list is
+itself model output.</li>
+<li><strong>Case 2's quote failure needs a design cause.</strong> As
+written, the paraphrased quotes look like random error.
+<strong>Fix:</strong> make the cause visible in the key: the schema
+asked for a "supporting_quote" but never required verbatim text with a
+location, so the field could be filled with anything quote-shaped.</li>
+</ol>
+<h3 id="bridge">Bridge</h3>
+<ol start="9" type="1">
+<li><strong>The bridge is generic.</strong> <strong>Fix:</strong> add a
+detail to Case 3 (two letters from a private family archive, shared
+under a confidentiality agreement, pasted into a commercial chatbot) and
+close on the question it raises: where did those letters go, and does
+the model have to run on someone else's computer?</li>
+</ol>
+<h2 id="5-first-draft-v1">5. First draft (v1)</h2>
+<h2
+id="week-3-interface-design-from-prompt-engineering-to-system-harnesses">Week
+3: Interface Design: From Prompt Engineering to System Harnesses</h2>
+<h3 id="session-title-options">Session title options</h3>
+<p><strong>Primary (syllabus):</strong> Interface Design: From Prompt
+Engineering to System Harnesses</p>
+<p><strong>Alternatives:</strong></p>
+<ul>
+<li>Seminar: Writing the Job Description</li>
+<li>LMS module: Week 3: System Prompts, Examples and Structured
+Outputs</li>
+<li>Discussion-led: Perfectly Formatted, Quietly Wrong</li>
+<li>Short form: Show Your Evidence First</li>
+</ul>
+<h3 id="session-overview-60-minutes">Session overview (60 minutes)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Duration</th>
+<th>Block</th>
+<th>Core activity and pedagogical focus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0:00–0:10</td>
+<td>10 min</td>
+<td>1. Continuity, Framing &amp; Norms</td>
+<td>Return to the Week 2 archive case: the student could not see what
+the model used. Frame today as designing instructions that make the work
+visible</td>
+</tr>
+<tr class="even">
+<td>0:10–0:25</td>
+<td>15 min</td>
+<td>2. Conceptual Framing</td>
+<td>System prompts, tagged sections, few-shot examples, constraints,
+structured outputs and validation steps</td>
+</tr>
+<tr class="odd">
+<td>0:25–0:50</td>
+<td>25 min</td>
+<td>3. Subtle Applied Lab &amp; Synthesis</td>
+<td>Pair critique of three instruction designs (15 min), then a Harness
+Design Checklist (10 min)</td>
+</tr>
+<tr class="even">
+<td>0:50–1:00</td>
+<td>10 min</td>
+<td>4. Exit Ticket &amp; Bridge</td>
+<td>Draft a three-line harness for a real task; preview Week 4</td>
+</tr>
+</tbody>
+</table>
+<h3 id="detailed-instructor-guide">Detailed instructor guide</h3>
+<h4 id="block-1-continuity-framing--norms-10-minutes">Block 1.
+Continuity, Framing &amp; Norms (10 minutes)</h4>
+<p><strong>Objective:</strong> Connect the Week 2 problem to today's
+design tools.</p>
+<ul>
+<li>Read the bridge question: how could you design instructions that
+make a model show what it used before it answers? Take answers for 4
+minutes.</li>
+<li>Note that most students' answers will be sentences they would type
+into a chat box. Today is about the difference between a request and a
+designed interface (3 min).</li>
+<li>Situate: this is the last week of Module 1. Next week the course
+moves from how a model is used to where it runs (3 min).</li>
+</ul>
+<h4
+id="block-2-conceptual-framing-requests-harnesses-and-forms-15-minutes">Block
+2. Conceptual Framing: Requests, Harnesses and Forms (15 minutes)</h4>
+<p><strong>Objective:</strong> Define the components of a deliberate
+interface and what each can and cannot guarantee.</p>
+<p><strong>Part A. Components (7 min)</strong></p>
+<ul>
+<li><strong>System prompt:</strong> standing instructions that apply to
+the whole conversation: role, scope, rules. Separate from the material
+being worked on.</li>
+<li><strong>Tagged sections:</strong> labels such as
+<code>&lt;instructions&gt;</code>, <code>&lt;sources&gt;</code>,
+<code>&lt;question&gt;</code> that mark which text is instruction and
+which is material. They help the model, and you, see the structure.</li>
+<li><strong>Few-shot examples:</strong> one or more worked examples of
+input and desired output.</li>
+<li><strong>Constraints:</strong> what the model must and must not do.
+Week 1's negative constraints belong here.</li>
+<li><strong>Structured output:</strong> a required format, such as a
+table with fixed columns or a JSON object with named fields. This makes
+the output deterministic and easy to check.</li>
+<li><strong>Validation step:</strong> a required intermediate output,
+such as a list of evidence with locations, produced before any
+conclusion.</li>
+<li><strong>Harness:</strong> all of the above together: the designed
+environment the model works inside.</li>
+</ul>
+<p><strong>Part B. Comparison (5 min)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Conversational request</th>
+<th>System harness</th>
+<th>Structured output</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>What it controls</td>
+<td>The immediate task</td>
+<td>Role, scope, rules for every turn</td>
+<td>The shape of the answer</td>
+</tr>
+<tr class="even">
+<td>Strength</td>
+<td>Flexible, fast</td>
+<td>Consistency across many tasks</td>
+<td>Easy to compare and check</td>
+</tr>
+<tr class="odd">
+<td>What it cannot guarantee</td>
+<td>Consistency</td>
+<td>That the rules are followed</td>
+<td>That the content is true</td>
+</tr>
+<tr class="even">
+<td>Analogy</td>
+<td>Asking a research assistant a question</td>
+<td>A job description</td>
+<td>A standardized form</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part C. Connections (3 min)</strong></p>
+<ul>
+<li>Week 1's negative constraints are now one component among
+several.</li>
+<li>Week 2's position effects: tags and a fixed order (sources first,
+question last) are a way to manage context deliberately.</li>
+</ul>
+<h4 id="block-3-subtle-applied-lab--criteria-synthesis-25-minutes">Block
+3. Subtle Applied Lab &amp; Criteria Synthesis (25 minutes)</h4>
+<p><strong>Setup (2 min).</strong> Pairs. "All three students designed
+their instructions carefully. Find where the design itself caused the
+problem, or prevented one."</p>
+<h5 id="lab-handout-constructed-for-teaching">Lab handout (constructed
+for teaching)</h5>
+<p><strong>Case 1. The Rubric Grader</strong></p>
+<blockquote>
+<p>An education student is building a tool to give first-round feedback
+on peer essays in a writing seminar. Her system prompt:</p>
+<p><code>&lt;role&gt;</code> You are a writing tutor giving feedback on
+undergraduate argumentative essays. <code>&lt;/role&gt;</code>
+<code>&lt;rubric&gt;</code> Thesis clarity; use of evidence;
+counterargument; organization. Score each 1–4.
+<code>&lt;/rubric&gt;</code> <code>&lt;example&gt;</code> <em>(One full
+essay on school uniform policy that earned 4s across the rubric,
+followed by the ideal feedback.)</em> <code>&lt;/example&gt;</code>
+<code>&lt;rules&gt;</code> Be encouraging. Do not rewrite the student's
+sentences. <code>&lt;/rules&gt;</code></p>
+<p>She runs it on twelve essays. Feedback is consistent and well
+formatted. An essay that opens with a personal narrative and states its
+thesis in the third paragraph receives a 2 for thesis clarity and
+organization, with the comment "Consider stating your thesis in the
+first paragraph, as strong essays do." Her instructor considers it one
+of the strongest essays in the set.</p>
+</blockquote>
+<p><strong>Case 2. The Speech Coder</strong></p>
+<blockquote>
+<p>A political science student is classifying 30 legislative floor
+speeches on a farm bill by how they frame the issue. Her system prompt
+defines four frames (economic, moral, security, local identity) and
+requires this output for each speech:</p>
+<p><code>{"speech_id": "", "frame": "economic | moral | security | local identity", "supporting_quote": ""}</code></p>
+<p>All 30 outputs are valid and complete. Spot-checking, she finds that
+two "supporting quotes" are paraphrases presented as quotations, and
+that a procedural speech about amendment timing has been coded
+"economic."</p>
+</blockquote>
+<p><strong>Case 3. The Provenance Gate</strong></p>
+<blockquote>
+<p>An art history student is reconstructing the ownership history of a
+19th-century landscape painting from scanned auction catalogs and dealer
+records. Her system prompt says:</p>
+<p><code>&lt;sources&gt;</code> <em>(catalog and letter excerpts, each
+labeled with an ID and page)</em> <code>&lt;/sources&gt;</code>
+<code>&lt;step_1&gt;</code> For each ownership change, list the source
+ID and page. If no source supports a date, write NOT FOUND. Do not
+infer. <code>&lt;/step_1&gt;</code> <code>&lt;step_2&gt;</code> Only
+after step 1, produce a timeline. Any period without a source appears as
+a GAP row. <code>&lt;/step_2&gt;</code> <code>&lt;example&gt;</code>
+<em>(A short worked example from a different painting, including one GAP
+row.)</em> <code>&lt;/example&gt;</code></p>
+<p>The output shows a GAP from 1938 to 1946. She checks two of the cited
+pages herself.</p>
+</blockquote>
+<h5 id="pair-discussion-13-min">Pair discussion (13 min)</h5>
+<ol type="1">
+<li><strong>Case 1:</strong> Where did the scoring standard actually
+come from? What would you change in the prompt?</li>
+<li><strong>Case 2:</strong> The output passed every format check. What
+did the format fail to guarantee, and what in the design pushed the
+model to code the procedural speech as "economic"?</li>
+<li><strong>Case 3:</strong> What makes this design different from Cases
+1 and 2? Why is the gap the most valuable line in the output?</li>
+</ol>
+<h5
+id="whole-class-synthesis-harness-design-checklist-10-min">Whole-class
+synthesis: Harness Design Checklist (10 min)</h5>
+<ol type="1">
+<li><strong>Separate instructions from material:</strong> tag what is a
+rule and what is a source.</li>
+<li><strong>Examples illustrate, they don't define:</strong> vary
+examples and say what not to copy.</li>
+<li><strong>Every schema needs an exit:</strong> include "none,"
+"unclear" or "not found."</li>
+<li><strong>Evidence before verdict:</strong> require the evidence step
+first, and check it yourself.</li>
+</ol>
+<h4 id="block-4-exit-ticket--week-4-bridge-10-minutes">Block 4. Exit
+Ticket &amp; Week 4 Bridge (10 minutes)</h4>
+<p><strong>Exit ticket (7 min).</strong> For one real task, write a
+three-line harness:</p>
+<ol type="1">
+<li><strong>Role and boundaries:</strong> what the model is and is not
+doing.</li>
+<li><strong>Output format with an exit:</strong> the fields, including a
+"not found" option.</li>
+<li><strong>Validation and your check:</strong> what evidence it must
+show first, and what you will check by hand.</li>
+</ol>
+<p><strong>Bridge (3 min).</strong> Next week we move from how
+instructions are written to where the model runs: open-weights models
+and local computing.</p>
+</body></html>

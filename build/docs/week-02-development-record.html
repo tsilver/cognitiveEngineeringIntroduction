@@ -1,0 +1,446 @@
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1 id="week-2-development-record">Week 2 Development Record</h1>
+<p>Full record of how the Week 2 lesson was produced: the filled
+generation prompt, the research notes, the audit prompt, the audit
+findings and the first draft. The final lesson is in the Week 02 Lesson
+Plan document.</p>
+<h2 id="1-generation-prompt-turn-1">1. Generation prompt (Turn 1)</h2>
+<p>You are designing a 60-minute university lesson plan for the liberal
+arts course "Cognitive Engineering I: AI, Inquiry, and Critical Thinking
+for the Liberal Arts."</p>
+<h4 id="reference-attachments">Reference Attachments</h4>
+<ol type="1">
+<li>Attached Syllabus: Use this for the 12-week sequence, prerequisite
+boundaries, and overarching course themes.</li>
+<li>Attached Week 1 Guide ("Beyond the Oracle"): Match this exact
+formatting, tone, depth, pacing structure, and pedagogical rigor.</li>
+</ol>
+<h4 id="required-lesson-design-methodology">Required Lesson Design
+Methodology</h4>
+<p>(As in the template: four blocks of 10/15/25/10 minutes; pedagogical
+rules; sourcing and constructed-artifact rules added in
+2026-draft-1.)</p>
+<h4 id="continuity-log-prior-weeks">Continuity Log (Prior Weeks)</h4>
+<ul>
+<li><strong>Incoming Bridge from Last Week:</strong> Why did the chatbot
+invent a causal link between crop failures and print culture that the
+student never asked for? (Week 1 promised: tokens, probabilistic
+next-token prediction, attention mechanisms and context windows, to
+explain why models favor smooth statistical continuations over logical
+fidelity.)</li>
+<li><strong>Prior Checklists Established:</strong> Week 1, Computation
+vs. Human Judgment Checklist: Accountability; Productive Friction;
+Conflict vs. Structure; Negative Constraints.</li>
+<li><strong>Case Topics Already Used (Do Not Repeat):</strong>
+Sophocles' Antigone; causes of the 1848 revolutions; competing
+definitions of liberty in primary sources.</li>
+</ul>
+<h4 id="target-session-specification">Target Session Specification</h4>
+<ul>
+<li><strong>Week &amp; Title:</strong> Week 2: Model Mechanics, Context
+Economics &amp; Inference Scaling</li>
+<li><strong>Syllabus Focus:</strong> Tokens, probabilistic next-token
+prediction, attention mechanisms, and context window dynamics.</li>
+<li><strong>Session Goals:</strong>
+<ul>
+<li>Understand the relationship between prompt token density, context
+degradation, and output reliability.</li>
+<li>Compare test-time compute (extended chain-of-thought reasoning) with
+pre-training scale.</li>
+</ul></li>
+<li><strong>Prerequisite boundary:</strong> Do not require system
+prompts, tagged or structured instructions, or output schemas (Week 3),
+open-weights or local models (Week 4), agents (Weeks 5–6) or energy
+accounting (Week 7).</li>
+</ul>
+<p>Generate the complete Session Title Options, 4-Row Overview Table,
+and Detailed Instructor Guide.</p>
+<h2 id="2-research-notes">2. Research notes</h2>
+<h2 id="week-2-research-notes">Week 2 research notes</h2>
+<h3 id="position-effects-in-long-contexts-lost-in-the-middle">Position
+effects in long contexts ("lost in the middle")</h3>
+<p>Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M.,
+Petroni, F., and Liang, P. "Lost in the Middle: How Language Models Use
+Long Contexts." <em>Transactions of the Association for Computational
+Linguistics</em> 12 (2024): 157–173. arXiv:2307.03172.</p>
+<ul>
+<li>Tested multi-document question answering and key-value
+retrieval.</li>
+<li>Performance was often highest when the relevant information sat at
+the beginning or end of the input, and dropped when it sat in the
+middle, including for models built for long contexts.</li>
+<li>Performance also fell as the total context grew longer.</li>
+<li>Secondary write-ups note the parallel with the primacy and recency
+effects in human serial-recall research. Useful as an analogy in class,
+with the caveat that the mechanisms differ.</li>
+</ul>
+<h3 id="context-rot">Context rot</h3>
+<p>Hong, K., Troynikov, A., and Huber, J. "Context Rot: How Increasing
+Input Tokens Impacts LLM Performance." Chroma technical report, July
+2025. <a
+href="https://research.trychroma.com/context-rot">https://research.trychroma.com/context-rot</a></p>
+<ul>
+<li>Evaluated 18 models, including GPT-4.1, Claude 4, Gemini 2.5 and
+Qwen3.</li>
+<li>Reliability declined non-uniformly as input length grew, even on
+simple tasks (needle-in-a-haystack variants, repeated-word copying, long
+conversation QA).</li>
+<li>Lower semantic similarity between the question and the
+answer-bearing passage, and the presence of distractors, made
+degradation worse.</li>
+<li>The report documents the pattern but does not settle the
+mechanism.</li>
+</ul>
+<h3 id="test-time-compute-and-pretraining-scale">Test-time compute and
+pretraining scale</h3>
+<p>Roberts, N., et al. "Test-Time Scaling Makes Overtraining
+Compute-Optimal." arXiv:2604.01411, April 2026; accepted to COLM
+2026.</p>
+<ul>
+<li>Pretraining scaling laws (Kaplan et al. 2020; Hoffmann et al. 2022,
+"Chinchilla") say how to split a training budget between model size and
+data; test-time scaling work (Snell et al. 2024; Brown et al. 2025) says
+how to spend compute at answer time, for example by sampling several
+attempts.</li>
+<li>The paper argues the two are coupled: when inference cost is
+counted, the best choice shifts toward smaller models trained on far
+more data.</li>
+<li>For this course the point is conceptual: answer-time reasoning is a
+separate budget from what training put into the model, and the two trade
+off.</li>
+</ul>
+<h3
+id="used-only-as-instructor-background-not-stated-as-fact-to-students">Used
+only as instructor background (not stated as fact to students)</h3>
+<ul>
+<li>Rule of thumb that one English token is roughly three-quarters of a
+word; rarer words, names, archaic spellings and many non-English scripts
+split into more tokens. Presented as approximate and
+tokenizer-dependent.</li>
+</ul>
+<h2 id="3-audit-prompt-turn-2">3. Audit prompt (Turn 2)</h2>
+<p>Critique this draft for 60-minute pacing realism, prerequisite leaks
+from future weeks, liberal arts depth, and any overly obvious lab
+examples. Then output the revised, final Instructor Guide.</p>
+<h2 id="4-audit-findings">4. Audit findings</h2>
+<h2 id="week-2-stress-test-audit-of-draft-v1">Week 2 stress-test audit
+of draft v1</h2>
+<h3 id="pacing-realism">Pacing realism</h3>
+<ol type="1">
+<li><strong>Block 2 is overloaded.</strong> v1 introduces seven ideas in
+15 minutes (tokens, prediction, temperature, attention, context window,
+degradation, two kinds of scale) plus a five-row, three-column table.
+Temperature is not needed for any lab case. <strong>Fix:</strong> cut
+temperature; reduce the table to four rows; give each part an explicit
+minute budget and one board demonstration.</li>
+<li><strong>Block 3 has no debrief plan.</strong> Week 1 splits the
+synthesis into a 5-minute case debrief and 5 minutes of checklist
+building, with listening cues. v1 jumps straight to a finished
+checklist. <strong>Fix:</strong> add the 5/5 split, an instructor key
+and "listen for" notes for each case.</li>
+<li><strong>Reading load is uneven.</strong> Case 3 is twice the length
+of Cases 1 and 2. <strong>Fix:</strong> tighten Case 3 to the decisions
+that matter and move narrative detail to the instructor key.</li>
+</ol>
+<h3 id="prerequisite-leaks">Prerequisite leaks</h3>
+<ol start="4" type="1">
+<li><strong>Case 3 edges into Week 3.</strong> Asking for numbered
+premises with a source sentence for each is a structured-output request,
+which Week 3 teaches formally. Week 1's Case 3 already asked for a
+table, so a conversational version is acceptable, but the lesson should
+not present it as a technique. <strong>Fix:</strong> keep the request in
+plain conversational form and use the bridge to name structured
+instructions as next week's subject.</li>
+<li><strong>"Extended reasoning mode" assumes a specific product
+feature.</strong> Not every student will have access to one.
+<strong>Fix:</strong> describe it generically ("a setting that lets the
+model reason at length before answering") and allow "no AI" as an
+exit-ticket answer.</li>
+</ol>
+<h3 id="liberal-arts-depth">Liberal arts depth</h3>
+<ol start="6" type="1">
+<li><strong>No reconciliation with Week 1 vocabulary.</strong> Week 1's
+Conflict vs. Structure criterion says organizing bounded text is a good
+use of computation. Case 1 shows that a bound of 120 pages is not much
+of a bound. <strong>Fix:</strong> add an explicit reconciliation in
+Block 2: Week 2 refines "bounded" to mean bounded in size and position,
+not just in topic.</li>
+<li><strong>A cross-disciplinary connection is missing.</strong> The
+position effect in long contexts resembles the primacy and recency
+effects in human serial-recall research, which psychology and education
+students will know. <strong>Fix:</strong> add it as an analogy, with a
+caveat that the mechanisms differ.</li>
+<li><strong>The historical setting of Case 2 is inaccurate.</strong>
+Quaker settlement in what became Clinton County, Ohio, dates from the
+early 1800s, after statehood, not the 1790s. <strong>Fix:</strong>
+redate the constructed letter to the 1810s and keep it labeled as
+constructed.</li>
+</ol>
+<h3 id="overly-obvious-examples">Overly obvious examples</h3>
+<ol start="9" type="1">
+<li><strong>Case 3 makes extended reasoning look like a fix.</strong> In
+v1 the extended answer simply wins. That teaches the opposite of the
+checklist's fourth point. <strong>Fix:</strong> the extended answer
+catches the equivocation but also cites the wrong sentence for one
+premise, which the student finds only by checking the text.</li>
+<li><strong>Case 2's name change is the only error.</strong> One
+substitution is easy to spot once you look for it. <strong>Fix:</strong>
+keep the name change and add two quieter shifts ("are minded to"
+becoming "intend to", and the place name "Center" becoming "the
+Center"), so pairs have to read closely.</li>
+</ol>
+<h3 id="bridge">Bridge</h3>
+<ol start="11" type="1">
+<li><strong>The bridge is generic.</strong> It should come from an
+unresolved problem in today's lab. <strong>Fix:</strong> close on Case
+1: the student could not see which transcripts the model had actually
+checked. What if the instructions required the model to show that before
+answering?</li>
+</ol>
+<h2 id="5-first-draft-v1">5. First draft (v1)</h2>
+<h2
+id="week-2-under-the-hood-tokens-context-economics--inference-scaling">Week
+2: Under the Hood: Tokens, Context Economics &amp; Inference
+Scaling</h2>
+<h3 id="session-title-options">Session title options</h3>
+<p><strong>Primary (syllabus):</strong> Under the Hood: Tokens, Context
+Economics &amp; Inference Scaling</p>
+<p><strong>Alternatives:</strong></p>
+<ul>
+<li>Seminar: What the Model Actually Reads</li>
+<li>LMS module: Week 2: Model Mechanics and Context Economics</li>
+<li>Discussion-led: More Pages, Worse Answers? The Economics of
+Context</li>
+<li>Short form: The Probable and the Particular</li>
+</ul>
+<h3 id="session-overview-60-minutes">Session overview (60 minutes)</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Duration</th>
+<th>Block</th>
+<th>Core activity and pedagogical focus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0:00–0:10</td>
+<td>10 min</td>
+<td>1. Continuity, Framing &amp; Norms</td>
+<td>Revisit the Week 1 false causal chain; frame today as explaining it
+mechanically</td>
+</tr>
+<tr class="even">
+<td>0:10–0:25</td>
+<td>15 min</td>
+<td>2. Conceptual Framing</td>
+<td>Tokens, next-token prediction, temperature, attention, context
+windows, context degradation, and pretraining scale vs. test-time
+reasoning</td>
+</tr>
+<tr class="odd">
+<td>0:25–0:50</td>
+<td>25 min</td>
+<td>3. Subtle Applied Lab &amp; Synthesis</td>
+<td>Pair critique of three workflows (15 min), then a Context Economy
+Checklist (10 min)</td>
+</tr>
+<tr class="even">
+<td>0:50–1:00</td>
+<td>10 min</td>
+<td>4. Exit Ticket &amp; Bridge</td>
+<td>Context budget for a real reading task; preview Week 3
+interfaces</td>
+</tr>
+</tbody>
+</table>
+<h3 id="detailed-instructor-guide">Detailed instructor guide</h3>
+<h4 id="block-1-continuity-framing--norms-10-minutes">Block 1.
+Continuity, Framing &amp; Norms (10 minutes)</h4>
+<p><strong>Objective:</strong> Turn last week's puzzle into today's
+question, and set a stance of curiosity about mechanism rather than
+blame.</p>
+<ul>
+<li>Put the Week 1 question on the board: why did the chatbot invent a
+causal link between crop failures and print culture? Take three or four
+student hypotheses (5 min).</li>
+<li>Explain that today answers the question at the level of mechanism:
+the model was continuing text in the most statistically plausible way,
+and plausible historical prose links causes together (3 min).</li>
+<li>Situate the week: Weeks 1–3 build the foundations; Week 1 asked who
+should do the thinking, Week 2 asks what the machine is doing when it
+"reads," and Week 3 asks how to design instructions around that (2
+min).</li>
+</ul>
+<h4
+id="block-2-conceptual-framing-from-tokens-to-thinking-time-15-minutes">Block
+2. Conceptual Framing: From Tokens to Thinking Time (15 minutes)</h4>
+<p><strong>Objective:</strong> Give students a working mental model of
+how a language model processes input and produces output, enough to
+predict where it fails.</p>
+<p><strong>Part A. Tokens and prediction (5 min)</strong></p>
+<ul>
+<li>A <strong>token</strong> is a chunk of text, often part of a word.
+Common words are one token; rare names, archaic spellings and long
+technical words split into several.</li>
+<li>The model generates one token at a time by computing a probability
+for every possible next token and choosing among the likely ones.
+<strong>Temperature</strong> controls how adventurous that choice
+is.</li>
+<li>Consequence: the model is pulled toward what usually comes next.
+Common names, familiar phrasings and conventional arguments are more
+probable than rare ones.</li>
+</ul>
+<p><strong>Part B. Attention and the context window (5 min)</strong></p>
+<ul>
+<li><strong>Attention</strong> is how the model weighs every earlier
+token when predicting the next one. It does not weigh them equally.</li>
+<li>The <strong>context window</strong> is everything the model can see
+at once: your prompt, any pasted documents, and the conversation so
+far.</li>
+<li><strong>Context degradation:</strong> research shows models use
+information at the start and end of long inputs better than information
+in the middle (Liu et al., "Lost in the Middle," 2024), and that
+reliability falls as inputs get longer even on simple tasks (Chroma,
+"Context Rot," 2025).</li>
+</ul>
+<p><strong>Part C. Two kinds of scale (5 min)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Pretraining scale</th>
+<th>Test-time reasoning</th>
+<th>The context you supply</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>What it is</td>
+<td>Patterns learned from training text before you ever use the
+model</td>
+<td>Extra steps the model generates while answering, before the final
+answer</td>
+<td>The documents and instructions in the window right now</td>
+</tr>
+<tr class="even">
+<td>What it improves</td>
+<td>Breadth of knowledge, fluency, general competence</td>
+<td>Multi-step logic, checking, planning</td>
+<td>Grounding in specific sources</td>
+</tr>
+<tr class="odd">
+<td>What it cannot fix</td>
+<td>Gaps or errors in training data; anything after the cutoff</td>
+<td>Missing facts; a flawed premise</td>
+<td>Material it attends to poorly; material you left out</td>
+</tr>
+<tr class="even">
+<td>Who controls it</td>
+<td>The developer</td>
+<td>Partly the user (choosing a reasoning mode)</td>
+<td>The user</td>
+</tr>
+<tr class="odd">
+<td>Liberal arts analogy</td>
+<td>A scholar's education</td>
+<td>Time spent deliberating over a problem</td>
+<td>The books open on the desk</td>
+</tr>
+</tbody>
+</table>
+<h4 id="block-3-subtle-applied-lab--criteria-synthesis-25-minutes">Block
+3. Subtle Applied Lab &amp; Criteria Synthesis (25 minutes)</h4>
+<p><strong>Setup (2 min).</strong> Pairs. Tell students: "Each of these
+students did something reasonable. Use today's mechanics to explain what
+the model was actually doing."</p>
+<h5 id="lab-handout-constructed-for-teaching">Lab handout (constructed
+for teaching)</h5>
+<p><strong>Case 1. The Whole Archive</strong></p>
+<blockquote>
+<p>A sociology student has 40 interview transcripts (about 120 pages)
+from a community oral history project on a factory closure. She pastes
+all of them into one message.</p>
+<p><strong>Student:</strong> Which interviewees talk about the union,
+and what do they say?</p>
+<p><strong>Chatbot:</strong> Nine interviewees discuss the union: (lists
+nine names with a one-sentence summary each). Overall, interviewees
+describe the union as having been weakened well before the closure.</p>
+<p>Later, while coding by hand, the student finds four more interviewees
+who discuss the union at length. All four are in transcripts 14–27. Two
+of them describe the union as strong until the final year.</p>
+</blockquote>
+<p><strong>Case 2. The Modernized Letter</strong></p>
+<blockquote>
+<p>A history student is transcribing a 1790s letter from a Quaker
+merchant in the Ohio Valley (constructed for this lab).</p>
+<p><strong>Student:</strong> Modernize the spelling in this passage
+only. Do not change any names or meaning.</p>
+<p><strong>Original:</strong> "Friend Eli Hollingshead hath return'd
+from the Meeting at Center, and sayeth the Brethren are minded to send
+an hundred weight of salt to the families at Todd's Fork ere the
+frost."</p>
+<p><strong>Chatbot:</strong> "Friend Eli Hollingsworth has returned from
+the meeting at the Center, and says the brethren intend to send a
+hundredweight of salt to the families at Todd's Fork before the
+frost."</p>
+</blockquote>
+<p><strong>Case 3. The Deliberate Reader</strong></p>
+<blockquote>
+<p>A philosophy student is evaluating an argument in Hume's <em>Enquiry
+Concerning Human Understanding</em>, Section IV.</p>
+<p>She pastes only Section IV, Part II (about 2,000 words) rather than
+the whole book. She puts her question at the end of the message, after
+the text: "Reconstruct the argument as numbered premises and a
+conclusion. For each premise, give the sentence it comes from. Then
+identify the premise you think is weakest and explain why." She turns on
+the extended reasoning mode for this question. For a separate task,
+formatting her bibliography, she uses the fast default mode.</p>
+<p>She compares the two reconstructions the fast and extended modes
+give. The extended one catches that "experience" is used in two senses;
+she checks this against the text herself before using it.</p>
+</blockquote>
+<h5 id="pair-discussion-13-min">Pair discussion (13 min)</h5>
+<ol type="1">
+<li><strong>Case 1:</strong> The model saw all 40 transcripts. Why did
+it miss four? What does the location of the missed interviews
+suggest?</li>
+<li><strong>Case 2:</strong> The student told the model not to change
+names. Why did it change "Hollingshead" and add "the" before "Center"?
+Why might this be harder to catch than a misspelling?</li>
+<li><strong>Case 3:</strong> What three decisions did the student make
+about context and reasoning time? Which one would you be most likely to
+skip?</li>
+</ol>
+<h5
+id="whole-class-synthesis-context-economy-checklist-10-min">Whole-class
+synthesis: Context Economy Checklist (10 min)</h5>
+<ol type="1">
+<li><strong>Relevance over volume:</strong> Include only the material
+the question needs.</li>
+<li><strong>Position:</strong> Put the question where the model will
+weigh it, and do not bury key material in the middle.</li>
+<li><strong>The probable vs. the particular:</strong> Verify rare names,
+dates, places and terms; the model is pulled toward familiar
+versions.</li>
+<li><strong>Deliberation matched to task:</strong> Use extended
+reasoning for multi-step logic, not for fact recall, and treat a longer
+answer as a draft, not proof.</li>
+</ol>
+<h4 id="block-4-exit-ticket--week-3-bridge-10-minutes">Block 4. Exit
+Ticket &amp; Week 3 Bridge (10 minutes)</h4>
+<p><strong>Exit ticket (7 min).</strong> Choose one reading set you will
+work with this week.</p>
+<ol type="1">
+<li><strong>Context budget:</strong> What will you include and leave out
+if you use AI on it?</li>
+<li><strong>Probability hazard:</strong> Which names, dates or terms
+would you verify by hand?</li>
+<li><strong>Deliberation choice:</strong> Fast or extended reasoning,
+and why?</li>
+</ol>
+<p><strong>Bridge (3 min).</strong> In Cases 1 and 2 the students wrote
+ordinary conversational requests. Next week: interfaces. How can you
+design instructions that force the model to show what it used before it
+answers?</p>
+</body></html>

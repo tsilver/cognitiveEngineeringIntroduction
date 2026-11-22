@@ -1,0 +1,214 @@
+Cognitive Engineering I: AI, Inquiry, and
+Critical Thinking for the Liberal Arts
+The foundation in Cognitive Engineering establishes critical discipline: moving students away
+from treating AI as an oracle or basic chatbot toward treating it as a task-proportional cognitive
+partner [1, 6].
+However, looking at the syllabus through the lens of recent shifts, several structural gaps
+emerge:
+
+      1.​ From Prompting to Delegation: The existing Weeks 3 and 6 treat prompting and
+          agentic workflows primarily as interface constraints and tool-calling scripts [3–4, 7].
+          Today's frontier landscape is defined by always-on, background-delegated agents
+          (e.g., Meta’s Muse, OpenAI’s Dots, and xAI’s Grok Bot) operating with persistent
+          memory, multi-app orchestration, and separate execution sandboxes.
+      2.​ From Static Outputs to Recursive Self-Improvement: Week 8 covers hallucinations
+          and drift [5], but modern agent architectures increasingly rely on self-improving
+          feedback loops (reflection, automated critic sub-agents, and RLAIF). These loops offer
+          self-correction but introduce failure modes like compounding errors and reward hacking.
+      3.​ The Dual Paradigms of AI (US Frontier AGI vs. Chinese Industrial AI): Week 4 and
+          Week 7 address Frontier vs. Open-Source and Green AI [4–5], but overlook the
+          geopolitical divergence in AI philosophy: the US private-capital pursuit of general
+          frontier intelligence / AGI moonshots versus China’s state-guided strategy prioritizing
+          Industrial AI, physical infrastructure, robotics, and open-weights distillation.
+      4.​ Agentic Ethics & Identity: Weeks 9 and 10 cover data governance and bias [5], but the
+          rise of autonomous delegation introduces questions of agent identity and
+          authorization (e.g., Proof of Human, delegated purchasing, liability for unintended agent
+          actions, and macro labor displacement).
+
+
+Proposed 12-Week Course Sequence & Session Goals
+Here is a revised, modern sequence integrating these concepts directly into the Cognitive
+Engineering framework:
+
+  None‎
+  ┌─────────────────────────────────────────────────────────────────
+  ───────┐
+  │ MODULE 1: Foundations of Cognitive Engineering & Model Mechanics
+  │
+  │ Weeks 1–3: Human vs. Machine Cognition, Frontier Engines,
+  Interfaces          │
+  ├─────────────────────────────────────────────────────────────────
+  ───────┤
+  │ MODULE 2: Architectures of Autonomy & Self-Correction
+  │
+  │ Weeks 4–6: Open Weights, Persistent Agents (Muse/Dots/Grok),
+  Loops         │
+  ├─────────────────────────────────────────────────────────────────
+  ───────┤
+  │ MODULE 3: Macro Paradigms: AGI, Industrial AI & Geopolitics
+  │
+  │ Weeks 7–8: Compute Proportionality, US AGI vs. Chinese Industrial
+  AI     │
+  ├─────────────────────────────────────────────────────────────────
+  ───────┤
+  │ MODULE 4: Governance, Auditing & Agentic Responsibility
+  │
+  │ Weeks 9–10: Failure Compounding, Identity/Proof-of-Human, Ethics
+  │
+  ├─────────────────────────────────────────────────────────────────
+  ───────┤
+  │ MODULE 5: Applied Synthesis & Evaluation
+  │
+  │ Weeks 11–12: Deliberate System Design, Portfolio Defense
+  │
+  └─────────────────────────────────────────────────────────────────
+  ───────┘
+
+
+Week 1: Introduction to Cognitive Engineering & Human-AI Complementarity
+
+      ●​ Syllabus Focus: Defining Cognitive Engineering; distinguishing biological cognition from
+         statistical token generation [1, 3, 6].
+      ●​ Session Goals:
+             ○​ Define algorithmic proportionality and formulate criteria for when tasks require
+                  computation vs. human judgment [6].
+             ○​ Audit basic chatbot interactions to expose passive user reliance versus
+                  intentional tool engineering [1].
+
+Week 2: Model Mechanics, Context Economics & Inference Scaling
+   ●​ Syllabus Focus: Tokens, probabilistic next-token prediction, attention mechanisms, and
+      context window dynamics [3, 7].
+   ●​ Session Goals:
+         ○​ Understand the relationship between prompt token density, context degradation,
+             and output reliability [3, 7].
+         ○​ Compare test-time compute (extended chain-of-thought reasoning) with pre-
+             training scale.
+
+Week 3: Interface Design: From Prompt Engineering to System Harnesses
+
+   ●​ Syllabus Focus: System prompts, few-shot examples, deterministic constraints, and
+      structured schema outputs [4, 7].
+   ●​ Session Goals:
+          ○​ Build deterministic system prompts using XML/JSON tagging to control model
+              output structures [4, 7].
+          ○​ Implement guardrails that force models to show intermediate validation before
+              returning final outputs.
+
+Week 4: The Open-Weights Revolution & Local Infrastructure
+
+   ●​ Syllabus Focus: Closed commercial frontier models vs. open-weights architectures;
+      cloud APIs vs. local edge execution [4, 8].
+   ●​ Session Goals:
+          ○​ Evaluate latency, token costs, security, and hardware constraints of running
+             models locally vs. cloud endpoints [4, 8].
+          ○​ Understand model distillation: how small open models replicate frontier reasoning
+             for domain-specific deployment.
+
+Week 5: Autonomous Background Agents: Muse, Dots, and Grok Bot
+
+   ●​ Syllabus Focus: Evolution from single-turn chat assistants to always-on, persistent
+      cloud agents.
+   ●​ Session Goals:
+          ○​ Deconstruct the architectures of modern autonomous agents:
+                 ■​ Meta Muse: Personal life-admin tasks (travel, purchases) backed by hard
+                    external approval boundaries.
+                 ■​ OpenAI Dots: Always-on cloud workers triggering on events across
+                    thousands of third-party APIs.
+                 ■​ xAI Grok Bot: Multi-agent developer teammates executing complex
+                    codebases and real-time reasoning.
+          ○​ Analyze permission models: autonomous execution vs. mandatory human-in-the-
+             loop approvals.
+
+Week 6: Self-Improving Feedback Loops & Agentic Orchestration
+   ●​ Syllabus Focus: Multi-step agent planning, tool calling, execution environments, and
+      recursive self-reflection [4, 7].
+   ●​ Session Goals:
+         ○​ Diagram recursive feedback loops: Generator → Critic → Refiner (e.g., self-
+              correcting code execution).
+         ○​ Identify points where self-improving loops destabilize, enter circular
+              hallucinations, or compound initial errors.
+
+Week 7: Algorithmic Proportionality & "Green AI"
+
+   ●​ Syllabus Focus: Matching task difficulty to model size; energy footprints and Software
+      Carbon Intensity [4–5, 9].
+   ●​ Session Goals:
+         ○​ Contrast "Red AI" (brute-force parameter scaling) with "Green AI" (compact,
+             efficient models) [2, 5, 9].
+         ○​ Measure token carbon efficiency and calculate the environmental trade-offs of
+             continuous background agent loops.
+
+Week 8: Macro Paradigms: US AGI Moonshots vs. Chinese Industrial AI
+
+   ●​ Syllabus Focus: Geopolitical strategies and philosophical divergences in artificial
+      intelligence.
+   ●​ Session Goals:
+          ○​ Contrast the US Silicon Valley paradigm (venture-backed pursuit of artificial
+               general intelligence, benchmark dominance, and digital-first knowledge work)
+               with the Chinese strategic paradigm (state-backed Industrial AI, real-economy
+               manufacturing integration, robotics, and hardware resilience).
+          ○​ Debate whether technological leadership is defined by frontier benchmark
+               records or industrial adoption density.
+
+Week 9: Agentic Failure Modes, Drift & Compounding Vulnerabilities
+
+   ●​ Syllabus Focus: Hallucinations, stochastic drift, and cascading failure states in
+      autonomous workflows [3, 5].
+   ●​ Session Goals:
+         ○​ Audit execution traces of multi-step autonomous workflows to isolate root-cause
+             errors [5].
+         ○​ Design containment strategies for automated drift when agents communicate in
+             multi-agent environments.
+
+Week 10: Governance, Agent Identity & Societal Implications
+
+   ●​ Syllabus Focus: Data sovereignty, training consent, labor disruption, and agent
+      verification [5, 9].
+   ●​ Session Goals:
+          ○​ Analyze identity verification challenges for autonomous agents (e.g., Proof of
+             Human, agent attribution on the open web).
+          ○​ Evaluate the macroeconomic impact of agentic automation across knowledge
+             sectors, examining Jevons Paradox in cognitive work [2, 5].
+
+Week 11: Designing a Deliberate Cognitive Engineering Workflow
+
+   ●​ Syllabus Focus: Synthesizing tool selection, privacy safeguards, and proportional
+      compute into a unified workflow [1, 5–6].
+   ●​ Session Goals:
+         ○​ Construct an end-to-end research or analytical workflow that explicitly balances
+             local vs. cloud tools, autonomous agents, and human checkpoints [1, 4–5].
+         ○​ Document failure modes and establish an auditing rubric for personal AI systems
+             [1, 3].
+
+Week 12: Capstone Portfolio Defense & Future Horizons
+
+   ●​ Syllabus Focus: Evaluating student-engineered AI toolkits and forecasting capability
+      timelines [1, 6].
+   ●​ Session Goals:
+          ○​ Defend the personal "Deliberate AI Toolkit," demonstrating task-proportionality
+              and ethical containment [1].
+          ○​ Assess emerging capability horizons (5- to 10-year timelines) and outline
+              strategies for maintaining human cognitive agency.
+
+
+Research Summary
+To support the addition of these topics, recent research was conducted on personal agents,
+recursive architectures, and geopolitical AI strategies:
+Always-on personal agents (Meta's Muse, OpenAI's Dots, and xAI's Grok Bot) have shifted AI
+interaction from reactive prompting to background task delegation, sparking new debates
+around authorization and "Proof of Human" web protocols. In parallel, global strategies are
+diverging sharply: the US ecosystem continues to concentrate capital on general-purpose
+frontier models and AGI research, whereas Chinese industrial policy focuses on domain-
+embedded Industrial AI, supply chain optimization, and compute resilience via open-weights
+distillation.
+Key themes identified:
+
+   1.​ Delegation over conversation: Multi-app agents require strict external policy engines
+       rather than conversational safety alignment alone.
+   2.​ Recursive vulnerability: Self-improving feedback loops enhance reasoning but require
+       guardrails against cascading drift.
+   3.​ The AGI vs. Industrial AI split: Strategic divergence between general intelligence
+       moonshots and physical economy integration.
+The curated research report and primary sources are organized in the card below for your
+review.
+

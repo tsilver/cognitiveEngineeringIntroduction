@@ -1,0 +1,233 @@
+{
+  "note": "Google Drive copies generated from this repository. The repository is the source of truth; Drive files are regenerated, not edited back into the repo.",
+  "baseFolder": {
+    "title": "Wilmington Honors Course - AI Inquiry",
+    "id": "1q-pdGg6OBrTNphQzyQA1j6Mw20xKOyWb"
+  },
+  "folders": {
+    "00 Course Planning": "1_p8kUWSb5AuNInkdnRZac0zJoCYoTy_j",
+    "01 Module 1 – Foundations (Weeks 1–3)": "1bRWwN-07QeOUFx48KWuwojMW8M20MzFk",
+    "02 Module 2 – Autonomy & Self-Correction (Weeks 4–6)": "1eKisKxtT2jafWlZ4kHO7KytnDjgKnSBc",
+    "03 Module 3 – Macro Paradigms (Weeks 7–8)": "1h16a8eiBTAMv9x4E6e68kf6xMWsskJje",
+    "04 Module 4 – Governance (Weeks 9–10)": "14pBjfFhI8YbwyySMKu7q7zkJmP1Hkgln",
+    "05 Module 5 – Synthesis (Weeks 11–12)": "1aRHuOZGT47_LyIZ3251W4Gtb791VfTvY",
+    "06 Product Source (Claude Code)": "1AbSZxsN_ymTVSkJusiuf6F_pjjk66q2S"
+  },
+  "files": [
+    {
+      "source": "content/syllabus.md",
+      "type": "doc",
+      "id": "1OKI3GLY520yFy1Cny4Ps6vCCpmEjj8RB7jv0LAv90ZA"
+    },
+    {
+      "source": "content/methodology.md",
+      "type": "doc",
+      "id": "1uGcjBGgevCQ_rqFWDJz2YFtO8fltCVt757XI8Kqo5Io"
+    },
+    {
+      "source": "content/continuity-log.json",
+      "type": "doc",
+      "id": "1tioDRhvXKBGbWByrB5s2vLZUnytolvYV-Zyapwvc9W4",
+      "superseded": true
+    },
+    {
+      "source": "content/sources.json",
+      "type": "doc",
+      "id": "13Mhp85LcRAPibyMBE76ZdxD70W1nb_xHbKAKOP7-ix8",
+      "superseded": true
+    },
+    {
+      "source": "content/provenance/instructions-log.md",
+      "type": "doc",
+      "id": "1zorA58j1hBo3aNU1giSF9lvZJyCoFwQjDY0KSi8R_EI"
+    },
+    {
+      "source": "content/weeks/week-01/lesson.md",
+      "type": "doc",
+      "id": "1IDCzUR4IUnECmwoHeZUzj5cdD-Xqx8VDT1vIFlWo9i8"
+    },
+    {
+      "source": "content/weeks/week-01/slides.json",
+      "type": "slides",
+      "id": "1hj-BRQXFGaiS7BUUq3L-lYOcLZjmjZhh4XNZKC0Pv9g"
+    },
+    {
+      "source": "content/weeks/week-02/lesson.md",
+      "type": "doc",
+      "id": "1PQE0aQIffmoq_OiLRAkXjFcpBFWu7Rgog-brlU5F_lU"
+    },
+    {
+      "source": "content/weeks/week-02 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1ZVW4SLVVdKBXBaDDGeZkCp7fyK3mvHBOd7dQ__lULgU"
+    },
+    {
+      "source": "content/weeks/week-02/slides.json",
+      "type": "slides",
+      "id": "1_O0r-hiolR5CHkCNHmg9MIA6Hgul8H7Y5_7B_t8Mdhw"
+    },
+    {
+      "source": "content/weeks/week-03/lesson.md",
+      "type": "doc",
+      "id": "18v4IfGJFOLMLm5xzdNvLFb0g2CpfEyn6wABqCy2n8HM"
+    },
+    {
+      "source": "content/weeks/week-03 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1dOGii1l6JcHtGnW6emRSn5Bhq8977psIxG6MErsuCAA"
+    },
+    {
+      "source": "content/weeks/week-03/slides.json",
+      "type": "slides",
+      "id": "1OQh1bF_6dfGD6f8IORpsvGfHckzvU7nE65l0_k76HXE"
+    },
+    {
+      "source": "content/weeks/week-04/lesson.md",
+      "type": "doc",
+      "id": "1NdY_o6R3Hrc3ULmqMQnipmQxXFg7TuQSTKX00cn8vqE"
+    },
+    {
+      "source": "content/weeks/week-04 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1nueguK7AxEZPIdrg1_OWcEn6f-szQJxzhoghAO59OMY"
+    },
+    {
+      "source": "content/weeks/week-04/slides.json",
+      "type": "slides",
+      "id": "1hiCvY_6ec97hVl68nUoZqoo7filMmvwQVTXggkTkoRg"
+    },
+    {
+      "source": "content/weeks/week-05/lesson.md",
+      "type": "doc",
+      "id": "1XNbDKikZdkuSPJJdvq3rkALh3KfYZ8qt8WuUY3XCtLg"
+    },
+    {
+      "source": "content/weeks/week-05 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1lWJ3_MMr35RuMTMHh430Z8FxTDHeTdsjmMN0KFPhtjA"
+    },
+    {
+      "source": "content/weeks/week-05/slides.json",
+      "type": "slides",
+      "id": "1A9xCS8Ye56j8T3hfk5gvOAKcpgi-uvHa9QTJnShjOog"
+    },
+    {
+      "source": "content/weeks/week-06/lesson.md",
+      "type": "doc",
+      "id": "1rJibJsdiQPwRbWk-TBjfVGU5hKK-p1XNc506qvNM3O4"
+    },
+    {
+      "source": "content/weeks/week-06 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1hYFHu4TPwUoS3xABeRqdq9ow82G-oSeN2-5ezD9pjVE"
+    },
+    {
+      "source": "content/weeks/week-06/slides.json",
+      "type": "slides",
+      "id": "1BuKm9d5LGWVCYjXpkskgtfmhPfNXbhiJm1nce-qIOMg"
+    },
+    {
+      "source": "content/weeks/week-07/lesson.md",
+      "type": "doc",
+      "id": "1ZD6hJ5640p3N_9Cfb6yUrd-htsdJp_jtV9H0ZSABOkE"
+    },
+    {
+      "source": "content/weeks/week-07 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1s8bqLacoqTY0DVCjKugooU-4mban-Dlg0Nw2k-KCUD8"
+    },
+    {
+      "source": "content/weeks/week-07/slides.json",
+      "type": "slides",
+      "id": "1ebTICLuQz8UOWP9kWiyDZY10Ncbv6im5sve5b0cNJQM"
+    },
+    {
+      "source": "content/weeks/week-08/lesson.md",
+      "type": "doc",
+      "id": "1nN37QmR8nLfpmAOu-HxCiq6peWWBQmHykGA3toRkfZk"
+    },
+    {
+      "source": "content/weeks/week-08 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1lLlEP22UuGTLqL7DPbDdfKV6RFCifHqWFGUuy-DP5DE"
+    },
+    {
+      "source": "content/weeks/week-08/slides.json",
+      "type": "slides",
+      "id": "1Ipyges7gdt28Ffcblsi0SZ6m5vzbeHRWp2u2_0s2_-g"
+    },
+    {
+      "source": "content/weeks/week-09/lesson.md",
+      "type": "doc",
+      "id": "1xCXb3UlMPM0vO8xzmx2LOJe0716gsvYPPpPLp4JsCFw"
+    },
+    {
+      "source": "content/weeks/week-09 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1o7EBhHHmTEia4K4O-sGll_Oase120J4dWqDapYfNw0Q"
+    },
+    {
+      "source": "content/weeks/week-09/slides.json",
+      "type": "slides",
+      "id": "1Vr4UaYoJf-USfnlXfbwoNzCX2Sa7hLIMEcRdy47425k"
+    },
+    {
+      "source": "content/weeks/week-10/lesson.md",
+      "type": "doc",
+      "id": "16Q_kqWDk-ARKSAG6sru5vLZVFHbiIxelmsIH-NyAE0U"
+    },
+    {
+      "source": "content/weeks/week-10 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1A9kqYlvP5rV-yM8EEvJGbScnkdAwnldAHknNIlJpzVI"
+    },
+    {
+      "source": "content/weeks/week-10/slides.json",
+      "type": "slides",
+      "id": "1B-EM0C-XSXWkoGfHFE9x2YpiNNqCW9rHy53x94zl2Qo"
+    },
+    {
+      "source": "content/weeks/week-11/lesson.md",
+      "type": "doc",
+      "id": "1MQBPAnx3Lss-4IB7Glqep09Bi3zAUicGJZBe7QL-thk"
+    },
+    {
+      "source": "content/weeks/week-11 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "1iB8vXAR9DUBjiqNY8FfjM1EM9XmHgQnlUXk0MX6FKtI"
+    },
+    {
+      "source": "content/weeks/week-11/slides.json",
+      "type": "slides",
+      "id": "1eNcNd_wa11mY3gbS31igqLGM--uzJPwECRCSo2bZUgs"
+    },
+    {
+      "source": "content/weeks/week-12/lesson.md",
+      "type": "doc",
+      "id": "13r2Lm-IToYRwdutt8EIOvrobS6ktLeS5vn6Dp8Oy90I"
+    },
+    {
+      "source": "content/weeks/week-12 (prompts, research, v1, audit)",
+      "type": "doc",
+      "id": "14rLgkcNktB5MwJ0Drg4Wm8vB_rxMzrQtL4VVTpyc3F4"
+    },
+    {
+      "source": "content/weeks/week-12/slides.json",
+      "type": "slides",
+      "id": "1xwsxVMkngVbJk5JuLIhvqWpuz7V5LzYtJmyI8EJmbjs"
+    },
+    {
+      "source": "content/continuity-log.json",
+      "type": "doc",
+      "id": "17N09p_R8epP1-1ZSQiFQ1FH5nbq7O4elG5wpjZ6a324"
+    },
+    {
+      "source": "content/sources.json",
+      "type": "doc",
+      "id": "18_heCdwVAB22GvSD_F_sr6CTF8TomlNg73DWvSL7lQo"
+    }
+  ],
+  "knownIssues": [
+    "Week 1 and 2 decks in Drive predate the shortened week labels on the course-arc slide (Module 2 card text runs slightly past the card in Google Slides). The repo decks are fixed; replace or hand-edit the Drive copies."
+  ]
+}

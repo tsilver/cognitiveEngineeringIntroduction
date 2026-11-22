@@ -1,0 +1,58 @@
+{
+  "week": 12, "version": "v2", "sourceLesson": "lesson.md",
+  "blocks": [
+    { "block": 1, "start": "0:00", "end": "0:03", "name": "Setup & Norms", "short": "Setup & Norms" },
+    { "block": 2, "start": "0:03", "end": "0:42", "name": "Gallery Defense", "short": "Gallery Defense" },
+    { "block": 3, "start": "0:42", "end": "0:57", "name": "Future Horizons", "short": "Future Horizons" },
+    { "block": 4, "start": "0:57", "end": "1:00", "name": "Closing", "short": "Closing" }
+  ],
+  "slides": [
+    { "type": "title", "kicker": "Week 12 · Module 5: Synthesis", "title": "Defend the Allocation", "subtitle": "Capstone Portfolio Defense & Future Horizons", "notes": "Planned exception to the four-block arc. Toolkits were submitted in Week 11." },
+    { "type": "terms", "block": 1, "heading": "How the gallery runs", "items": [
+      { "term": "Rotations", "def": "Rotation 1: students 1–4 present. Rotation 2: 5–8. Rotation 3: 9–12. Visitors go in pairs, two per station, and move each rotation." },
+      { "term": "Each 13 minutes", "def": "5 min defense, 5 min questions, 2 min scoring, 1 min to move. Watch the timer." },
+      { "term": "Norm", "def": "Test the reasoning; don't try to catch anyone out." } ],
+      "notes": "0:00–0:03. Grading basis: submitted toolkit, informed by peer sheets and partial observation (placeholder decision)." },
+    { "type": "prompts", "block": 2, "heading": "Every visitor asks", "items": [
+      "Why is this proportional? Where did you choose not to use AI, and where did you choose to?",
+      "Where could this workflow fail, and how would you know?",
+      "Who else is affected by it, and were they asked?" ],
+      "notes": "0:03–0:42. Leave up during all rotations. Instructor spends about three minutes at each station per rotation." },
+    { "type": "table", "block": 2, "heading": "Scoring: the Week 11 rubric", "columns": ["Criterion", "1–2", "3", "4"], "rows": [
+      ["Allocation with reasons", "Unassigned or generic reasons", "Reasons fit the learning goal", "Names the thinking each human phase protects"],
+      ["Boundaries", "Not or partly stated", "Stated for each tool", "Host terms, permissions, people affected"],
+      ["Evidence", "None or described only", "Sample checked against sources", "Error rate, correction log, external check"],
+      ["Audit and disclosure", "None or AI use listed", "Failures and AI use reported", "Costs with boundary and assumptions"] ],
+      "notes": "Printed sheets carry the full descriptors. One sentence: strongest part, one remaining question." },
+    { "type": "statement", "block": 3, "heading": "A capability trend, with caveats", "text": "The length of tasks agents complete has doubled every 4–7 months.", "caption": "METR, 50% success: about 7 months (2019–2025), about 4 months since 2023. Early 2026: a leading model at about 14.5 hours on METR's tasks. Caveats: software, ML and cyber tasks only; 50% is not dependable; above ~16 hours the suite saturates.", "notes": "0:42–0:47 (Part A). 2026 figures from secondary summaries. Ask: what would a time horizon for humanities work measure?" },
+    { "type": "table", "block": 3, "heading": "Two forecasts, common ground", "columns": ["", "AI 2027", "AI as Normal Technology"], "rows": [
+      ["Authors", "Kokotajlo, Alexander, Larsen, Lifland, Dean (Apr 2025)", "Narayanan and Kapoor (Apr 2025)"],
+      ["Form", "A scenario: a detailed story of one plausible path", "An essay arguing from historical analogy"],
+      ["Claim", "Very rapid progress toward superhuman AI within a few years", "Transformative like electricity, but diffusing over decades"],
+      ["Common ground (Nov 2025)", "Agree AI behaves as a normal technology until strong AGI", "Overlapping near-term policy priorities"] ],
+      "notes": "0:47–0:52 (Part B). Genre question: how does a scenario, a forecast or an essay shape what readers believe?" },
+    { "type": "checklist", "block": 3, "blank": true, "heading": "Cognitive Agency Commitments", "items": [
+      { "name": "Keep the framing", "question": "Question, interpretation and argument stay human." },
+      { "name": "Engineer the middle", "question": "Bounded, checkable, harnessed, smallest adequate tool." },
+      { "name": "Audit what comes back", "question": "Evidence first, provenance, someone accountable." },
+      { "name": "Revisit the allocation", "question": "Re-examine yearly: what thinking would it replace?" } ],
+      "notes": "0:52–0:57 (Part C). Build the course's final list from the term's checklists." },
+    { "type": "checklist", "block": 3, "heading": "Cognitive Agency Commitments", "items": [
+      { "name": "Keep the framing", "question": "Question, interpretation and argument stay human." },
+      { "name": "Engineer the middle", "question": "Bounded, checkable, harnessed, smallest adequate tool." },
+      { "name": "Audit what comes back", "question": "Evidence first, provenance, someone accountable." },
+      { "name": "Revisit the allocation", "question": "Re-examine yearly: what thinking would it replace?" } ],
+      "notes": "Reveal after the class version." },
+    { "type": "exit", "block": 4, "heading": "Final reflection", "intro": "Three lines, on paper or in the LMS.", "items": [
+      { "label": "Keep", "prompt": "One allocation you are confident you will keep." },
+      { "label": "Revisit", "prompt": "One you expect to change, and what would trigger it." },
+      { "label": "Week 1", "prompt": "Oracle or partner? What is your answer now?" } ],
+      "notes": "0:57–0:59." },
+    { "type": "bridge", "block": 4, "label": "This course is a draft too", "text": "Which week should change most, and how?", "next": "End-of-course survey; audit the course's own development record", "notes": "0:59–1:00. Feedback that changes the next edition is credited in its changelog." },
+    { "type": "sources", "heading": "Sources", "items": [
+      "METR. \"Measuring AI Ability to Complete Long Tasks.\" 2025; Time Horizon 1.1 updates, 2026 (secondary summaries).",
+      "Kokotajlo et al. \"AI 2027.\" April 2025.",
+      "Narayanan and Kapoor. \"AI as Normal Technology.\" Knight First Amendment Institute, April 2025.",
+      "Kapoor, Narayanan, Kokotajlo, Lifland et al. \"Common Ground.\" Asterisk, November 2025." ], "notes": "Reference slide." }
+  ]
+}

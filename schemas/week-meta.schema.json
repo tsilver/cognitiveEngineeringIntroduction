@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Week meta",
+  "type": "object",
+  "required": ["week", "module", "slug", "title", "status", "currentVersion", "checklist", "domainsUsed", "closingBridge", "versions"],
+  "properties": {
+    "week": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "module": { "type": "integer" },
+    "slug": { "type": "string", "pattern": "^week-[0-9]{2}$" },
+    "title": { "type": "string" },
+    "status": { "enum": ["planned", "draft", "pilot-review", "published", "revised"] },
+    "currentVersion": { "type": "string", "pattern": "^v[0-9]+$" },
+    "hideKeysUntil": { "type": "string", "format": "date" },
+    "checklist": {
+      "type": "object", "required": ["name", "items"],
+      "properties": { "name": { "type": "string" }, "items": { "type": "array", "minItems": 4, "maxItems": 4, "items": { "type": "object", "required": ["name", "question"], "properties": { "name": { "type": "string" }, "question": { "type": "string" } } } } }
+    },
+    "domainsUsed": { "type": "array", "items": { "type": "string" } },
+    "keyTerms": { "type": "array", "items": { "type": "string" } },
+    "reconciles": { "type": "array", "items": { "type": "string" } },
+    "closingBridge": { "type": "string" },
+    "sources": { "type": "array", "items": { "type": "string" }, "description": "ids in content/sources.json" },
+    "versions": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["version", "file", "date", "author", "summary"],
+        "properties": {
+          "version": { "type": "string" }, "file": { "type": "string" }, "snapshot": { "type": "string" },
+          "date": { "type": "string" }, "author": { "type": "string" },
+          "prompt": { "type": "string", "description": "path to the filled prompt that produced this version" },
+          "audit": { "type": "string" }, "summary": { "type": "string" },
+          "changes": { "type": "array", "items": { "type": "string" } },
+          "feedbackIds": { "type": "array", "items": { "type": "string" }, "description": "feedback items that motivated this version" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "week": 2,
+  "module": 1,
+  "slug": "week-02",
+  "title": "Under the Hood: Tokens, Context Economics & Inference Scaling",
+  "status": "pilot-review",
+  "currentVersion": "v2",
+  "checklist": {
+    "name": "Context Economy Checklist",
+    "items": [
+      { "name": "Relevance over volume", "question": "Does the context contain only what the question needs?" },
+      { "name": "Position", "question": "Is the question after the material, with no key passage buried mid-input?" },
+      { "name": "The probable vs. the particular", "question": "Which rare names, places, dates, quotations or period terms need checking by hand?" },
+      { "name": "Deliberation matched to the task", "question": "Is reasoning time matched to the task, and is a longer answer still treated as a draft?" }
+    ]
+  },
+  "domainsUsed": ["Oral-history interviews on a factory closure (sociology)", "1810s Quaker merchant letter, southwestern Ohio, constructed (history, transcription)", "Hume, Enquiry Concerning Human Understanding, Section IV Part II (philosophy)"],
+  "keyTerms": ["token", "next-token prediction", "the pull of the probable", "attention", "context window", "position effects (lost in the middle)", "context rot", "training scale", "answer-time (test-time) reasoning", "context budget"],
+  "reconciles": ["Week 1 'Conflict vs. Structure': 'bounded' now means bounded in size and placement, not only topic"],
+  "closingBridge": "How could you design instructions that make a model show what it used before it answers?",
+  "sources": ["liu-2024-lost-in-the-middle", "hong-2025-context-rot", "roberts-2026-t2-scaling", "hume-1748-enquiry"],
+  "versions": [
+    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
+    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 11 findings on pacing, prerequisite leaks, depth and obvious examples." }
+  ]
+}

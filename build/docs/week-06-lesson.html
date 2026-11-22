@@ -1,0 +1,281 @@
+<html><head><meta charset='utf-8'><style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt}h1,h2,h3,h4{font-family:Cambria,Georgia,serif}table{border-collapse:collapse}td,th{border:1px solid #C9D1D9;padding:4pt;vertical-align:top}th{background:#F2F4F6}blockquote{color:#1C2430;margin-left:18pt}</style></head><body><h1
+id="week-6-self-improving-feedback-loops--agentic-orchestration">Week 6:
+Self-Improving Feedback Loops &amp; Agentic Orchestration</h1>
+<h2 id="session-title-options">Session title options</h2>
+<p><strong>Primary (syllabus):</strong> Self-Improving Feedback Loops
+&amp; Agentic Orchestration</p>
+<p><strong>Alternatives:</strong></p>
+<ul>
+<li>Seminar: Revision Without a Reader</li>
+<li>LMS module: Week 6: Generator, Critic, Refiner</li>
+<li>Discussion-led: When Fixing Makes It Worse</li>
+<li>Short form: Who Grades the Grader?</li>
+</ul>
+<h2 id="session-overview-60-minutes">Session overview (60 minutes)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Duration</th>
+<th>Block</th>
+<th>Core activity and pedagogical focus</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0:00–0:10</td>
+<td>10 min</td>
+<td>1. Continuity, Framing &amp; Norms</td>
+<td>The second archive order from Week 5; close Module 2</td>
+</tr>
+<tr class="even">
+<td>0:10–0:25</td>
+<td>15 min</td>
+<td>2. Conceptual Framing</td>
+<td>Planning, tool calls and execution environments; the
+generator–critic–refiner loop; internal and external feedback; where
+loops fail</td>
+</tr>
+<tr class="odd">
+<td>0:25–0:50</td>
+<td>25 min</td>
+<td>3. Subtle Applied Lab &amp; Synthesis</td>
+<td>Pair critique of three loops (15 min), then a Feedback Loop Design
+Checklist (10 min)</td>
+</tr>
+<tr class="even">
+<td>0:50–1:00</td>
+<td>10 min</td>
+<td>4. Exit Ticket &amp; Bridge</td>
+<td>Diagram a loop for a real task; preview Week 7</td>
+</tr>
+</tbody>
+</table>
+<h2 id="detailed-instructor-guide">Detailed instructor guide</h2>
+<h3 id="block-1-continuity-framing--norms-10-minutes">Block 1.
+Continuity, Framing &amp; Norms (10 minutes)</h3>
+<p><strong>Objective:</strong> Frame self-correction as a kind of
+revision, and ask what changes when the writer, the reader and the
+reviser are the same system.</p>
+<ul>
+<li>Read the bridge: when should an agent fix its own work, and who
+checks the fix? Take answers (4 min).</li>
+<li>Revision is something every humanities student practices.
+Composition research draws a useful line: in a 1980 study, Nancy Sommers
+found that student writers revised mostly by changing words, while
+experienced writers revised arguments and structure. Keep that
+distinction in mind today: a loop can edit many times without ever
+revising its thinking (3 min).</li>
+<li>Close Module 2: where models run (Week 4), what they may do alone
+(Week 5), and how they correct themselves (Week 6) (3 min).</li>
+</ul>
+<h3 id="block-2-conceptual-framing-inside-the-loop-15-minutes">Block 2.
+Conceptual Framing: Inside the Loop (15 minutes)</h3>
+<p><strong>Part A. How an agent works through a task (5
+min)</strong></p>
+<ul>
+<li><strong>Planning:</strong> breaking a goal into steps.</li>
+<li><strong>Tool calls:</strong> the agent requests an action from
+software outside the model: a search, a calculation, running code,
+reading a file. The tool's result comes back into its context.</li>
+<li><strong>Execution environment:</strong> the sandboxed computer where
+tools run (Week 5's "own computer").</li>
+<li><strong>Generator–critic–refiner loop:</strong> one step produces a
+draft, a second step evaluates it against criteria, a third revises, and
+the cycle repeats until a stop condition.</li>
+</ul>
+<p><strong>Part B. Two kinds of feedback (5 min)</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Internal feedback (self-critique)</th>
+<th>External feedback (grounded check)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Source of judgment</td>
+<td>The same model, or a similar one, reviewing its own output</td>
+<td>Something outside the model: a source text, a test, a calculation, a
+catalog</td>
+</tr>
+<tr class="even">
+<td>What it catches</td>
+<td>Style, clarity, obvious inconsistencies</td>
+<td>Factual and numerical errors the model cannot see in itself</td>
+</tr>
+<tr class="odd">
+<td>Typical failure</td>
+<td>Shares the generator's blind spots; can talk itself into errors</td>
+<td>Only as good as the check; can be wrong itself</td>
+</tr>
+<tr class="even">
+<td>Research finding</td>
+<td>Studies found that without external feedback, self-correction on
+reasoning often does not help and can hurt (Huang et al., 2024)</td>
+<td>Iterative refinement helps most when feedback carries new
+information (Madaan et al., 2023; Shinn et al., 2023)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Part C. Where loops fail (5 min)</strong></p>
+<ul>
+<li><strong>Compounding:</strong> each revision starts from the last, so
+an early error is preserved and elaborated.</li>
+<li><strong>Proxy optimization:</strong> the critic rewards what it can
+measure, and the loop drives toward that measure. The economist Charles
+Goodhart observed in 1975 that monetary indicators lose their
+reliability once policy targets them; the anthropologist Marilyn
+Strathern generalized the idea in 1997 into the familiar line "when a
+measure becomes a target, it ceases to be a good measure." In AI the
+same pattern is called reward hacking or specification gaming.</li>
+<li><strong>Circling:</strong> the loop alternates between two versions
+without converging.</li>
+<li>The same pattern operates at training time: reinforcement learning
+from AI feedback (RLAIF) uses one model's judgments to train another, so
+a critic's blind spots can be built into the next model, not just the
+next draft.</li>
+</ul>
+<h3 id="block-3-subtle-applied-lab--criteria-synthesis-25-minutes">Block
+3. Subtle Applied Lab &amp; Criteria Synthesis (25 minutes)</h3>
+<p><strong>Objective:</strong> Determine what each loop was actually
+optimizing, and what made its errors visible or invisible.</p>
+<p><strong>Setup (2 min).</strong> Pairs. "Each student built a loop
+that improves its own work. Decide what each loop was actually
+improving."</p>
+<h4 id="lab-handout-constructed-for-teaching">Lab handout (constructed
+for teaching)</h4>
+<p><strong>Case 1. The Polished Translation</strong></p>
+<blockquote>
+<p>A French literature student sets up an agent to translate a passage
+of Montaigne's <em>Essais</em> (public domain). Loop: the generator
+translates; a critic scores the draft from 1 to 10 for "fluency and
+natural modern English" and lists problems; a refiner revises; repeat
+until the score is 9 or higher. After five rounds the score is 9.5. The
+final English reads smoothly. Comparing it with the French, she finds
+that Montaigne's long, digressive sentences have been divided into short
+ones, and that a sentence playing on <em>essai</em> as both "attempt"
+and "test" now uses only "attempt."</p>
+</blockquote>
+<p><strong>Case 2. The Self-Checking Bibliography</strong></p>
+<blockquote>
+<p>A sociology student asks an agent to compile an annotated
+bibliography of 20 studies on rural broadband and civic participation.
+Loop: the generator lists sources with annotations; a critic checks that
+each entry has author, year, title, journal and a correctly formatted
+DOI; a refiner fixes formatting. All 20 entries pass. She asks the agent
+to "double-check that every source exists." It reviews the list and
+confirms all 20. She clicks a few DOIs at random and they open real
+articles. Building her own reading list in the library catalog later,
+she cannot find two of the studies. Both list real researchers who work
+on the topic and real journals, with plausible titles. One of their DOIs
+resolves to a different, real article by other authors.</p>
+</blockquote>
+<p><strong>Case 3. The Price Table</strong></p>
+<blockquote>
+<p>An economics student is building a table of weekly wheat prices from
+scanned 1880s market reports. Loop: the generator extracts prices from
+each page; a script (not the model) adds each column and compares it
+with the total printed on the page; if they differ, the refiner re-reads
+that page; after three attempts the page is flagged for her review.
+Every change is logged with a reason. On one page the loop converged
+after the refiner changed a correctly read price so that the column
+matched the printed total. The log shows the change; checking the scan,
+she finds that the printed total itself was misprinted in 1884.</p>
+</blockquote>
+<p><strong>Instructor key (not on the handout)</strong></p>
+<ul>
+<li><strong>Case 1. Proxy optimization.</strong> The critic rewarded
+fluency, and five rounds drove the translation toward it, at the cost of
+fidelity to Montaigne's style and to a deliberate ambiguity. In Sommers'
+terms, the loop edited five times and revised nothing. Listen for
+proposals to give the critic the French text and a fidelity criterion,
+which turns it into external feedback.</li>
+<li><strong>Case 2. Internal feedback cannot see its own
+inventions.</strong> The critic checked form, not existence, and
+"double-check" asked the same model to review its own list with no new
+evidence. Her random clicks were a real but weak external check: a
+resolving DOI shows that some article exists, not that it is the cited
+one. The right external check matches title, authors and DOI against a
+catalog record, which an agent could do with a tool call.</li>
+<li><strong>Case 3. External check, stop rule, log.</strong> The check
+was grounded in the source and the loop had a limit, but the external
+check was wrong too: the 1884 total was misprinted. The log is what made
+the error findable.</li>
+</ul>
+<h4 id="pair-discussion-13-min">Pair discussion (13 min)</h4>
+<ol type="1">
+<li><strong>Case 1:</strong> What was the loop actually optimizing? What
+would a better critic check?</li>
+<li><strong>Case 2:</strong> Why did "double-check" fail? What tool call
+would have helped?</li>
+<li><strong>Case 3:</strong> The loop "succeeded" and was still wrong.
+What made the error catchable?</li>
+</ol>
+<h4
+id="whole-class-synthesis-feedback-loop-design-checklist-10-min">Whole-class
+synthesis: Feedback Loop Design Checklist (10 min)</h4>
+<p>Debrief each case for about a minute and a half (5 min), then build
+the checklist with the class (5 min):</p>
+<ol type="1">
+<li><strong>External grounding:</strong> The critic checks against
+something outside the model: the source text, a catalog record, a
+calculation. A check matches the specific claim, not just something that
+looks similar.</li>
+<li><strong>Proxy watch:</strong> Know what the critic rewards and what
+it ignores; a score that rises every round is a warning as much as a
+success.</li>
+<li><strong>Stop rules:</strong> Limit iterations, and send work that
+does not converge to a human.</li>
+<li><strong>Change log:</strong> Record every revision and its reason,
+so a person can see what changed and why.</li>
+</ol>
+<h3 id="block-4-exit-ticket--week-7-bridge-10-minutes">Block 4. Exit
+Ticket &amp; Week 7 Bridge (10 minutes)</h3>
+<p><strong>Exit ticket: Loop Sketch (7 min).</strong> For a real task in
+any course, sketch a loop in three lines:</p>
+<ol type="1">
+<li><strong>Generator and critic:</strong> What produces the draft, and
+what checks it?</li>
+<li><strong>Grounding:</strong> What evidence outside the model does the
+critic use?</li>
+<li><strong>Stop and log:</strong> When does the loop stop, who sees
+what it could not resolve, and what is recorded?</li>
+</ol>
+<p><strong>Bridge to Week 7 (3 min).</strong> Return to Case 1. Five
+rounds of generation and critique across a 40-passage translation is at
+least 400 model calls, spent to raise a fluency score. Ask: was the
+computation proportional to the gain? Module 3 opens next week by taking
+Week 1's idea of proportionality from cognition to compute: matching
+model size and reasoning effort to the task, and counting the energy and
+carbon cost of loops and always-on agents.</p>
+<p><strong>Closing bridge question:</strong> Was the computation
+proportional to what it gained?</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Madaan, A., et al. "Self-Refine: Iterative Refinement with
+Self-Feedback." NeurIPS 2023. <a
+href="https://arxiv.org/abs/2303.17651">https://arxiv.org/abs/2303.17651</a>
+(accessed 2026-11-16).</li>
+<li>Shinn, N., et al. "Reflexion: Language Agents with Verbal
+Reinforcement Learning." NeurIPS 2023. <a
+href="https://arxiv.org/abs/2303.11366">https://arxiv.org/abs/2303.11366</a>
+(accessed 2026-11-16).</li>
+<li>Huang, J., et al. "Large Language Models Cannot Self-Correct
+Reasoning Yet." ICLR 2024. <a
+href="https://arxiv.org/abs/2310.01798">https://arxiv.org/abs/2310.01798</a>
+(accessed 2026-11-16).</li>
+<li>Lee, H., et al. "RLAIF: Scaling Reinforcement Learning from Human
+Feedback with AI Feedback." 2023. <a
+href="https://arxiv.org/abs/2309.00267">https://arxiv.org/abs/2309.00267</a>
+(accessed 2026-11-16).</li>
+<li>Goodhart, C. "Problems of Monetary Management: The U.K. Experience."
+1975; Strathern, M. "'Improving ratings': audit in the British
+University system." <em>European Review</em> 5 (1997): 305–321.</li>
+<li>Sommers, N. "Revision Strategies of Student Writers and Experienced
+Adult Writers." <em>College Composition and Communication</em> 31, no. 4
+(1980): 378–388.</li>
+<li>Montaigne, M. de. <em>Essais</em> (1580–1595). Public domain.</li>
+</ul>
+</body></html>

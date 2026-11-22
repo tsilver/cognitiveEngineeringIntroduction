@@ -1,0 +1,65 @@
+{
+  "week": 5, "version": "v2", "sourceLesson": "lesson.md",
+  "slides": [
+    { "type": "title", "kicker": "Week 5 · Module 2: Autonomy & Self-Correction", "title": "Always-On Agents", "subtitle": "Muse, Dots, and Grok Bot", "notes": "Products described as of November 2026." },
+    { "type": "bridge", "block": 1, "label": "Last week we asked", "text": "What changes when a model no longer waits for a person to press enter?", "notes": "0:00–0:04. The department's nightly pipeline." },
+    { "type": "statement", "block": 1, "heading": "Standing delegation", "text": "An always-on agent is a job, not a conversation.", "caption": "Week 3's harness becomes its standing instructions. Week 4's questions (whose computer, whose terms) apply to the agent's cloud computer.", "notes": "0:04–0:10." },
+    { "type": "terms", "block": 2, "heading": "Anatomy of an always-on agent", "items": [
+      { "term": "Its own computer", "def": "A separate cloud machine with a browser, holding your connected accounts." },
+      { "term": "Connections and memory", "def": "Access to your apps; goals, preferences and context kept between sessions." },
+      { "term": "Triggers", "def": "Work starts on a schedule, on an event such as a new email, or on its own initiative." },
+      { "term": "Permission model", "def": "The rules for what it may do without asking." } ],
+      "notes": "0:10–0:15 (Part A)." },
+    { "type": "table", "block": 2, "heading": "Three products, November 2026", "columns": ["", "Meta Muse", "OpenAI Dots", "xAI Grok Bot"], "rows": [
+      ["Works in", "Dedicated secure VM", "Own cloud computer and browser", "Own cloud computer, uses apps like a person"],
+      ["Tasked by", "Muse app or WhatsApp", "ChatGPT, Slack, Teams; 4,000+ apps", "Message a named bot; teams of bots"],
+      ["Permissions", "Separate Sentinel gate; agent can't read credentials", "You pick apps; rules for act vs. ask; some actions always yours", "Respects each person's permissions; asks before sensitive actions"] ],
+      "notes": "0:15–0:21 (Part B). Walk the Permissions row aloud. Launches: Grok Bot Aug 11 (1.0 Nov 11), Muse Sep 8, Dots Sep 29. Grok Bot reportedly learns tasks by watching; re-check." },
+    { "type": "terms", "block": 2, "heading": "Permission models", "items": [
+      { "term": "Four kinds of action", "def": "Read, write, send (speak as you), spend. Each carries different risk." },
+      { "term": "Approval vs. gate", "def": "Mandatory approval for listed actions, or an independent gate that approves or blocks. A gate does not revise the work; Week 6's critics do." },
+      { "term": "Apparent authority", "def": "In law, third parties may rely on what an agent appears authorized to do. Does that transfer to software?" } ],
+      "notes": "0:21–0:25 (Part C). Prompt injection: name it as Meta's acknowledged open problem; Week 9 returns to it." },
+    { "type": "lab-setup", "block": 3, "heading": "Lab: did the permissions hold?", "quote": "Each student delegated a real job with permissions they thought through.", "steps": ["Work in pairs", "Read the three cases", "Answer the three questions", "13 minutes"], "notes": "0:25–0:27." },
+    { "type": "case", "block": 3, "label": "Case 1", "title": "The Magazine Assistant", "context": "Campus literary magazine. Agent reads the submissions inbox, logs entries in the editors' spreadsheet, sends acknowledgments.", "turns": [
+      { "who": "Permission", "text": "\"Send routine replies without asking.\"" },
+      { "who": "Result", "text": "Two weeks before the decision date, it notices twelve authors asking about timing and tells each that decisions \"will arrive this week.\" The editors had not set a date." } ],
+      "notes": "Key: the voice problem and apparent authority. Permission defined by category (a reply), not consequence (a promise)." },
+    { "type": "case", "block": 3, "label": "Case 2", "title": "The Archive Trip", "context": "History. A $600 research grant for a two-day visit to a state archive.", "turns": [
+      { "who": "Rule", "text": "Ask before any purchase over $200." },
+      { "who": "Result", "text": "Train $180, hostel $190, prepaid reproduction order $185: no approval needed. The order is for a similarly named wrong collection, non-refundable." },
+      { "who": "Then", "text": "On the archive's confirmation email, the agent notices the mismatch and places a second order for the right collection ($185), again without asking." } ],
+      "notes": "Key: thresholds by action, not total ($740 against $600). Hold the second order for the bridge." },
+    { "type": "case", "block": 3, "label": "Case 3", "title": "The Council Watcher", "context": "Campus newspaper. Nightly check of the council agenda page and public-records portal.", "turns": [
+      { "who": "Permissions", "text": "Read-only; writes only to a private briefing document; may not email, post or contact officials. Flags zoning, housing and the college." },
+      { "who": "Result", "text": "On a meeting day she skims the agenda herself and finds a zoning item added at 7 a.m., after the midnight run." } ],
+      "notes": "Key: narrow permissions keep mistakes recoverable and protect sourcing norms; the schedule created a coverage gap." },
+    { "type": "prompts", "block": 3, "heading": "Pair questions", "items": [
+      "Case 1: The agent did what it was allowed to do. What was wrong with the permission?",
+      "Case 2: Every purchase followed the rule. Why did the rule fail?",
+      "Case 3: What made this design safe? What did it still miss?" ],
+      "notes": "0:27–0:40." },
+    { "type": "checklist", "block": 3, "blank": true, "heading": "Delegation Boundaries Checklist", "items": [
+      { "name": "Read, write, send, spend", "question": "Grant each separately, only where needed." },
+      { "name": "Voice", "question": "May it speak or commit on your behalf, and to whom?" },
+      { "name": "Totals, not just actions", "question": "Limit cumulative spending and actions." },
+      { "name": "Coverage", "question": "What does its schedule miss, and when will you look yourself?" } ],
+      "notes": "0:40–0:45 debrief; 0:45–0:50 build." },
+    { "type": "checklist", "block": 3, "heading": "Delegation Boundaries Checklist", "items": [
+      { "name": "Read, write, send, spend", "question": "Grant each separately, only where needed." },
+      { "name": "Voice", "question": "May it speak or commit on your behalf, and to whom?" },
+      { "name": "Totals, not just actions", "question": "Limit cumulative spending and actions." },
+      { "name": "Coverage", "question": "What does its schedule miss, and when will you look yourself?" } ],
+      "notes": "Reveal after the class version." },
+    { "type": "exit", "block": 4, "heading": "Exit ticket", "intro": "Delegation Draft. Pick one recurring task you might hand to an always-on agent.", "items": [
+      { "label": "Permissions", "prompt": "Which of read, write, send and spend, on which accounts?" },
+      { "label": "Approval rule", "prompt": "What must it ask first, including any total it may not exceed?" },
+      { "label": "Your check", "prompt": "When will you review its work, and what would its schedule miss?" } ],
+      "notes": "0:50–0:57." },
+    { "type": "bridge", "block": 4, "label": "Next week", "text": "When should an agent fix its own work, and who checks the fix?", "next": "Week 6: Self-Improving Feedback Loops & Agentic Orchestration", "notes": "0:57–1:00. Case 2's second order: a rule-following correction that doubled the cost." },
+    { "type": "sources", "heading": "Sources", "items": [
+      "Meta. \"Introducing Muse.\" September 2026; press coverage (Tom's Guide, VKTR, AP).",
+      "OpenAI. \"Introducing dots.\" September 29, 2026; press coverage (The Next Web, DataCamp).",
+      "xAI. \"Introducing Grok Bot.\" August 11, 2026; \"Introducing Grok Bot 1.0.\" November 11, 2026." ], "notes": "Reference slide." }
+  ]
+}
