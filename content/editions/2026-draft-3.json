@@ -1,0 +1,23 @@
+{
+  "edition": "2026-draft-3",
+  "track": "honors-15wk",
+  "audience": "Wilmington College Honors undergraduates",
+  "status": "planning",
+  "created": "2026-11-22",
+  "basedOn": "2026-draft-2",
+  "siblingTracks": {
+    "practitioner": "2026-draft-2 (frozen baseline for the advanced-audience project)"
+  },
+  "lengthWeeks": 15,
+  "lexicon": "content/lexicon/lexicon.json",
+  "weekPlan": "See draft3Plan in content/lexicon/lexicon.json until the schedule moves into course.json.",
+  "weeks": {},
+  "changelog": [
+    {
+      "date": "2026-11-22",
+      "summary": "Fork created for plain language and a 15-week schedule: new Week 9 (Run Your Evaluation), Week 13 workshop, Weeks 14-15 oral defenses. Word list proposed for instructor review; no content rewritten yet.",
+      "decidedBy": "Instructor, 2026-11-22"
+    }
+  ],
+  "driveFolder": "Edition 2026-draft-3 – Honors 15-week (created 2026-11-22)"
+}

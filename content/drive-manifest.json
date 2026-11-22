@@ -322,6 +322,18 @@
         "instructionsLog": "14_IoNxWbCbYR9kSDjNOelmeGsvdGWOWFgMsQ4Zh8Mpk"
       },
       "productSpec": "1a2dwlJewCWWs0PddMRSuvyH-hCwImGjRxwRyHGBX26M"
+    },
+    "2026-draft-3": {
+      "folder": "1hRKjCYwtVH_VRmN1NVDFmvT7LKxdOM_s",
+      "folderName": "Edition 2026-draft-3 \u2013 Honors 15-week (created 2026-11-22)",
+      "status": "planning",
+      "subfolders": {
+        "planning": "1d56rd1Ro0wi8ltIxnVMdNKGQ3y1jWpF4"
+      },
+      "planning": {
+        "lexiconReview": "1sQTIRLDs9p274gCGZeBHQnt_umfzq4WKu-4S9jjiSDk",
+        "instructionsLog": "1Ra5KOuhSktC8x6lz9puep22I8IvD630WcvVTdoUxzwk"
+      }
     }
   }
 }

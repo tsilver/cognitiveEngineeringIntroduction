@@ -52,3 +52,20 @@ AI review (summary): Weeks 4 and 7 already cover deployment options and the smal
 - New edition 2026-draft-2. Week 8 regenerated as v3 (draft) and v4 (after audit); v1-v2 marked retired in meta.json and shown only in the version history; the retired prompts, audit and research notes moved to week-08/retired/.
 - About five minutes of geopolitics kept in Week 8 Block 2, Part C, framed as model origin, license and data jurisdiction as practical selection constraints, with similarities and differences in context and no verdict on either government.
 - Each edition is published to Drive in its own folder named with the edition and creation date; the 2026-draft-1 folders were moved, not changed, into "Edition 2026-draft-1 (created 2026-11-16)".
+
+## 2026-11-22, 12:07 ET
+
+> I am reviewing the documentSyllabus – Cognitive Engineering I (2026-draft-2). Feedback is that we need to simplify the language. For example "task-proportional cognitive partner" - Review the document and how we can simplify the language.  Should we review the lexicon being used through the course so that we can agree on simplifications than apply this consistently throughout the course?  Review and suggest approaches.  This is a new draft, so suggest whether this should be draft 3.  The intention of keeping draft 2 is that we may be simplifying the content for the students while another project for more sophisticated audience would be able to retain the more complex language as the basis.  I have also learned that the Wilmington Honors course will be 15 weeks long so we can also look at extending learning. I would like to use that last 2 courses for students to present their project for review by other students as a form of verbal examination of what they learned and demonstrating how we might use aural examination to assess competency.
+
+## 2026-11-22, 13:48 ET
+
+> 1. Yes. 2. Acceptable 3. Run your evaluation 4. Confirmed 5. Audit
+
+(Answers to: 1. draft the word list for markup before rewriting; 2. name the fork "2026-draft-3, Honors 15-week track" with draft 2 frozen as the practitioner baseline; 3. use the new teaching week for "Run Your Evaluation"; 4. oral defenses at 10 minutes per student, six per session; 5. keep "audit".)
+
+## Decisions taken in response
+
+- Draft 2 frozen as the practitioner baseline (git tag edition-2026-draft-2). Draft 3 is a fork for the Wilmington Honors 15-week track: content/editions/2026-draft-3.json, status "planning".
+- Course word list proposed as data (content/lexicon/lexicon.json, 87 terms: 51 replace, 33 keep and define, 3 for the instructor to decide), with scripts/lint_lexicon.py to flag replaced terms and report reading level, and scripts/build_lexicon_doc.py to generate the review doc. No lesson is rewritten until the list is approved.
+- Reading-level scores are a secondary check only: Draft 2 lessons already score about grade 9-10, so vocabulary is the main measure.
+- Oral defenses run inside the 60-minute meeting (no overrun assumed): 3 minutes presenting, 5 of questions, 1 scoring, 1 changeover.

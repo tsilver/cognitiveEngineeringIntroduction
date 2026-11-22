@@ -1,0 +1,1299 @@
+{
+  "schema": "lexicon/v1",
+  "edition": "2026-draft-3",
+  "track": "honors-15wk",
+  "status": "proposed",
+  "asOf": "2026-11-22",
+  "weekNumbering": "Draft 3 numbering. Weeks 1-8 unchanged; 9 Run Your Evaluation (new); 10-12 = Draft 2 Weeks 9-11; 13 Workshop and Oral Exam Prep; 14-15 Oral Defenses.",
+  "styleRules": [
+    "Define each kept term in plain words the first time it appears in the course, and add it to the glossary.",
+    "If a term appears before the week that teaches it, give a short plain gloss in brackets the first time, or use the plain wording instead.",
+    "Use the same word for the same idea everywhere: lesson, slides, handouts, syllabus.",
+    "One idea per sentence. Aim for 25 words or fewer.",
+    "No stacks of three or more nouns (\"agent permission model design\").",
+    "Prefer verbs to nouns made from verbs (\"check the work\", not \"validation of the work\").",
+    "Slides use the plain term only. The instructor guide may give the technical term once, in brackets, in an Instructor note.",
+    "Report reading level (Flesch-Kincaid grade 10-12) as a secondary check only. The vocabulary check against this list is the main measure."
+  ],
+  "terms": [
+    {
+      "id": 1,
+      "term": "Cognitive Engineering",
+      "patterns": [
+        "cognitive engineering"
+      ],
+      "status": "keep",
+      "plain": "Cognitive Engineering",
+      "definition": "Designing, on purpose, how you and AI tools share the work of thinking, so the result can be checked.",
+      "note": "Course name; define once in Week 1.",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 2,
+      "term": "task-proportional cognitive partner",
+      "patterns": [
+        "task-proportional",
+        "cognitive partner"
+      ],
+      "status": "replace",
+      "plain": "a tool you use on purpose, sized to the job",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 3,
+      "term": "oracle (AI as oracle)",
+      "patterns": [
+        "\\boracle"
+      ],
+      "status": "keep",
+      "plain": "oracle",
+      "definition": "Treating AI as a source of answers you accept without checking.",
+      "note": "Vivid and plain; keep as the course's opening image.",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 4,
+      "term": "cognitive / compute proportionality",
+      "patterns": [
+        "proportional\\w*"
+      ],
+      "status": "replace",
+      "plain": "right-sizing",
+      "definition": "Using only as much AI, and as large a model, as the task needs, and keeping the parts that need your judgment.",
+      "note": "One term for both ideas. Week 7 applies it to computing power, Week 8 to model choice.",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 5,
+      "term": "agency (losses of agency)",
+      "patterns": [
+        "\\bagency\\b"
+      ],
+      "status": "replace",
+      "plain": "control over your own thinking",
+      "definition": "",
+      "note": "\"Quiet losses of agency\" becomes \"moments when the tool decides for you without your noticing\".",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 6,
+      "term": "allocation / allocate",
+      "patterns": [
+        "allocat\\w*"
+      ],
+      "status": "replace",
+      "plain": "who does what",
+      "definition": "",
+      "note": "\"Allocation with reasons\" (rubric) becomes \"Who does what, and why\".",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 7,
+      "term": "computation vs. human judgment",
+      "patterns": [
+        "\\bcomputation\\b"
+      ],
+      "status": "replace",
+      "plain": "machine work vs. your judgment",
+      "definition": "",
+      "note": "Checklist renamed \"Human or Machine? Checklist\".",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 8,
+      "term": "human-only phase / engineered compute phase",
+      "patterns": [
+        "human-only phase",
+        "engineered compute phase"
+      ],
+      "status": "replace",
+      "plain": "your step / the AI's step",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 9,
+      "term": "productive friction",
+      "patterns": [
+        "productive friction"
+      ],
+      "status": "decide",
+      "plain": "useful effort",
+      "definition": "The effort that does the learning, and so shouldn't be handed off.",
+      "note": "Recommend keep and define: it is an established term in education writing. Alternative: \"useful effort\".",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 10,
+      "term": "audit",
+      "patterns": [
+        "\\baudit\\w*"
+      ],
+      "status": "keep",
+      "plain": "audit",
+      "definition": "A careful check of AI output against sources and your own rules, written down so someone else can follow it.",
+      "note": "Decided 2026-11-22: keep \"audit\"; define in Week 1.",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 11,
+      "term": "delegate / hand off",
+      "patterns": [
+        "delegat\\w*"
+      ],
+      "status": "keep",
+      "plain": "hand off (prose) / delegate",
+      "definition": "Giving part of a task to a tool or agent.",
+      "note": "Plain enough. Prefer \"hand off\" in student prose. Week 11 keeps \"delegation\" in its legal sense.",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 12,
+      "term": "negative constraints",
+      "patterns": [
+        "negative constraint\\w*"
+      ],
+      "status": "replace",
+      "plain": "\"don't\" rules",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 13,
+      "term": "statistical token generation / next-token prediction",
+      "patterns": [
+        "token generation",
+        "next-token prediction"
+      ],
+      "status": "replace",
+      "plain": "predicting the next word (or piece of a word)",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 14,
+      "term": "token",
+      "patterns": [
+        "\\btokens?\\b"
+      ],
+      "status": "keep",
+      "plain": "token",
+      "definition": "A chunk of text, often part of a word. A model reads and writes text one token at a time.",
+      "note": "",
+      "taughtWeek": 2,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 15,
+      "term": "context window",
+      "patterns": [
+        "context windows?"
+      ],
+      "status": "keep",
+      "plain": "context window",
+      "definition": "How much text a model can take in at once: its working memory for one conversation.",
+      "note": "",
+      "taughtWeek": 2,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 16,
+      "term": "context budget / context economics",
+      "patterns": [
+        "context budget",
+        "context economics"
+      ],
+      "status": "replace",
+      "plain": "using the model's working memory well",
+      "definition": "",
+      "note": "Week 2 title becomes \"How a Model Writes: Tokens, Memory Limits and Thinking Time\".",
+      "taughtWeek": 2,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 17,
+      "term": "attention",
+      "patterns": [
+        "\\battention\\b"
+      ],
+      "status": "keep",
+      "plain": "attention",
+      "definition": "How a model weighs each earlier word when choosing the next one.",
+      "note": "Define once; no math.",
+      "taughtWeek": 2,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 18,
+      "term": "position effects",
+      "patterns": [
+        "position effects?"
+      ],
+      "status": "replace",
+      "plain": "where you put information matters",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 2,
+      "firstSeenDraft2": 2
+    },
+    {
+      "id": 19,
+      "term": "probability hazard / the probable vs. the particular",
+      "patterns": [
+        "probability hazard",
+        "the probable vs\\. the particular"
+      ],
+      "status": "replace",
+      "plain": "the most likely answer isn't always the right one for your case",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 2,
+      "firstSeenDraft2": 2
+    },
+    {
+      "id": 20,
+      "term": "pretraining scale",
+      "patterns": [
+        "pretraining scale",
+        "pretraining"
+      ],
+      "status": "replace",
+      "plain": "what the model learned before you used it",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 2,
+      "firstSeenDraft2": null
+    },
+    {
+      "id": 21,
+      "term": "inference scaling / test-time reasoning / extended reasoning",
+      "patterns": [
+        "inference scaling",
+        "test-time",
+        "extended reasoning",
+        "deliberation choice"
+      ],
+      "status": "replace",
+      "plain": "thinking time",
+      "definition": "Letting a model work longer on an answer before it replies.",
+      "note": "",
+      "taughtWeek": 2,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 22,
+      "term": "hallucination",
+      "patterns": [
+        "hallucinat\\w*"
+      ],
+      "status": "keep",
+      "plain": "hallucination",
+      "definition": "A confident, fluent claim with nothing behind it.",
+      "note": "",
+      "taughtWeek": 2,
+      "firstSeenDraft2": 10
+    },
+    {
+      "id": 23,
+      "term": "prompt / prompt engineering",
+      "patterns": [
+        "prompt engineering"
+      ],
+      "status": "keep",
+      "plain": "prompt; writing instructions",
+      "definition": "A prompt is the instruction you give an AI tool.",
+      "note": "Drop \"engineering\" from student text; keep \"prompt\".",
+      "taughtWeek": 3,
+      "firstSeenDraft2": 2
+    },
+    {
+      "id": 24,
+      "term": "system prompt",
+      "patterns": [
+        "system prompts?"
+      ],
+      "status": "keep",
+      "plain": "system prompt",
+      "definition": "Standing instructions a tool follows in every reply.",
+      "note": "",
+      "taughtWeek": 3,
+      "firstSeenDraft2": 3
+    },
+    {
+      "id": 25,
+      "term": "harness / system harness",
+      "patterns": [
+        "harness\\w*"
+      ],
+      "status": "replace",
+      "plain": "instructions and checks",
+      "definition": "",
+      "note": "Week 3 title becomes \"Writing Instructions You Can Check\".",
+      "taughtWeek": 3,
+      "firstSeenDraft2": 2
+    },
+    {
+      "id": 26,
+      "term": "few-shot examples",
+      "patterns": [
+        "few-shot"
+      ],
+      "status": "replace",
+      "plain": "examples",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 3,
+      "firstSeenDraft2": 3
+    },
+    {
+      "id": 27,
+      "term": "structured outputs / tagged sections",
+      "patterns": [
+        "structured outputs?",
+        "tagged sections?"
+      ],
+      "status": "replace",
+      "plain": "a set format for the answer; labeled sections",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 3,
+      "firstSeenDraft2": 3
+    },
+    {
+      "id": 28,
+      "term": "intermediate validation / intermediate work",
+      "patterns": [
+        "intermediate"
+      ],
+      "status": "replace",
+      "plain": "checking the work along the way; showing its work",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 3,
+      "firstSeenDraft2": 2
+    },
+    {
+      "id": 29,
+      "term": "inspectable",
+      "patterns": [
+        "inspectable"
+      ],
+      "status": "replace",
+      "plain": "checkable",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 3,
+      "firstSeenDraft2": 12
+    },
+    {
+      "id": 30,
+      "term": "constrain",
+      "patterns": [
+        "\\bconstrain\\w*"
+      ],
+      "status": "replace",
+      "plain": "limit",
+      "definition": "",
+      "note": "\"Constraints\" as a noun may stay where it means stated limits (cost, privacy).",
+      "taughtWeek": 3,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 31,
+      "term": "closed model",
+      "patterns": [
+        "closed models?",
+        "closed commercial"
+      ],
+      "status": "keep",
+      "plain": "closed model",
+      "definition": "A model you can only use through the company's service. You can't download it.",
+      "note": "",
+      "taughtWeek": 4,
+      "firstSeenDraft2": 3
+    },
+    {
+      "id": 32,
+      "term": "open-weights model",
+      "patterns": [
+        "open-weights?"
+      ],
+      "status": "keep",
+      "plain": "open model (open-weights)",
+      "definition": "A model whose trained numbers are published, so anyone can download and run it.",
+      "note": "Say \"open model\" after the first use.",
+      "taughtWeek": 4,
+      "firstSeenDraft2": 3
+    },
+    {
+      "id": 33,
+      "term": "weights",
+      "patterns": [
+        "\\bweights\\b"
+      ],
+      "status": "keep",
+      "plain": "weights",
+      "definition": "The numbers a model learns in training. They are the model.",
+      "note": "",
+      "taughtWeek": 4,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 34,
+      "term": "local inference / local execution",
+      "patterns": [
+        "local inference",
+        "local execution",
+        "\\binference\\b"
+      ],
+      "status": "replace",
+      "plain": "running a model on your own computer",
+      "definition": "",
+      "note": "Week 4 title becomes \"Models You Can Run Yourself\".",
+      "taughtWeek": 4,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 35,
+      "term": "infrastructure",
+      "patterns": [
+        "infrastructure"
+      ],
+      "status": "replace",
+      "plain": "hardware",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 4,
+      "firstSeenDraft2": 3
+    },
+    {
+      "id": 36,
+      "term": "quantization",
+      "patterns": [
+        "quantiz\\w*"
+      ],
+      "status": "keep",
+      "plain": "quantization",
+      "definition": "Shrinking a model so it fits on smaller hardware, at some cost in quality.",
+      "note": "",
+      "taughtWeek": 4,
+      "firstSeenDraft2": 4
+    },
+    {
+      "id": 37,
+      "term": "distillation",
+      "patterns": [
+        "distill\\w*"
+      ],
+      "status": "keep",
+      "plain": "distillation",
+      "definition": "Training a small model to copy a large one on a narrow task.",
+      "note": "",
+      "taughtWeek": 4,
+      "firstSeenDraft2": 4
+    },
+    {
+      "id": 38,
+      "term": "hyperscaler",
+      "patterns": [
+        "hyperscaler\\w*"
+      ],
+      "status": "replace",
+      "plain": "large commercial model (from the big cloud companies)",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 4,
+      "firstSeenDraft2": null
+    },
+    {
+      "id": 39,
+      "term": "agent",
+      "patterns": [
+        "\\bagents?\\b"
+      ],
+      "status": "keep",
+      "plain": "agent",
+      "definition": "An AI tool that takes actions, not just answers, often over many steps and sometimes while you're away.",
+      "note": "\"Autonomous agent\" becomes just \"agent\".",
+      "taughtWeek": 5,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 40,
+      "term": "agentic",
+      "patterns": [
+        "agentic"
+      ],
+      "status": "replace",
+      "plain": "agent (as a noun); done by agents",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 5,
+      "firstSeenDraft2": 5
+    },
+    {
+      "id": 41,
+      "term": "permission model",
+      "patterns": [
+        "permission models?"
+      ],
+      "status": "replace",
+      "plain": "what an agent is allowed to do",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 5,
+      "firstSeenDraft2": 5
+    },
+    {
+      "id": 42,
+      "term": "approval rule / mandatory approval / independent gate",
+      "patterns": [
+        "mandatory approval",
+        "independent gate",
+        "approval agent"
+      ],
+      "status": "replace",
+      "plain": "approval step; a separate check before it acts",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 5,
+      "firstSeenDraft2": 5
+    },
+    {
+      "id": 43,
+      "term": "standing delegation",
+      "patterns": [
+        "standing delegation"
+      ],
+      "status": "replace",
+      "plain": "standing permission",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 5,
+      "firstSeenDraft2": 5
+    },
+    {
+      "id": 44,
+      "term": "apparent authority",
+      "patterns": [
+        "apparent authority"
+      ],
+      "status": "decide",
+      "plain": "seeming to speak for you",
+      "definition": "When an agent appears to act for you, so others treat what it does as yours.",
+      "note": "A real legal term. Recommend keep and define, since the Week 11 liability question uses it.",
+      "taughtWeek": 5,
+      "firstSeenDraft2": 5
+    },
+    {
+      "id": 45,
+      "term": "orchestration",
+      "patterns": [
+        "orchestrat\\w*"
+      ],
+      "status": "replace",
+      "plain": "coordinating steps",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 6,
+      "firstSeenDraft2": 5
+    },
+    {
+      "id": 46,
+      "term": "generator–critic–refiner loop",
+      "patterns": [
+        "generator[–-]critic",
+        "refiner"
+      ],
+      "status": "replace",
+      "plain": "draft–critique–revise loop",
+      "definition": "",
+      "note": "Week 6 title becomes \"When AI Checks Its Own Work\".",
+      "taughtWeek": 6,
+      "firstSeenDraft2": 6
+    },
+    {
+      "id": 47,
+      "term": "self-correction / self-improving feedback loop",
+      "patterns": [
+        "self-correct\\w*",
+        "self-improving",
+        "feedback loops?"
+      ],
+      "status": "replace",
+      "plain": "AI checking its own work",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 6,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 48,
+      "term": "tool calls",
+      "patterns": [
+        "tool calls?"
+      ],
+      "status": "replace",
+      "plain": "using tools (search, code, files)",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 6,
+      "firstSeenDraft2": 6
+    },
+    {
+      "id": 49,
+      "term": "grounding / external grounding",
+      "patterns": [
+        "grounding"
+      ],
+      "status": "replace",
+      "plain": "checking against an outside source",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 6,
+      "firstSeenDraft2": 2
+    },
+    {
+      "id": 50,
+      "term": "proxy optimization",
+      "patterns": [
+        "proxy optimi\\w*"
+      ],
+      "status": "replace",
+      "plain": "improving the score instead of the work",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 6,
+      "firstSeenDraft2": 6
+    },
+    {
+      "id": 51,
+      "term": "compounding",
+      "patterns": [
+        "compounding"
+      ],
+      "status": "replace",
+      "plain": "errors that build on each other",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 6,
+      "firstSeenDraft2": 6
+    },
+    {
+      "id": 52,
+      "term": "Green AI / Red AI",
+      "patterns": [
+        "green ai",
+        "red ai"
+      ],
+      "status": "keep",
+      "plain": "Green AI / Red AI",
+      "definition": "Research that counts efficiency as a result (green), compared with research that buys accuracy with ever more computing (red).",
+      "note": "Named research terms; keep.",
+      "taughtWeek": 7,
+      "firstSeenDraft2": 6
+    },
+    {
+      "id": 53,
+      "term": "carbon intensity / Software Carbon Intensity",
+      "patterns": [
+        "carbon intensity"
+      ],
+      "status": "replace",
+      "plain": "carbon per task",
+      "definition": "",
+      "note": "Keep the standard's name in instructor notes only.",
+      "taughtWeek": 7,
+      "firstSeenDraft2": 7
+    },
+    {
+      "id": 54,
+      "term": "multiplier",
+      "patterns": [
+        "multiplier"
+      ],
+      "status": "keep",
+      "plain": "multiplier",
+      "definition": "How many times a task runs. Small costs add up when an agent repeats them.",
+      "note": "",
+      "taughtWeek": 7,
+      "firstSeenDraft2": 7
+    },
+    {
+      "id": 55,
+      "term": "smallest adequate tool / model",
+      "patterns": [
+        "smallest adequate",
+        "\\badequate\\b"
+      ],
+      "status": "replace",
+      "plain": "the smallest model that does the job",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 7,
+      "firstSeenDraft2": 7
+    },
+    {
+      "id": 56,
+      "term": "brute-force scaling",
+      "patterns": [
+        "brute-force"
+      ],
+      "status": "replace",
+      "plain": "making models ever bigger",
+      "definition": "",
+      "note": "Week 7 title becomes \"Using Only as Much AI as the Job Needs\".",
+      "taughtWeek": 7,
+      "firstSeenDraft2": null
+    },
+    {
+      "id": 57,
+      "term": "evaluation (eval)",
+      "patterns": [
+        "\\bevaluations?\\b",
+        "\\bevals?\\b"
+      ],
+      "status": "keep",
+      "plain": "evaluation",
+      "definition": "A small test you build from your own material to see whether a model does your task well enough.",
+      "note": "The new Week 9 (Run Your Evaluation) is built on this term.",
+      "taughtWeek": 8,
+      "firstSeenDraft2": 7
+    },
+    {
+      "id": 58,
+      "term": "benchmark / leaderboard",
+      "patterns": [
+        "benchmarks?",
+        "leaderboards?"
+      ],
+      "status": "keep",
+      "plain": "benchmark; leaderboard",
+      "definition": "A benchmark is a public test; a leaderboard ranks models on it.",
+      "note": "",
+      "taughtWeek": 8,
+      "firstSeenDraft2": 4
+    },
+    {
+      "id": 59,
+      "term": "threshold",
+      "patterns": [
+        "threshold"
+      ],
+      "status": "replace",
+      "plain": "pass mark",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 8,
+      "firstSeenDraft2": 8
+    },
+    {
+      "id": 60,
+      "term": "judge model / LLM-as-judge",
+      "patterns": [
+        "judge models?",
+        "llm-as-a?-?judge",
+        "models as judges"
+      ],
+      "status": "replace",
+      "plain": "using an AI to grade another AI",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 8,
+      "firstSeenDraft2": 8
+    },
+    {
+      "id": 61,
+      "term": "self-preference bias",
+      "patterns": [
+        "self-preference"
+      ],
+      "status": "replace",
+      "plain": "AI graders favor answers like their own",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 8,
+      "firstSeenDraft2": 8
+    },
+    {
+      "id": 62,
+      "term": "data jurisdiction",
+      "patterns": [
+        "jurisdiction"
+      ],
+      "status": "replace",
+      "plain": "which country's laws cover your data",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 8,
+      "firstSeenDraft2": 8
+    },
+    {
+      "id": 63,
+      "term": "license (model license)",
+      "patterns": [
+        "\\blicen[cs]e"
+      ],
+      "status": "keep",
+      "plain": "license",
+      "definition": "The terms that say what you may do with a model.",
+      "note": "",
+      "taughtWeek": 8,
+      "firstSeenDraft2": 4
+    },
+    {
+      "id": 64,
+      "term": "failure mode",
+      "patterns": [
+        "failure modes?"
+      ],
+      "status": "replace",
+      "plain": "way things go wrong",
+      "definition": "",
+      "note": "Week 10 title becomes \"How Agents Fail and How Errors Spread\".",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 65,
+      "term": "drift",
+      "patterns": [
+        "\\bdrift\\w*"
+      ],
+      "status": "keep",
+      "plain": "drift",
+      "definition": "An agent slowly wandering from its task over a long run.",
+      "note": "",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 2
+    },
+    {
+      "id": 66,
+      "term": "cascade / cascading failure",
+      "patterns": [
+        "cascad\\w*"
+      ],
+      "status": "keep",
+      "plain": "cascade",
+      "definition": "An early mistake that later steps accept and build on.",
+      "note": "",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 10
+    },
+    {
+      "id": 67,
+      "term": "compounding vulnerabilities",
+      "patterns": [
+        "vulnerabilit\\w*"
+      ],
+      "status": "replace",
+      "plain": "(drop)",
+      "definition": "",
+      "note": "Cut from the title.",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 8
+    },
+    {
+      "id": 68,
+      "term": "execution trace",
+      "patterns": [
+        "execution traces?",
+        "\\btraces?\\b"
+      ],
+      "status": "keep",
+      "plain": "trace",
+      "definition": "The agent's step-by-step record of what it did.",
+      "note": "\"Execution\" dropped.",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 8
+    },
+    {
+      "id": 69,
+      "term": "root error / first divergence",
+      "patterns": [
+        "root error",
+        "first divergence"
+      ],
+      "status": "replace",
+      "plain": "the first mistake",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 10
+    },
+    {
+      "id": 70,
+      "term": "containment",
+      "patterns": [
+        "containment"
+      ],
+      "status": "replace",
+      "plain": "stopping errors from spreading",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 10
+    },
+    {
+      "id": 71,
+      "term": "prompt injection",
+      "patterns": [
+        "prompt injection"
+      ],
+      "status": "keep",
+      "plain": "prompt injection",
+      "definition": "Hidden instructions in a web page or file that an AI tool mistakes for yours.",
+      "note": "",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 5
+    },
+    {
+      "id": 72,
+      "term": "provenance",
+      "patterns": [
+        "provenance"
+      ],
+      "status": "decide",
+      "plain": "where it came from",
+      "definition": "The record of where a claim or item came from.",
+      "note": "Recommend keep and define: humanities students meet it in archives and art history. Alternative: \"source record\".",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 3
+    },
+    {
+      "id": 73,
+      "term": "circular reporting",
+      "patterns": [
+        "circular reporting"
+      ],
+      "status": "keep",
+      "plain": "circular reporting",
+      "definition": "One unchecked claim that comes back through other channels and looks like confirmation.",
+      "note": "",
+      "taughtWeek": 10,
+      "firstSeenDraft2": 10
+    },
+    {
+      "id": 74,
+      "term": "governance",
+      "patterns": [
+        "governance"
+      ],
+      "status": "keep",
+      "plain": "governance",
+      "definition": "The rules for a technology and who enforces them.",
+      "note": "",
+      "taughtWeek": 11,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 75,
+      "term": "agent identity / agent attribution",
+      "patterns": [
+        "agent identity",
+        "agent-attribution",
+        "\\battribution\\b"
+      ],
+      "status": "replace",
+      "plain": "knowing whether a person or an agent is acting, and for whom",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 11,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 76,
+      "term": "proof-of-human",
+      "patterns": [
+        "proof-of-human",
+        "proof of personhood"
+      ],
+      "status": "keep",
+      "plain": "proof of human",
+      "definition": "Ways to show online that a real person is there.",
+      "note": "",
+      "taughtWeek": 11,
+      "firstSeenDraft2": 11
+    },
+    {
+      "id": 77,
+      "term": "Jevons paradox",
+      "patterns": [
+        "jevons"
+      ],
+      "status": "keep",
+      "plain": "Jevons paradox",
+      "definition": "When something gets cheaper to do, people often do so much more of it that total use goes up.",
+      "note": "",
+      "taughtWeek": 11,
+      "firstSeenDraft2": 11
+    },
+    {
+      "id": 78,
+      "term": "societal implications",
+      "patterns": [
+        "societal implications"
+      ],
+      "status": "replace",
+      "plain": "effects on society",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 11,
+      "firstSeenDraft2": 10
+    },
+    {
+      "id": 79,
+      "term": "Deliberate (Cognitive Engineering) Workflow",
+      "patterns": [
+        "deliberate cognitive engineering workflow"
+      ],
+      "status": "replace",
+      "plain": "your AI workflow",
+      "definition": "",
+      "note": "Week 12 title becomes \"Designing Your Own AI Workflow\".",
+      "taughtWeek": 12,
+      "firstSeenDraft2": 11
+    },
+    {
+      "id": 80,
+      "term": "Deliberate AI Toolkit",
+      "patterns": [
+        "deliberate ai toolkit"
+      ],
+      "status": "keep",
+      "plain": "Deliberate AI Toolkit",
+      "definition": "Your capstone: a documented workflow showing which tools you use, their limits and how you check them.",
+      "note": "Course product name.",
+      "taughtWeek": 12,
+      "firstSeenDraft2": 13
+    },
+    {
+      "id": 81,
+      "term": "human checkpoint",
+      "patterns": [
+        "checkpoints?"
+      ],
+      "status": "keep",
+      "plain": "checkpoint",
+      "definition": "A point where a person must review the work before it continues.",
+      "note": "",
+      "taughtWeek": 3,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 82,
+      "term": "engineer the middle",
+      "patterns": [
+        "engineer the middle"
+      ],
+      "status": "replace",
+      "plain": "design the steps in between",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 13,
+      "firstSeenDraft2": 13
+    },
+    {
+      "id": 83,
+      "term": "capability horizons / human cognitive agency",
+      "patterns": [
+        "capability horizons?",
+        "cognitive agency"
+      ],
+      "status": "replace",
+      "plain": "what AI may do next, and how to keep thinking for yourself",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 13,
+      "firstSeenDraft2": 13
+    },
+    {
+      "id": 84,
+      "term": "oral defense / oral examination",
+      "patterns": [
+        "oral defen[cs]e",
+        "oral exam\\w*"
+      ],
+      "status": "keep",
+      "plain": "oral defense",
+      "definition": "Explaining and defending your work out loud and answering questions on it.",
+      "note": "New in Draft 3: Weeks 14-15.",
+      "taughtWeek": 13,
+      "firstSeenDraft2": null
+    },
+    {
+      "id": 85,
+      "term": "peer examiner",
+      "patterns": [
+        "peer examiner"
+      ],
+      "status": "keep",
+      "plain": "peer examiner",
+      "definition": "A classmate assigned to read your toolkit in advance and question you at your defense.",
+      "note": "New in Draft 3.",
+      "taughtWeek": 13,
+      "firstSeenDraft2": null
+    },
+    {
+      "id": 86,
+      "term": "block names: Continuity, Framing & Norms / Applied Lab & Synthesis",
+      "patterns": [
+        "framing & norms",
+        "lab & synthesis",
+        "conceptual framing"
+      ],
+      "status": "replace",
+      "plain": "Recap and Today's Question / New Ideas / Lab: Try It, Then Build a Checklist / Exit Ticket and Next Week",
+      "definition": "",
+      "note": "",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    },
+    {
+      "id": 87,
+      "term": "synthesis",
+      "patterns": [
+        "\\bsynthesis\\b"
+      ],
+      "status": "replace",
+      "plain": "pulling it together",
+      "definition": "",
+      "note": "Except Module 5 if you want to keep it in the module title.",
+      "taughtWeek": 1,
+      "firstSeenDraft2": 1
+    }
+  ],
+  "draft3Plan": {
+    "weeks": [
+      {
+        "week": 1,
+        "draft2": "Beyond the Oracle: Foundations of Cognitive Engineering",
+        "draft3": "Beyond the Oracle: What Cognitive Engineering Is"
+      },
+      {
+        "week": 2,
+        "draft2": "Under the Hood: Tokens, Context Economics & Inference Scaling",
+        "draft3": "How a Model Writes: Tokens, Memory Limits and Thinking Time"
+      },
+      {
+        "week": 3,
+        "draft2": "Interface Design: From Prompt Engineering to System Harnesses",
+        "draft3": "Writing Instructions You Can Check"
+      },
+      {
+        "week": 4,
+        "draft2": "The Open-Weights Revolution & Local Infrastructure",
+        "draft3": "Models You Can Run Yourself"
+      },
+      {
+        "week": 5,
+        "draft2": "Always-On Agents: Muse, Dots, and Grok Bot",
+        "draft3": "Agents That Keep Working: Muse, Dots and Grok Bot"
+      },
+      {
+        "week": 6,
+        "draft2": "Self-Improving Feedback Loops & Agentic Orchestration",
+        "draft3": "When AI Checks Its Own Work"
+      },
+      {
+        "week": 7,
+        "draft2": "Compute Proportionality & \"Green AI\"",
+        "draft3": "Using Only as Much AI as the Job Needs"
+      },
+      {
+        "week": 8,
+        "draft2": "Right-Sizing the Model: Evaluations for Proportional Choice",
+        "draft3": "Right-Sizing the Model: Test Before You Choose"
+      },
+      {
+        "week": 9,
+        "draft2": "(new)",
+        "draft3": "Run Your Evaluation"
+      },
+      {
+        "week": 10,
+        "draft2": "Week 9: Agentic Failure Modes, Drift & Compounding Vulnerabilities",
+        "draft3": "How Agents Fail and How Errors Spread"
+      },
+      {
+        "week": 11,
+        "draft2": "Week 10: Governance, Agent Identity & Societal Implications",
+        "draft3": "Rules, Identity and Effects on Society"
+      },
+      {
+        "week": 12,
+        "draft2": "Week 11: Designing a Deliberate Cognitive Engineering Workflow",
+        "draft3": "Designing Your Own AI Workflow"
+      },
+      {
+        "week": 13,
+        "draft2": "Week 12: Capstone Portfolio Defense & Future Horizons",
+        "draft3": "Workshop: Peer Review, Practice Questions, Looking Ahead"
+      },
+      {
+        "week": 14,
+        "draft2": "(new)",
+        "draft3": "Oral Defenses I"
+      },
+      {
+        "week": 15,
+        "draft2": "(new)",
+        "draft3": "Oral Defenses II"
+      }
+    ],
+    "modules": [
+      {
+        "module": 1,
+        "draft2": "Foundations of Cognitive Engineering & Model Mechanics",
+        "draft3": "How AI Models Work (Weeks 1–3)"
+      },
+      {
+        "module": 2,
+        "draft2": "Architectures of Autonomy & Self-Correction",
+        "draft3": "Agents and Self-Checking (Weeks 4–6)"
+      },
+      {
+        "module": 3,
+        "draft2": "Proportionality & Model Selection",
+        "draft3": "Right-Sizing and Choosing a Model (Weeks 7–9)"
+      },
+      {
+        "module": 4,
+        "draft2": "Governance, Auditing & Agentic Responsibility",
+        "draft3": "Failure, Rules and Responsibility (Weeks 10–11)"
+      },
+      {
+        "module": 5,
+        "draft2": "Applied Synthesis & Evaluation",
+        "draft3": "Your Workflow and Its Defense (Weeks 12–15)"
+      }
+    ],
+    "schedule": [
+      "Weeks 1–8: as in Draft 2, rewritten in plain language.",
+      "Week 9 (new): Run Your Evaluation. Students run the Week 8 method on their own course material.",
+      "Weeks 10–12: Draft 2 Weeks 9–11. Toolkit draft due Week 12.",
+      "Week 13 (new): Workshop. Peer review of toolkits, a practice round of questioning in pairs, why oral exams test understanding, and the look ahead from Draft 2 Week 12. Final toolkit due, so examiners can read it before Week 14.",
+      "Weeks 14–15: Oral defenses, six students per session, within the 60-minute meeting. Each gets 10 minutes: 3 presenting, 5 of questions from two assigned peer examiners and then the instructor, 1 scoring, 1 changeover.",
+      "Each student examines two classmates; the quality of their questions counts toward participation. Rubric: explain the workflow, justify the choices, answer a challenge, name its limits. [PLACEHOLDER: accommodations and alternative format.]"
+    ]
+  },
+  "weekFields": "taughtWeek = the week that teaches the term (Draft 3 numbering). firstSeenDraft2 = earliest week where Draft 2 already uses it, mapped to Draft 3 numbering."
+}
