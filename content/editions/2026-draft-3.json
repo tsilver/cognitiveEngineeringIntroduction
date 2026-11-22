@@ -11,7 +11,9 @@
   "lengthWeeks": 15,
   "lexicon": "content/lexicon/lexicon.json",
   "weekPlan": "See draft3Plan in content/lexicon/lexicon.json until the schedule moves into course.json.",
-  "weeks": {},
+  "weeks": {
+    "1": "v4"
+  },
   "changelog": [
     {
       "date": "2026-11-22",

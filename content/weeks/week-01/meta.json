@@ -2,27 +2,27 @@
   "week": 1,
   "module": 1,
   "slug": "week-01",
-  "title": "Beyond the Oracle: Foundations of Cognitive Engineering",
-  "status": "pilot-review",
-  "currentVersion": "v3",
+  "title": "Beyond the Oracle: What Cognitive Engineering Is",
+  "status": "draft-3-review",
+  "currentVersion": "v4",
   "checklist": {
-    "name": "Computation vs. Human Judgment Checklist",
+    "name": "Human or Machine? Checklist",
     "items": [
       {
         "name": "Accountability",
-        "question": "Can the human verify and defend every claim?"
+        "question": "Can you check and defend every claim yourself?"
       },
       {
         "name": "Productive friction",
-        "question": "Is the cognitive struggle the actual point of the task?"
+        "question": "Is the struggle the point of the task?"
       },
       {
-        "name": "Conflict vs. structure",
-        "question": "Does the task weigh unresolved human disagreement, or organize bounded text?"
+        "name": "Disagreement or organizing?",
+        "question": "A real disagreement to weigh, or a fixed text to organize?"
       },
       {
-        "name": "Negative constraints",
-        "question": "Did the user specify what the model must not do?"
+        "name": "\"Don't\" rules",
+        "question": "Did you tell the tool what it must not do?"
       }
     ]
   },
@@ -32,15 +32,15 @@
     "Competing definitions of liberty in primary sources (political theory)"
   ],
   "keyTerms": [
-    "cognitive engineering",
-    "passive reliance",
-    "intentional tool engineering",
-    "statistical token generation",
-    "algorithmic (cognitive) proportionality",
-    "interpretive narrowing",
-    "sycophancy",
-    "false coherence",
-    "negative constraints"
+    "Cognitive Engineering",
+    "oracle",
+    "audit",
+    "passive use",
+    "deliberate use",
+    "right-sizing",
+    "productive friction",
+    "hand off",
+    "AI Process Log"
   ],
   "closingBridge": "Why did the chatbot invent a causal link between crop failures and print culture that the student never asked for?",
   "versions": [
@@ -77,6 +77,30 @@
         "Course-arc sentence: Weeks 7-8 now 'compute proportionality and evaluating which model fits a task'."
       ],
       "reason": "Instructor decision, 2026-11-22: Week 8 redesigned around evaluations for model selection (2026-draft-2)."
+    },
+    {
+      "version": "v4",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v4-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3 plain-language rewrite for the 15-week Honors edition.",
+      "changes": [
+        "All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 8.5).",
+        "Course arc now 15 weeks; capstone defense moved from Week 12 to oral defenses in Weeks 14-15.",
+        "Part 1 introduces the Course Lexicon and 'How I Built This' (one sentence each).",
+        "Defines Cognitive Engineering, oracle, audit, right-sizing and productive friction; glosses token and Deliberate AI Toolkit ahead of the weeks that teach them.",
+        "Checklist renamed 'Human or Machine? Checklist'; items 3 and 4 reworded ('Disagreement or organizing?', '\"Don't\" rules').",
+        "Exit ticket steps renamed 'Your step', 'The AI's step', 'Audit step', and named as the first AI Process Log entry.",
+        "Audit fixes: Case 3 now has a weak point for pairs to find (pair question 3 and instructor key); Part 1 time limit for the new items."
+      ],
+      "draft": "versions/v4-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/01-d3-rewrite-prompt.md",
+        "prompts/02-d3-audit-prompt.md"
+      ]
     }
   ]
 }

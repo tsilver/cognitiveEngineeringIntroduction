@@ -4,22 +4,22 @@
   "entries": [
     {
       "week": 1,
-      "checklist": "Computation vs. Human Judgment: Accountability; Productive friction; Conflict vs. structure; Negative constraints",
+      "checklist": "Human or Machine?: Accountability; Productive friction; Disagreement or organizing?; \"Don't\" rules",
       "domainsUsed": [
         "Sophocles, Antigone (philosophy seminar)",
         "Causes of the 1848 revolutions (historiography)",
         "Competing definitions of liberty in primary sources (political theory)"
       ],
       "keyTerms": [
-        "cognitive engineering",
-        "passive reliance",
-        "intentional tool engineering",
-        "statistical token generation",
-        "algorithmic (cognitive) proportionality",
-        "interpretive narrowing",
-        "sycophancy",
-        "false coherence",
-        "negative constraints"
+        "Cognitive Engineering",
+        "oracle",
+        "audit",
+        "passive use",
+        "deliberate use",
+        "right-sizing",
+        "productive friction",
+        "hand off",
+        "AI Process Log"
       ],
       "closingBridge": "Why did the chatbot invent a causal link between crop failures and print culture that the student never asked for?"
     },
