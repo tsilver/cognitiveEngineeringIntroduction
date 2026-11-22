@@ -13,7 +13,7 @@
     "No stacks of three or more nouns (\"agent permission model design\").",
     "Prefer verbs to nouns made from verbs (\"check the work\", not \"validation of the work\").",
     "Slides use the plain term only. The instructor guide may give the technical term once, in brackets, in an Instructor note.",
-    "Report reading level (Flesch-Kincaid grade 10-12) as a secondary check only. The vocabulary check against this list is the main measure."
+    "Report reading level (Flesch-Kincaid grade, at or below 12) as a secondary check only. The vocabulary check against this list is the main measure."
   ],
   "terms": [
     {
@@ -407,12 +407,12 @@
       "id": 30,
       "term": "constrain",
       "patterns": [
-        "\\bconstrain\\w*"
+        "\\bconstrain(s|ed|ing)?\\b"
       ],
       "status": "replace",
       "plain": "limit",
       "definition": "",
-      "note": "\"Constraints\" as a noun may stay where it means stated limits (cost, privacy).",
+      "note": "\"Constraints\" as a noun may stay where it means stated limits (cost, privacy). The noun is allowed, as in the AI use policy's \"what constraints you set\".",
       "taughtWeek": 3,
       "firstSeenDraft2": 1
     },
@@ -567,13 +567,12 @@
       "term": "approval rule / mandatory approval / independent gate",
       "patterns": [
         "mandatory approval",
-        "independent gate",
-        "approval agent"
+        "independent gate"
       ],
       "status": "replace",
       "plain": "approval step; a separate check before it acts",
       "definition": "",
-      "note": "",
+      "note": "\"Approval agent\" stays where it names Meta Muse's actual feature.",
       "taughtWeek": 5,
       "firstSeenDraft2": 5
     },

@@ -5,6 +5,7 @@ Usage:
   python3 scripts/lint_lexicon.py                 # report on current content
   python3 scripts/lint_lexicon.py --json out.json # also write per-term counts
   python3 scripts/lint_lexicon.py --strict        # exit 1 if any 'replace' term is found
+  python3 scripts/lint_lexicon.py --only week-03 --where  # one file, with each hit in context
 
 Reads content/lexicon/lexicon.json. Scans content/syllabus.md, each week's lesson.md
 and slides.json. Instructor-only "Instructor note" / "Instructor key" paragraphs are
@@ -86,6 +87,16 @@ def sources():
 
 def main():
     docs = list(sources())
+    if "--only" in sys.argv:
+        want = sys.argv[sys.argv.index("--only") + 1]
+        docs = [d for d in docs if want in d[0]]
+    if "--where" in sys.argv:
+        for e in LEX["terms"]:
+            if e["status"] != "replace": continue
+            for name, txt in docs:
+                for p in e["patterns"]:
+                    for m in re.finditer(p, txt, re.I):
+                        a = max(0, m.start() - 50); print(f"  [{e['term']}] {name}: ...{txt[a:m.end()+40].replace(chr(10),' ')}...")
     counts = {}
     for e in LEX["terms"]:
         per = {}
@@ -99,7 +110,7 @@ def main():
     print(f"Replaced terms still present: {len(flagged)} of {sum(1 for e in LEX['terms'] if e['status']=='replace')}")
     for c in sorted(flagged, key=lambda c: -c["total"])[:25]:
         print(f"  {c['total']:4d}  {c['term']}")
-    print("Reading level (Flesch-Kincaid grade, target 10-12):")
+    print("Reading level (Flesch-Kincaid grade, aim at or below 12):")
     for k, v in grades.items():
         print(f"  {v:5}  {k}")
     if "--json" in sys.argv:
