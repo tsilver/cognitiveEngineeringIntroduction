@@ -48,21 +48,21 @@
     },
     {
       "week": 3,
-      "checklist": "Harness Design: Separate rules from material; Examples illustrate, not define; Every schema needs an exit; Evidence before verdict",
+      "checklist": "Instruction Design: Separate rules from material; Examples illustrate, not define; Every form needs a way out; Evidence before verdict",
       "domainsUsed": [
         "Peer essay feedback with a rubric (education, writing)",
         "Framing in legislative floor speeches on a farm bill (political science)",
         "Provenance of a 19th-century painting with a 1938-1946 gap (art history)"
       ],
       "keyTerms": [
-        "system prompt (standing instructions)",
-        "tagged sections",
-        "few-shot examples",
-        "structured output / schema",
-        "validation step",
-        "harness",
-        "schema exit value",
-        "consistent in shape vs. deterministic"
+        "prompt",
+        "system prompt",
+        "labeled sections",
+        "examples",
+        "set format",
+        "evidence step",
+        "checkpoint",
+        "instructions and checks"
       ],
       "closingBridge": "Where did the confidential letters go, and does a model have to run on someone else's computer?",
       "reconciles": [

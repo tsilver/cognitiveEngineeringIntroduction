@@ -1,18 +1,97 @@
 {
-  "week": 3, "module": 1, "slug": "week-03",
-  "title": "Interface Design: From Prompt Engineering to System Harnesses",
-  "status": "pilot-review", "currentVersion": "v2",
-  "checklist": { "name": "Harness Design Checklist", "items": [
-    { "name": "Separate rules from material", "question": "Are instructions and sources tagged, with an ID for every source?" },
-    { "name": "Examples illustrate, not define", "question": "Is there more than one example where variety matters, and a note on what not to copy?" },
-    { "name": "Every schema needs an exit", "question": "Can each field say none, unclear or not found, and do quote fields require verbatim text with a location?" },
-    { "name": "Evidence before verdict", "question": "Does the model show evidence first, and will a human spot-check it?" } ] },
-  "domainsUsed": ["Peer essay feedback with a rubric (education, writing)", "Framing in legislative floor speeches on a farm bill (political science)", "Provenance of a 19th-century painting with a 1938-1946 gap (art history)"],
-  "keyTerms": ["system prompt (standing instructions)", "tagged sections", "few-shot examples", "structured output / schema", "validation step", "harness", "schema exit value", "consistent in shape vs. deterministic"],
-  "reconciles": ["Week 1 negative constraints become one component of a harness", "Week 2 position effects become deliberate ordering and tagging", "Corrects the syllabus phrase 'deterministic constraints'"],
+  "week": 3,
+  "module": 1,
+  "slug": "week-03",
+  "title": "Writing Instructions You Can Check",
+  "status": "draft-3-review",
+  "currentVersion": "v3",
+  "checklist": {
+    "name": "Instruction Design Checklist",
+    "items": [
+      {
+        "name": "Separate rules from material",
+        "question": "Label instructions and sources; give every source an ID."
+      },
+      {
+        "name": "Examples illustrate, not define",
+        "question": "Vary examples; say what not to copy."
+      },
+      {
+        "name": "Every form needs a way out",
+        "question": "\"None,\" \"unclear,\" \"not found\"; exact text with a location for quotes."
+      },
+      {
+        "name": "Evidence before verdict",
+        "question": "Require the evidence step first, then spot-check it yourself."
+      }
+    ]
+  },
+  "domainsUsed": [
+    "Peer essay feedback with a rubric (education, writing)",
+    "Framing in legislative floor speeches on a farm bill (political science)",
+    "Provenance of a 19th-century painting with a 1938-1946 gap (art history)"
+  ],
+  "keyTerms": [
+    "prompt",
+    "system prompt",
+    "labeled sections",
+    "examples",
+    "set format",
+    "evidence step",
+    "checkpoint",
+    "instructions and checks"
+  ],
+  "reconciles": [
+    "Week 1 negative constraints become one component of a harness",
+    "Week 2 position effects become deliberate ordering and tagging",
+    "Corrects the syllabus phrase 'deterministic constraints'"
+  ],
   "closingBridge": "Where did the confidential letters go, and does a model have to run on someone else's computer?",
-  "sources": ["anthropic-prompt-engineering", "washington-principles-1998"],
+  "sources": [
+    "anthropic-prompt-engineering",
+    "washington-principles-1998"
+  ],
   "versions": [
-    { "version": "v1", "file": "versions/v1-draft.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/01-generation-prompt.md", "summary": "First draft from the generation template." },
-    { "version": "v2", "file": "lesson.md", "snapshot": "versions/v2-final.md", "date": "2026-11-16", "author": "Claude Opus 5.5", "prompt": "prompts/02-audit-prompt.md", "audit": "audit.md", "summary": "Revised after the stress-test audit: 9 findings, including a factual correction ('deterministic'), a live rewrite of Week 2's case, an instructor key, a flaw added to the model-good case, and a lab-based bridge." } ]
+    {
+      "version": "v1",
+      "file": "versions/v1-draft.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/01-generation-prompt.md",
+      "summary": "First draft from the generation template."
+    },
+    {
+      "version": "v2",
+      "file": "lesson.md",
+      "snapshot": "versions/v2-final.md",
+      "date": "2026-11-16",
+      "author": "Claude Opus 5.5",
+      "prompt": "prompts/02-audit-prompt.md",
+      "audit": "audit.md",
+      "summary": "Revised after the stress-test audit: 9 findings, including a factual correction ('deterministic'), a live rewrite of Week 2's case, an instructor key, a flaw added to the model-good case, and a lab-based bridge."
+    },
+    {
+      "version": "v3",
+      "edition": "2026-draft-3",
+      "file": "lesson.md",
+      "snapshot": "versions/v3-final.md",
+      "date": "2026-11-22",
+      "author": "Claude Opus 5.5 at instructor's direction",
+      "summary": "Draft 3 plain-language rewrite for the 15-week Honors edition.",
+      "changes": [
+        "All student-facing text rewritten in plain language against the approved word list (0 replaced terms; reading level grade 8.3).",
+        "Title: 'Writing Instructions You Can Check'. 'Harness' becomes 'instructions and checks'; 'few-shot', 'structured output', 'schema' and 'validation step' replaced.",
+        "Defines prompt, system prompt and checkpoint (the word list assigns them to Week 3).",
+        "Case 3 renamed 'The Ownership Record' with a gloss for provenance (taught in Week 10).",
+        "Checklist renamed 'Instruction Design Checklist'; item 3 'Every form needs a way out'.",
+        "Audit fixes: instructor pacing note for Part 2A; course-wide note to vary which lab case is strongest."
+      ],
+      "draft": "versions/v3-draft.md",
+      "audit": "audit-d3.md",
+      "prompts": [
+        "prompts/03-d3-rewrite-prompt.md",
+        "prompts/04-d3-audit-prompt.md"
+      ]
+    }
+  ]
 }

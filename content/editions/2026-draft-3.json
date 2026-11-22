@@ -13,7 +13,8 @@
   "weekPlan": "See draft3Plan in content/lexicon/lexicon.json until the schedule moves into course.json.",
   "weeks": {
     "1": "v4",
-    "2": "v3"
+    "2": "v3",
+    "3": "v3"
   },
   "changelog": [
     {
