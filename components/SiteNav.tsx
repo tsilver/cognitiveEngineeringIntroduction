@@ -9,6 +9,7 @@ const LINKS = [
   { href: "/how-i-built-this", label: "How I Built This" },
   { href: "/provenance", label: "Provenance" },
   { href: "/editions", label: "Editions" },
+  { href: "/me", label: "My account" },
 ];
 
 export function SiteNav() {

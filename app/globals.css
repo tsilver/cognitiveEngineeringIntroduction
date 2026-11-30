@@ -149,3 +149,8 @@ main { max-width: 72rem; margin: 0 auto; padding: var(--space-4) var(--space-3) 
   body { background: #fff; color: #000; }
   main { padding: 0; }
 }
+
+/* ---------- forms ---------- */
+.form { display: grid; gap: var(--space-2); justify-items: start; margin: var(--space-3) 0; }
+.form label { font-weight: 700; margin-top: var(--space-2); }
+.form .button { margin-top: var(--space-2); }
