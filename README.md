@@ -11,6 +11,9 @@ Content, provenance and product spec for the Wilmington College Honors seminar "
 | `content/` | Everything the course publishes: syllabus, methodology, weekly lessons, slide specs, prompts, drafts, audits, sources, original materials |
 | `content/provenance/` | The instructor's original PDFs (with extracted text) and a verbatim log of the instructions given to the AI |
 | `docs/PRODUCT_SPEC.md` | Specification for the Vercel web app: pages, feedback model, data model, milestones |
+| `app/`, `components/`, `lib/` | The course website (Next.js) |
+| `infra/supabase/` | Database and storage setup for a course offering |
+| `docs/SECRETS.md` | Every key the app uses: what it is, how to get it, where it is stored (no values) |
 | `CLAUDE.md` | Working rules for Claude Code in this repo |
 | `schemas/` | JSON Schemas for week metadata, slide decks and exported feedback |
 | `scripts/` | `build_docs.py` (Markdown to HTML for Google Docs), `build_slides.js` (slides.json to .pptx), `new_week_prompts.py` (fill prompts from the continuity log) and `register_week.py` (record a finished week) |
@@ -20,6 +23,26 @@ Content, provenance and product spec for the Wilmington College Honors seminar "
 
 Generated copies live in "Wilmington Honors Course - AI Inquiry". Folder and file ids are in `content/drive-manifest.json`.
 
-## Building the product
+## The course website
 
-Open this folder in Claude Code and start with milestone 1 in `docs/PRODUCT_SPEC.md`: a read-only Next.js site built from `content/`.
+A Next.js app in this repository (`app/`, `components/`, `lib/`) publishes the course from `content/`. It reads content at build time and never changes it. Milestone 1 (read-only site) is built; later milestones are in `docs/PRODUCT_SPEC.md` §12.6.
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # production build: every page is pre-rendered
+```
+
+| Page | Source |
+|---|---|
+| `/` | `content/course.json` |
+| `/syllabus` | `content/syllabus.md` |
+| `/weeks/N` (Lesson, Slides, Lab handout, How this was made, Feedback) | `content/weeks/week-NN/` |
+| `/weeks/N/versions/vK` | each version in `meta.json`, with a word-level diff from the previous one |
+| `/lexicon` | `content/lexicon/student-lexicon.json`, `lexicon.json` |
+| `/how-i-built-this` | `content/provenance/how-i-built-this.md` (section ids like `#hib-6.1`) |
+| `/provenance`, `/editions`, `/files/…` | provenance, editions, and any repository file under `content/` |
+
+Slides are rendered by `components/slides/Slide.tsx`, one component per slide type, mirroring `scripts/build_slides.js`. `npm run build` copies the built `.pptx` decks and the instructor's original PDFs into `public/downloads/`.
+
+**Vercel:** framework preset Next.js, root directory = repository root, build command `npm run build`. No environment variables are needed for milestone 1; `SITE_INDEXING=on` lets search engines index the site (off by default while the edition is a draft). Supabase setup for later milestones: `infra/supabase/README.md`; keys: `docs/SECRETS.md`.

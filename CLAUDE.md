@@ -15,10 +15,14 @@ This repository holds the content and the product spec for "Cognitive Engineerin
 - Any AI-generated content must record its filled prompt in the week's `prompts/` folder before it is committed.
 - Keep `scripts/build_slides.js` and the web slide components in sync: same slide types, same fields, same palette (ink `1C2430`, accent `8A2432`, tint `F2F4F6`, slate `4A5868`, rose `D9A0A6`, mist `C9D1D9`; Cambria headings, Calibri body).
 - Validate JSON against `schemas/` before committing.
+- The website keeps one slide component per slide type in `components/slides/Slide.tsx`; a new slide type needs both that component and a renderer in `scripts/build_slides.js`.
+- Database objects for a course offering live only in its own schema (`infra/supabase/`); never touch other schemas in the shared Supabase project. Never commit secret values (`docs/SECRETS.md`).
 
 ## Commands
 
 ```bash
+npm run dev                              # course website at localhost:3000 (reads content/)
+npm run build                            # production build of the website
 python3 scripts/build_docs.py            # content -> build/docs/*.html (Google Docs import) and *.md
 node scripts/build_slides.js 2 build/week-02-slides.pptx [path/to/apply_theme.js]
 ```
