@@ -217,7 +217,7 @@ Table names below are inside the course namespace.
 ### 12.6 Milestones (replaces section 8 order)
 
 1. **Read-only course site** (section 8.1 + section 11): home, syllabus, weeks 1–15 with Lesson, Slides, Lab handout and How this was made, Lexicon, How I Built This, provenance, editions with tracks. Static, no auth, styled with the course design system.
-2. **Accounts and cohorts:** magic-link sign-in, join codes, roles; the course schema, app role and RLS in Supabase.
+2. **Accounts and cohorts:** magic-link sign-in, join codes, roles; the course schema, app role and RLS in Supabase. *Built: `/signin`, `/join`, `/me`, `/instructor`; migration `0001`. Instructor role from `INSTRUCTOR_EMAILS`; new addresses need a valid class code before a link is sent; one link per address per minute.*
 3. **Practice evaluation:** submissions, open AI evaluation, evaluate-the-evaluator, AI Process Log.
 4. **Socratic dialogue** from evaluations and from any lesson section.
 5. **Session tab:** recordings and reviewed Read.AI analyses.

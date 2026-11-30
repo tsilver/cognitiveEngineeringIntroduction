@@ -21,6 +21,8 @@ Course key for Spring 2027: `cogeng_wilm_s27` (see `infra/supabase/README.md`). 
 | `AUTH_SECRET` | yes | app (signs sessions) | Production, Preview (different values) |
 | `GITHUB_TOKEN` | yes | app (feedback → issues) | Production only |
 | `GITHUB_REPO` | no | app | all |
+| `INSTRUCTOR_EMAILS` | no (but private) | app (who gets the instructor role) | Production, Preview |
+| `COURSE_SCHEMA` | no | app (optional; defaults to `cogeng_wilm_s27`) | all |
 
 Mark every "yes" as **Sensitive** in Vercel so it cannot be read back after saving. Use separate values for Preview wherever the service allows, so a preview deployment can't damage production data.
 
@@ -96,6 +98,14 @@ Same steps with the `cogeng_wilm_s27_owner` password and the **Session pooler** 
 ### 4b. Session signing secret (`AUTH_SECRET`)
 
 Not from a service: a random string that signs students' sign-in sessions. Generate one per environment with `openssl rand -base64 32` (or a password manager's 32+ character generator). Changing it signs everyone out.
+
+### 4c. Instructor accounts (`INSTRUCTOR_EMAILS`)
+
+Not a secret, but private: a comma-separated list of the email addresses that get the instructor role when they sign in, e.g. `instructor@college.edu`. Anyone not on the list is a student. Removing an address demotes that account at its next sign-in. These addresses can always request a sign-in link; everyone else needs a class code first.
+
+### 4d. Course schema (`COURSE_SCHEMA`, optional)
+
+The database schema for this offering. Defaults to `cogeng_wilm_s27`; set it only for a different offering (see `infra/supabase/README.md`).
 
 ## 5. GitHub token for the Project (`GITHUB_TOKEN`, `GITHUB_REPO`)
 

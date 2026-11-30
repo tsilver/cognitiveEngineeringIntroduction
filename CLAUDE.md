@@ -17,6 +17,7 @@ This repository holds the content and the product spec for "Cognitive Engineerin
 - Validate JSON against `schemas/` before committing.
 - The website keeps one slide component per slide type in `components/slides/Slide.tsx`; a new slide type needs both that component and a renderer in `scripts/build_slides.js`.
 - Database objects for a course offering live only in its own schema (`infra/supabase/`); never touch other schemas in the shared Supabase project. Never commit secret values (`docs/SECRETS.md`).
+- A database change is a new numbered file in `infra/supabase/migrations/` (never edit an applied one), mirrored in `lib/db/schema.ts`. Every table gets forced row-level security; queries for a signed-in user go through `asUser()` in `lib/db/index.ts`.
 
 ## Commands
 
