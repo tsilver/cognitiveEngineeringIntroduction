@@ -184,7 +184,7 @@ Each week page gets a **Session** tab: the class recording (cohort only, never p
 
 ### 12.3 GitHub Project as the instructor's work board
 
-In-app feedback stays as specified in section 5 (anchored, voted, anonymous by default). The instructor's revision work is tracked on the GitHub Project `users/tsilver/projects/1`: when the instructor accepts feedback or creates a revision proposal, the app opens a GitHub issue (no student names, an anchor link back to the item) and adds it to the Project. Issue state syncs back to the item's status. Students never need a GitHub account.
+In-app feedback stays as specified in section 5 (anchored, voted, anonymous by default). The instructor's revision work is tracked on the GitHub Project `users/tsilver/projects/1`: when the instructor accepts feedback or creates a revision proposal, the app opens a GitHub issue labelled `feedback` (no student names, an anchor link back to the item); the Project's built-in auto-add workflow puts it on the board, so the app's token needs only Issues access to this repository. Issue state syncs back to the item's status. Students never need a GitHub account.
 
 ### 12.4 Infrastructure
 
@@ -197,7 +197,7 @@ In-app feedback stays as specified in section 5 (anchored, voted, anonymous by d
   - Storage buckets are private and prefixed: `cogeng-wilm-s27-recordings`, `cogeng-wilm-s27-files`. Files are served with short-lived signed URLs.
 - **Auth:** email magic link through Auth.js with its tables in the course namespace, not Supabase Auth. Supabase Auth's user table is shared by every project in the Supabase project, which would mix this course's students with other projects' users.
 - **AI:** the Anthropic API through the Vercel AI SDK, server-side only. Every call stores model, prompt version, inputs and output.
-- **Secrets** (Supabase connection string for the app role, Anthropic key, email sender key, GitHub token for the Project) are set only in Vercel environment variables, never in the repo.
+- **Setup and secrets:** `infra/supabase/create-course.sql` creates the schema, both roles and the buckets for a course offering (reusable for future offerings; see `infra/supabase/README.md`). `docs/SECRETS.md` describes every key, how to obtain and limit it, and where it is stored. Values are set only in Vercel environment variables and a password manager, never in the repo.
 
 ### 12.5 Data (additions to section 6)
 
@@ -227,7 +227,7 @@ Target: milestones 1–3 before Week 1 of Spring 2027.
 
 ### 12.7 Open decisions
 
-- Where recordings are hosted (Supabase Storage bucket, or an external video host linked from the Session tab).
+- ~~Where recordings are hosted~~: decided 2026-11-30, Supabase Storage bucket `cogeng-wilm-s27-recordings`, served with signed URLs. Needs a plan whose file size limit fits a one-hour recording.
 - Whether Read.AI output is imported through its API or uploaded by the instructor.
 - Turn limit and tone for the Socratic tutor; whether students can start a dialogue without an evaluation.
 - Whether students can see classmates' anonymized agreement ratings on the evaluator (a useful Week 8 discussion artifact).
