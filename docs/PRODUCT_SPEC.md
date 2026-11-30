@@ -13,7 +13,7 @@ The design follows from the course's own AI policy. Students in the course must 
 1. **The repository is the source of truth for content.** Lessons, slides, prompts, drafts, audits and sources live as files in `content/`. The app reads them at build time. The app never edits content files; changes arrive as new versions committed to the repo.
 2. **Nothing is hidden about how content was made.** Every AI-generated version shows its model, prompt, inputs and audit. Every version that followed feedback links to the feedback items that motivated it.
 3. **Feedback is anchored.** Feedback attaches to a specific week, version and section (or slide), so it stays meaningful after the content changes.
-4. **Student privacy by default.** Feedback is shown to other users without names unless the student chooses otherwise. Exit tickets and graded work are never collected in this product.
+4. **Student privacy by default.** Feedback is shown to other users without names unless the student chooses otherwise. No grades of record are kept in this product. Since Spring 2027 (section 12), students may submit **practice** work for AI evaluation; the course is pass/fail and these evaluations are learning material, not grades.
 5. **Editions, not churn.** Each edition is also published to Google Drive in its own folder named with the edition and creation date, for example `Edition 2026-draft-2 (created 2026-11-22)`.
 6. **Editions, versioned per week.** Content changes during a term are versioned per week. An edition is a frozen set of week versions (for example `2026-draft-1`, `2027-spring`), so a cohort always knows what it was taught.
 
@@ -162,3 +162,72 @@ Content versions are referenced by `(week, version)` strings such as `(2, "v2")`
 - **Word list.** `content/lexicon/lexicon.json` drives the "If you see this word elsewhere" table and can power hover definitions on kept terms in lesson pages.
 - **How I Built This.** Publish `content/provenance/how-i-built-this.md` as its own page, with anchor links for each HIB section ID so citations resolve.
 - **Oral defense weeks.** Weeks 14–15 use a `blocks` override in `slides.json` (like Draft 2's Week 12). Defense rubrics and examiner sheets are instructor materials; show them to students (the rubric is public by design), but not the instructor's records.
+
+## 12. Spring 2027 cohort additions (2026-11-30)
+
+Decisions from the instructor for the first live cohort (Wilmington College Honors, Spring 2027). Where this section disagrees with sections 1–11, this section wins.
+
+### 12.1 Practice evaluation as part of the lesson
+
+The course is pass/fail. AI evaluation of student work is **practice only** and is itself course material: students experience AI grading, then evaluate the evaluator. The goal is engagement, not a grade.
+
+- **Submit.** A student submits practice work for a week: an exit ticket (three lines), an AI Process Log entry, a lab checklist, or a draft of the Week 9 report or the Deliberate AI Toolkit. Submissions are versioned; a resubmission is a new version.
+- **Evaluate, in the open.** An AI evaluator scores the work against that week's checklist or the published rubric. Following principle 2, the student sees everything the evaluator saw: the rubric, the filled prompt, the model name and date, and the evaluator's reasoning per criterion. Each evaluation is stored with its prompt and model, like all other AI output.
+- **Evaluate the evaluator.** For each criterion the student marks *agree / partly / disagree* and says why, and may flag a likely error (misread, wrong rubric, hallucinated quotation, unfair standard). This is the feedback the instructor is looking for, and it feeds Weeks 6, 8 and 10 (self-checking, AI graders' bias, how errors spread).
+- **Socratic follow-up.** From any evaluation the student can open a dialogue. The tutor asks questions and never writes or rewrites the student's work. It stops after a set number of turns and ends by asking the student to state, in one sentence, what they would change.
+- **Log it.** Each dialogue and each evaluation can be added to the student's AI Process Log with one click, recording what was asked, what was rejected and how it was checked, as the AI use policy requires.
+- **Instructor view.** The instructor sees all evaluations, the students' agreement ratings and the dialogues. Disagreement rates per criterion and per week are the main signal for improving rubrics and prompts. Evaluator prompts live in the repo (`content/weeks/week-NN/prompts/eval-*.md`) and are versioned like any other prompt.
+
+### 12.2 Session recordings and Read.AI analysis
+
+Each week page gets a **Session** tab: the class recording (cohort only, never public), the Read.AI summary and analysis, and links from the analysis back to the lesson sections it touches. The instructor uploads or links the analysis, reviews it, and publishes it; nothing reaches students unreviewed, because AI summaries of a class can misquote students. The analysis is labelled with its tool and date, like all AI output. Students can leave feedback anchored to the session (kind `session`).
+
+### 12.3 GitHub Project as the instructor's work board
+
+In-app feedback stays as specified in section 5 (anchored, voted, anonymous by default). The instructor's revision work is tracked on the GitHub Project `users/tsilver/projects/1`: when the instructor accepts feedback or creates a revision proposal, the app opens a GitHub issue (no student names, an anchor link back to the item) and adds it to the Project. Issue state syncs back to the item's status. Students never need a GitHub account.
+
+### 12.4 Infrastructure
+
+- **Hosting:** Vercel project `cognitiveengineeringintroduction`. The production branch is set in Vercel; `draft-3-honors` is the repository's default branch and `master` stays as the frozen Draft 2 baseline.
+- **Database and file storage:** Supabase project `ptitqfdfgxcyindopcuc`, which is **shared with other projects**. Isolation rules:
+  - All objects for this course live in one Postgres schema, `cogeng_wilm_s27` (preferred), or, if a schema is not possible, in `public` with every table prefixed `cogeng_wilm_s27_`. Index, constraint, policy and function names carry the same prefix.
+  - The app connects as a dedicated Postgres role (`cogeng_wilm_s27_app`) granted rights on that schema only, never as `postgres` or with the `service_role` key, so the app cannot read other projects' data.
+  - Row-level security on every table.
+  - Migrations (Drizzle) only create, alter or drop objects inside the namespace; CI fails a migration that touches anything else.
+  - Storage buckets are private and prefixed: `cogeng-wilm-s27-recordings`, `cogeng-wilm-s27-files`. Files are served with short-lived signed URLs.
+- **Auth:** email magic link through Auth.js with its tables in the course namespace, not Supabase Auth. Supabase Auth's user table is shared by every project in the Supabase project, which would mix this course's students with other projects' users.
+- **AI:** the Anthropic API through the Vercel AI SDK, server-side only. Every call stores model, prompt version, inputs and output.
+- **Secrets** (Supabase connection string for the app role, Anthropic key, email sender key, GitHub token for the Project) are set only in Vercel environment variables, never in the repo.
+
+### 12.5 Data (additions to section 6)
+
+Table names below are inside the course namespace.
+
+| Table | Key columns |
+|---|---|
+| `submissions` | id, user_id, cohort_id, week, kind (exit-ticket/process-log/checklist/report-draft/toolkit-draft), version, body, created_at |
+| `evaluations` | id, submission_id, rubric_ref, prompt_ref, model, criteria (jsonb: score, reasoning per criterion), overall, created_at |
+| `evaluation_reviews` | id, evaluation_id, user_id, criterion, verdict (agree/partly/disagree), reason, error_flag |
+| `dialogues` | id, user_id, evaluation_id (nullable), week, prompt_ref, model, status, created_at |
+| `dialogue_turns` | id, dialogue_id, role (student/tutor), body, created_at |
+| `process_log_entries` | id, user_id, week, asked, limits, rejected, checked, source (manual/dialogue/evaluation), source_id |
+| `sessions` | id, cohort_id, week, recording_path, recorded_on, analysis_md, analysis_tool, status (draft/published) |
+| `github_links` | id, feedback_id or proposal_id, issue_number, project_item_id, synced_at |
+
+### 12.6 Milestones (replaces section 8 order)
+
+1. **Read-only course site** (section 8.1 + section 11): home, syllabus, weeks 1–15 with Lesson, Slides, Lab handout and How this was made, Lexicon, How I Built This, provenance, editions with tracks. Static, no auth, styled with the course design system.
+2. **Accounts and cohorts:** magic-link sign-in, join codes, roles; the course schema, app role and RLS in Supabase.
+3. **Practice evaluation:** submissions, open AI evaluation, evaluate-the-evaluator, AI Process Log.
+4. **Socratic dialogue** from evaluations and from any lesson section.
+5. **Session tab:** recordings and reviewed Read.AI analyses.
+6. **Feedback** (section 5) with GitHub Project sync, then the instructor workflow, survey and analytics (former milestones 3–4).
+
+Target: milestones 1–3 before Week 1 of Spring 2027.
+
+### 12.7 Open decisions
+
+- Where recordings are hosted (Supabase Storage bucket, or an external video host linked from the Session tab).
+- Whether Read.AI output is imported through its API or uploaded by the instructor.
+- Turn limit and tone for the Socratic tutor; whether students can start a dialogue without an evaluation.
+- Whether students can see classmates' anonymized agreement ratings on the evaluator (a useful Week 8 discussion artifact).
