@@ -1,0 +1,34 @@
+{
+  "week": 1,
+  "deckVersion": "v4",
+  "slides": {
+    "11": {
+      "mode": "socratic",
+      "intro": "Answer each question in your own words first. The tutor will then ask you follow-up questions. It will not give you the answer.",
+      "items": [
+        "What was given up (Case 1): What thinking disappeared before the student ever opened the text?",
+        "The trap of sounding right (Case 2): Why did predicting the most likely words blur the historians' disagreement? Why is that harder to catch than an obvious error?",
+        "How it was designed (Case 3): Name three limits the student set. What could still go wrong, even here?"
+      ],
+      "tutorFocus": "Help the student connect each case to who did the thinking. Push for specifics from the case text, not general opinions about AI.",
+      "contextSlides": [
+        8,
+        9,
+        10
+      ]
+    },
+    "12": {
+      "mode": "socratic",
+      "intro": "Help build the class checklist. Propose one criterion for deciding whether you or an AI tool should do a task, and the question you would ask to test it.",
+      "items": [
+        "Your criterion and its test question (for example: \"Name: ... Question: ...?\")"
+      ],
+      "tutorFocus": "Test whether the proposed criterion actually separates tasks a student should do from tasks an AI may do. Ask for a counterexample, and ask how the student would apply it to one real assignment. Do not suggest criteria.",
+      "contextSlides": [
+        8,
+        9,
+        10
+      ]
+    }
+  }
+}

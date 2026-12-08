@@ -18,7 +18,15 @@ The course runs in a Supabase project that is **shared with other projects**. Ea
 4. The first result grid shows two passwords. Copy each into your password manager straight away; they are not shown again. (Lost one? `alter role <name> password '<new>'` as an admin, then update Vercel.)
 5. Read the checks grid: the RLS and "outside the course" rows must be `0`, the buckets `(private)`.
 6. Build the two connection strings (see `docs/SECRETS.md`, "Database") and store them as described there.
-7. Run the app's migrations with the owner connection string. Every migration must `enable` and `force` row-level security on each new table; run step 5's checks again afterwards.
+7. Run the app's migrations with the owner connection string, in order. Every migration must `enable` and `force` row-level security on each new table; run step 5's checks again afterwards.
+
+   ```bash
+   for f in infra/supabase/migrations/*.sql; do psql "$DATABASE_MIGRATION_URL" -v ON_ERROR_STOP=1 -f "$f"; done
+   ```
+
+   | Migration | Adds |
+   |---|---|
+   | `0001_slide_interactions.sql` | accounts and sign-in links, slide answers, Socratic dialogues, slide notes and Teacher notes |
 
 The script is safe to re-run: it creates only what is missing and never changes a password.
 

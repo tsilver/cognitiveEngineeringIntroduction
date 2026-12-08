@@ -21,6 +21,9 @@ Course key for Spring 2027: `cogeng_wilm_s27` (see `infra/supabase/README.md`). 
 | `AUTH_SECRET` | yes | app (signs sessions) | Production, Preview (different values) |
 | `GITHUB_TOKEN` | yes | app (feedback → issues) | Production only |
 | `GITHUB_REPO` | no | app | all |
+| `INSTRUCTOR_EMAILS` | no (but keep private) | app: which sign-in emails get the instructor role, comma-separated | Production, Preview |
+| `CLASS_JOIN_CODE` | yes | app: code new students enter on first sign-in | Production, Preview |
+| `SITE_URL` | no | app: origin used in sign-in links, e.g. `https://cogengwilmingtonspr2027.aixponential.org` | Production |
 
 Mark every "yes" as **Sensitive** in Vercel so it cannot be read back after saving. Use separate values for Preview wherever the service allows, so a preview deployment can't damage production data.
 
@@ -96,6 +99,10 @@ Same steps with the `cogeng_wilm_s27_owner` password and the **Session pooler** 
 ### 4b. Session signing secret (`AUTH_SECRET`)
 
 Not from a service: a random string that signs students' sign-in sessions. Generate one per environment with `openssl rand -base64 32` (or a password manager's 32+ character generator). Changing it signs everyone out.
+
+### 4c. Instructor emails and class code (`INSTRUCTOR_EMAILS`, `CLASS_JOIN_CODE`)
+
+Not from a service. `INSTRUCTOR_EMAILS` lists the addresses that sign in as the instructor (see answers live, read and promote all notes, export notes). `CLASS_JOIN_CODE` is a short code you give students on day one; a student needs it only on their first sign-in, together with their name. Change the code any time to stop new sign-ups; existing students keep working. Without `CLASS_JOIN_CODE`, no new student can join.
 
 ## 5. GitHub token for the Project (`GITHUB_TOKEN`, `GITHUB_REPO`)
 

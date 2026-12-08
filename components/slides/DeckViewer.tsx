@@ -1,19 +1,35 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
+import type { SlideInteraction } from "@/lib/interactions";
+import { SlidePanel } from "@/components/interact/SlidePanel";
 
-type Props = { slides: React.ReactNode[]; notes: (string | undefined)[]; labels: string[] };
+type Props = {
+  slides: React.ReactNode[]; notes: (string | undefined)[]; labels: string[];
+  /** Week and deck version, for answers and notes. */
+  week?: number; deckVersion?: string;
+  /** Slides that collect answers, keyed by 1-based slide number. */
+  interactions?: Record<string, SlideInteraction>;
+};
 type Mode = "one" | "grid" | "presenter" | "audience";
 
-export function DeckViewer({ slides, notes, labels }: Props) {
+export function DeckViewer({ slides, notes, labels, week, deckVersion, interactions }: Props) {
   const total = slides.length;
   const [i, setI] = useState(0);
   const [mode, setMode] = useState<Mode>("one");
   const [showNotes, setShowNotes] = useState(false);
+  const [wall, setWall] = useState(false);
+  const key = week && deckVersion ? { week, v: deckVersion, slide: i + 1 } : null;
+  const cfg = interactions?.[String(i + 1)];
 
   // Deep link: #slide-3
   useEffect(() => {
-    const m = /^#slide-(\d+)$/.exec(window.location.hash);
-    if (m) setI(Math.min(total - 1, Math.max(0, Number(m[1]) - 1)));
+    const read = () => {
+      const m = /^#slide-(\d+)$/.exec(window.location.hash);
+      if (m) setI(Math.min(total - 1, Math.max(0, Number(m[1]) - 1)));
+    };
+    read();
+    window.addEventListener("hashchange", read);
+    return () => window.removeEventListener("hashchange", read);
   }, [total]);
   useEffect(() => {
     if (mode !== "grid") history.replaceState(null, "", `#slide-${i + 1}`);
@@ -32,6 +48,7 @@ export function DeckViewer({ slides, notes, labels }: Props) {
       else if (e.key === "End") setI(total - 1);
       else if (e.key === "Escape" && (mode === "presenter" || mode === "audience")) exitPresent();
       else if (e.key.toLowerCase() === "n" && mode === "one") setShowNotes((v) => !v);
+      else if (e.key.toLowerCase() === "r" && mode === "audience") setWall((v) => !v);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -63,13 +80,18 @@ export function DeckViewer({ slides, notes, labels }: Props) {
     return (
       <div className={`presenter ${mode}`} role="dialog" aria-label="Presenting slides">
         <div className="stage">
-          {slides[i]}
+          {mode === "audience" && wall && key && cfg ? <SlidePanel k={key} cfg={cfg} where="audience" /> : slides[i]}
           {nav}
           <div className="deck-bar">
             <button className="button" onClick={exitPresent}>Exit (Esc)</button>
             <button className="button" onClick={() => setMode(mode === "presenter" ? "audience" : "presenter")}>
               {mode === "presenter" ? "Hide notes" : "Show notes"}
             </button>
+            {mode === "audience" && cfg && (
+              <button className="button" onClick={() => setWall((v) => !v)} aria-pressed={wall}>
+                {wall ? "Show slide" : "Show answers"} (R)
+              </button>
+            )}
           </div>
         </div>
         {mode === "presenter" && (
@@ -77,6 +99,7 @@ export function DeckViewer({ slides, notes, labels }: Props) {
             <h2>Notes · slide {i + 1}</h2>
             <p>{notes[i] ?? "No notes for this slide."}</p>
             {i < total - 1 && <p className="small" style={{ color: "#9aabb9" }}>Next: {labels[i + 1]}</p>}
+            {key && <SlidePanel k={key} cfg={cfg} where="presenter" />}
           </aside>
         )}
       </div>
@@ -121,6 +144,7 @@ export function DeckViewer({ slides, notes, labels }: Props) {
               <p>{notes[i] ?? "No notes for this slide."}</p>
             </section>
           )}
+          {key && <SlidePanel key={i} k={key} cfg={cfg} where="page" />}
         </>
       )}
     </div>

@@ -231,3 +231,15 @@ Target: milestones 1–3 before Week 1 of Spring 2027.
 - Whether Read.AI output is imported through its API or uploaded by the instructor.
 - Turn limit and tone for the Socratic tutor; whether students can start a dialogue without an evaluation.
 - Whether students can see classmates' anonymized agreement ratings on the evaluator (a useful Week 8 discussion artifact).
+
+## 13. Live slide answers and slide notes (2026-12-08)
+
+Instructor request: students answer prompts on slides during class and keep thinking with a Socratic tutor; the instructor sees answers live while presenting; every slide has a place for notes on content and delivery that become Teacher notes. This pulls part of milestones 2 (accounts), 4 (Socratic dialogue) and 6 (feedback) forward for Week 1.
+
+- **Which slides take answers.** `content/weeks/week-NN/interactions.json` names slides by number for one deck version (`deckVersion`). If the deck's version changes, its answer boxes switch off until the file is updated, so answers never attach to the wrong slide. `mode: "socratic"` adds the tutor; `"answer"` collects answers only. `contextSlides` gives the tutor the text of other slides (for example the cases), never their speaker notes.
+- **Tutor.** Prompt in `content/prompts/socratic-tutor.md`; each dialogue stores the prompt file's hash and each tutor turn the model that answered. One question per turn, at most four tutor turns, never writes the student's answer, and ends by asking for a one-sentence takeaway. Model `claude-opus-5-5`, low effort, with server-side refusal fallback.
+- **Sign-in.** Email link (magic link) built into the app, tables in the course schema. New students give their name and the class code once. Instructor role comes from `INSTRUCTOR_EMAILS`. Sessions last one term.
+- **Instructor view.** Under each answer slide and in presenter view: every answer with the student's name and the tutor dialogue, refreshed every few seconds. In full-screen (projector) mode, R or "Show answers" shows the answers without names or dialogues.
+- **Slide notes.** Any signed-in user can leave a note on any slide, tagged content or delivery. Students see only their own notes. The instructor sees all of them with names, can make any note a Teacher note (their own notes are Teacher notes from the start), sees Teacher notes in presenter view, and can download a week's notes as Markdown without student names as the brief for the next version.
+- **Privacy.** Names are shown only to the instructor. All data stays in the course schema; the tutor runs server-side.
+

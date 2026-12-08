@@ -9,6 +9,7 @@ import "./globals.css";
 import "./slides.css";
 import { getCourse } from "@/lib/content";
 import { SiteNav } from "@/components/SiteNav";
+import { Account } from "@/components/interact/Account";
 
 const course = getCourse();
 
@@ -28,6 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="inner">
             <Link className="wordmark" href="/">Cognitive Engineering</Link>
             <SiteNav />
+            <Account />
           </div>
         </header>
         <main id="main">{children}</main>
