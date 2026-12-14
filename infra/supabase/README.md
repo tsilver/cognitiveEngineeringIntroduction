@@ -22,6 +22,19 @@ The course runs in a Supabase project that is **shared with other projects**. Ea
 
 The script is safe to re-run: it creates only what is missing and never changes a password.
 
+## Database migrations
+
+Table changes live in `migrations/`, numbered and applied in order. Each file runs as the owner role, records itself in the schema's `_migrations` table, and refuses to run twice. Apply a new file either way:
+
+- **Supabase SQL Editor:** paste the whole file and **Run** (as a project admin). The file switches to the owner role itself.
+- **From a computer that can reach the database:** `DATABASE_MIGRATION_URL=… npm run db:migrate` applies every file not yet applied.
+
+Afterwards, re-run the checks at the end of `create-course.sql`. For another offering, replace `cogeng_wilm_s27` in each migration file. `lib/db/schema.ts` mirrors these files for the app; keep the two in step.
+
+| File | Milestone | Creates |
+|---|---|---|
+| `0001_accounts_and_cohorts.sql` | 2 | users, sign-in sessions and links, cohorts (classes) with join codes, enrollments, an audit log of account and instructor actions; row-level security on every table |
+
 ## Limits worth knowing
 
 - **Storage keys are project-wide.** Supabase's S3 access keys can read every bucket in the whole Supabase project, not just this course's. The app only ever names its own buckets, but the key itself is powerful: keep it server-side and rotate it if it might have leaked.
